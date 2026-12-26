@@ -6,6 +6,10 @@
 
 **Status** — Both locked endpoints cleared Onshape interference detection. The release sequence was driven manually using native limits. Powered deployment, automatic relocking and resistance to vibration are unproven. Keep the design at prototype stage.
 
+## Passive descent study
+
+[Compare close-fitting slots, fins and passive brakes](studies/passive-base/README.md). The study includes the dimensional proposal, simulated loads and speed, sensitivity data and an offline calculator. Native CAD edits are pending. V3 remains the baseline.
+
 ## Revision record
 
 - [Pre-actuation baseline](history/01-landing-gear.md) covers the independent shell, leg geometry, magnets, TPU feet, earlier motion checks and provisional mass inputs. V2 preserves that 21-part assembly. Its proposed rotary cam, trip solenoid and mass table are superseded here.
