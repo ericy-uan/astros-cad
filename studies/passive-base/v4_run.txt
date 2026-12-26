@@ -1,0 +1,8 @@
+Original completed check_v4.py output, 26 December 2026 (from the Astros task).
+SHA256 d5e3227ead9530f365d58988101c4fc680b8d61a51a7348a02b31719dba8cc29
+Folded diameter 65.40000503283835
+Shell volume 44905.360224618984 arm volume 1805.941756576972
+{'angle_deg': np.float64(135.0), 'station': 1, 'fixed_contacts': 'Arm 01 / Astros unibody', 'adjacent_contacts': ''}
+{'angle_deg': np.float64(135.0), 'station': 2, 'fixed_contacts': 'Arm 02 / Astros unibody', 'adjacent_contacts': ''}
+{'angle_deg': np.float64(135.0), 'station': 3, 'fixed_contacts': 'Arm 03 / Astros unibody', 'adjacent_contacts': ''}
+Station samples 1623

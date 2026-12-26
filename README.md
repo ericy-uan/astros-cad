@@ -8,7 +8,7 @@
 
 ## Passive descent study
 
-[Compare close-fitting slots, fins and passive brakes](studies/passive-base/README.md). The study includes the dimensional proposal, simulated loads and speed, sensitivity data and an offline calculator. Native CAD edits are pending. V3 remains the baseline.
+[Compare close-fitting slots, fins and passive brakes](studies/passive-base/README.md). The study includes the dimensional proposal, simulated loads and speed, sensitivity data and an offline calculator. This report is the original pre-CAD study and retains its historical assumptions. V4 close-fit windows and passive airbrakes have since been modelled. See the [consolidated simulation archive](studies/README.md) and [V4 verification record](studies/passive-base/V4_VERIFICATION.md) for the latest captured checks and limitations. V3 remains the aerodynamic model baseline.
 
 ## Revision record
 
