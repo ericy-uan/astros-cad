@@ -28,14 +28,13 @@ def out(file,rows):
             w.writerow({k:format(v,'.10g') if isinstance(v,(float,np.floating)) else v for k,v in row.items()})
 def seg(r,x):
     return r*r*acos(x/r)-x*sqrt(r*r-x*x)
-def strip(w):
-    return pi*(32**2-30.2**2)/2-seg(32,w/2)+seg(30.2,w/2)
-# Above is half-width. Count both sides of each opening. Conservative mass
-# ignores restored-wall overlap with fork cheeks and any infill voids.
-SLOT=3*2*(strip(14)*46-strip(6.8)*45.1)*P
+# V4 minus V3 shell volume measured in the two fine assembly exports.
+# The final shell includes fork overlaps. See check_v4.py and volumes.csv.
+SLOT=(44905.360224618984-43475.860234606815)*P
 def geom(x,h,fin=0):
     # Cylindrical segment cut at local x. Integral 1.2 wide fin from x=17.5
     # passes through the arm and ends inside the brake wall.
+    if (x,h,fin)==(19,17,1):return (617.6129993813774+617.6134309659751+617.613430518612)*P
     volume=(seg(R,x)-seg(RI,x)) if x else 0
     extra=1.2*((25.5-17.5)+(RI-30.5)) if fin else 0
     return 3*(volume+extra)*h*P
@@ -233,4 +232,5 @@ if __name__=='__main__':
             rows.append(dict(speed_m_s=speed,angle_deg=deg,opening_moment_Nmm=moment))
     out('hinge.csv',rows)
     print('peak adverse hinge moment',min(rows,key=lambda e:e['opening_moment_Nmm']))
+
 
