@@ -77,7 +77,7 @@ def side(ax):
 def slot(ax):
     ax.set(aspect='equal',xlim=(-26,26),ylim=(-5,54))
     ax.axis('off')
-    for x,w,n in [(-13,14,'V3'),(13,6.8,'PROPOSAL')]:
+    for x,w,n in [(-13,14,'V3'),(13,6.8,'V4')]:
         ax.add_patch(Rectangle((x-11,0),22,51,color=sky))
         ax.add_patch(Rectangle((x-w/2,2.5),w,46 if x<0 else 45.1,color=navy))
         ax.add_patch(Rectangle((x-3,6),6,39,color=blue))
@@ -89,7 +89,7 @@ data=load('response.csv')
 mom=load('moments.csv')
 hinge=load('hinge.csv')
 fig=plt.figure(figsize=(12.6,8.25))
-header(fig,'Astros    /    01     •     Design study','A narrow leg slot with an external brake','Proposed geometry in millimetres. The brake wraps around the shell and travels with its own leg.')
+header(fig,'Astros    /    01     •     Design study','A narrow leg slot with an external brake','V4 geometry in millimetres. The brake wraps around the shell and travels with its own leg.')
 for i,(title,sub) in enumerate([('01   Slot elevation','6 mm moving width. Brake omitted for clarity.'),('02   Stowed plan','Ø65.4 brake envelope inside the Ø66 limit.'),('03   Deployed plan','Three 53.23 mm curved panels at 120°.'),('04   Side section','The TPU foot sits below the brake edge.')]):
     xx=.06+(i%2)*.462
     yy=.492-(i//2)*.366
@@ -123,7 +123,7 @@ panel(ax,'B    Vertical speed after opening','Downward speed (m/s)','Seconds aft
 for k,col,label in [('equal mass',lake,'Mass held constant'),('added mass',blue,'Added mass'),('added mass, 40% exposure',red,'Added mass, 40% exposure')]:
     xy(ax,[r for r in data if r['case']==k],'time_s','speed_m_s',col,label)
 ax.axhline(12.5,ls='--',lw=.9,color=gray)
-ax.legend(frameon=True,framealpha=.97,edgecolor='none',fontsize=8.5,loc='center right',bbox_to_anchor=(1,.62))
+ax.legend(frameon=True,framealpha=.97,edgecolor='none',fontsize=8.5,loc='center right',bbox_to_anchor=(1,.83))
 ax=axs[1,0]
 panel(ax,'C    Pitch depends on parachute support','Pitch torque (mN·m)','Body tilt (degrees)')
 for off,col,label in [(0,red,'Panels alone'),(5,blue,'5 mm tether lever'),(20,lake,'20 mm tether lever')]:
@@ -137,6 +137,6 @@ for v,col in [(15,red),(12.5,blue),(10,lake)]:
 ax.set_xlim(0,135)
 ax.set_xticks([0,30,60,90,120,135])
 ax.legend(frameon=False,fontsize=9)
-fig.text(.055,.029,'Flat base   /   17 mm tall fins and brakes   /   Reference mass 320.13 g   /   Estimated revised mass 327.01 g   /   Assumed tether tension 2.8 N',color=gray,fontsize=9)
+fig.text(.055,.029,'Flat base   /   17 mm tall fins and brakes   /   Reference mass 320.13 g   /   Estimated revised mass 324.20 g   /   Assumed tether tension 2.8 N',color=gray,fontsize=9)
 save(fig,'performance')
 

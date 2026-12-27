@@ -1,14 +1,18 @@
 # Astros CanSat landing gear
 
-[Open Main, deployed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/aa09980533eb7a89a33f4409) · [Open V3, stowed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/v/41d88692648f2eeb87944576/e/aa09980533eb7a89a33f4409) · [Edit the Part Studio](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/ac1d79908e7505e28be45f65)
+[V4, folded](https://cad.onshape.com/documents/e838913d37944bf528a59db3/v/b11760db39aae2266d6254a9/e/aa09980533eb7a89a33f4409) · [Open Main, deployed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/aa09980533eb7a89a33f4409) · [Open V3, stowed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/v/41d88692648f2eeb87944576/e/aa09980533eb7a89a33f4409) · [Edit the Part Studio](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/ac1d79908e7505e28be45f65)
+
+**V4 – Close-fit slots and passive airbrakes** retains 36 parts and 26 assembly mates. The Part Studio has 88 tree entries. Each 6 mm arm now passes through a 6.8 × 45.1 mm window. A radial web carries an external curved brake on each leg. The nominal folded envelope is Ø65.4 × 111 mm. The provisional vehicle mass is 324.20 g.
+
+[Read the study and see all three poses](studies/passive-base/README.md) · [Browse the simulation archive](studies/README.md) · [Check V4 verification details](studies/passive-base/V4_VERIFICATION.md)
+
+Both locked positions cleared Onshape interference detection with all 36 instances selected. Manual mate travel and sampled clearance checks do not establish powered release or flight stability. Additional spin resistance comes with a destabilising static pitch moment. The brakes may also stall weak springs. Verify physically before flight.
+
+## V3 actuator baseline and retained mechanism
 
 **V3 – Astros actuator and guided downlocks** has 36 parts, 84 Part Studio tree entries and 26 assembly mate features. Main was left deployed with the pins engaged and the keeper seated. V3 records the folded state. Onshape holds the native design. This repository records the engineering history and calculations.
 
 **Status** — Both locked endpoints cleared Onshape interference detection. The release sequence was driven manually using native limits. Powered deployment, automatic relocking and resistance to vibration are unproven. Keep the design at prototype stage.
-
-## Passive descent study
-
-[Compare close-fitting slots, fins and passive brakes](studies/passive-base/README.md). The study includes the dimensional proposal, simulated loads and speed, sensitivity data and an offline calculator. This report is the original pre-CAD study and retains its historical assumptions. V4 close-fit windows and passive airbrakes have since been modelled. See the [consolidated simulation archive](studies/README.md) and [V4 verification record](studies/passive-base/V4_VERIFICATION.md) for the latest captured checks and limitations. V3 remains the aerodynamic model baseline.
 
 ## Revision record
 
@@ -74,7 +78,7 @@ The mates do not simulate magnetism, torque, impacts, contact or sequence timing
 - **Actuator sizing** — Measure force across the complete 3.8–0.3 gap with the actual winding, return ring and guides. A two-wire switched pulse, inductive suppression and current limiting are local interface needs. Voltage, current, turns, duty cycle, driver and thermal limits remain unspecified. The earlier 3 mm solenoid cannot supply the direct 3.5 mm lift. Do not assume the provisional 1 A supply can operate this coil.
 - **Mechanical integration** — Verify post parallelism and binding, axle bending at the step, sleeve bonding, magnet containment, pin travel, foam expansion, guide fastening and impact strength. Repeat release and reset at adverse orientations, with one delayed arm and with interrupted power. Reject partial locks, wear, pin migration or permanent set. Bench data and a qualified hardware BOM remain missing.
 
-## Mass and school requirements
+## V3 mass and school requirements
 
 Run `python checks/actuation_v3.py` to reproduce the [nominal checks](checks/actuation_v3.py). The script passed its arithmetic assertions. It does not query Onshape or simulate forces.
 
@@ -91,4 +95,4 @@ Run `python checks/actuation_v3.py` to reproduce the [nominal checks](checks/act
 
 The school’s `Cansat Requirements_2026-7.docx` governs. The estimate is 20.13 g above 300 g and 29.87 g below 350 g. It replaces the earlier trip and bridge allowances. Small keeper and pin cuts were ignored. Material densities and fill are estimates. Reconcile duplicated wiring, future hardware and measured masses before assessing compliance.
 
-The nominal folded geometry remains Ø65.28 × 111 against Ø66 × 115, leaving about 0.36 radial clearance. Verify the finished vehicle with retainers and leads fitted. The 20 g structural requirement, 50 N recovery attachment, battery and switch access, three-hour operation and £400 limit remain open at vehicle level.
+V3 folded geometry was Ø65.28 × 111 against Ø66 × 115, leaving about 0.36 radial clearance. Verify the finished vehicle with retainers and leads fitted. The 20 g structural requirement, 50 N recovery attachment, battery and switch access, three-hour operation and £400 limit remain open at vehicle level.

@@ -99,7 +99,7 @@ z
     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e42" x="204.284746" y="322.071324" transform="rotate(-0 204.284746 322.071324)">14 mm</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e42" x="276.531254" y="168.313424" transform="rotate(-0 276.531254 168.313424)">PROPOSAL</text>
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e42" x="276.531254" y="168.313424" transform="rotate(-0 276.531254 168.313424)">V4</text>
    </g>
    <g id="text_4">
     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e42" x="276.531254" y="322.071324" transform="rotate(-0 276.531254 322.071324)">6.8 mm</text>
@@ -2056,7 +2056,7 @@ L 703.022268 465.178927
    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142e42" x="49.896" y="65.934" transform="rotate(-0 49.896 65.934)">A narrow leg slot with an external brake</text>
   </g>
   <g id="text_12">
-   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526a7d" x="49.896" y="90.288" transform="rotate(-0 49.896 90.288)">Proposed geometry in millimetres. The brake wraps around the shell and travels with its own leg.</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526a7d" x="49.896" y="90.288" transform="rotate(-0 49.896 90.288)">V4 geometry in millimetres. The brake wraps around the shell and travels with its own leg.</text>
   </g>
   <g id="text_13">
    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142e42" x="54.432" y="131.868" transform="rotate(-0 54.432 131.868)">01   Slot elevation</text>

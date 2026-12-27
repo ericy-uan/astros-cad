@@ -1,6 +1,6 @@
 """Sample actual V4 triangle meshes, in assembly coordinates, through the released swing.
 Dependencies: trimesh, scipy, numpy, python-fcl. No CAD geometry is generated.
-Usage: python check_v4.py [path to the stowed V4 STL zip]
+Usage: python check_v4.py [path to the stowed V4 STL zip] [path to V3 zip]
 """
 import sys
 from pathlib import Path
@@ -17,6 +17,20 @@ print('Folded diameter',max(2*np.linalg.norm(v.vertices[:,:2],axis=1).max() for 
 print('Shell volume',parts['Astros unibody'].volume,'arm volume',parts['Arm 01'].volume)
 
 import csv,math
+v3=load_mesh(Path(sys.argv[2]) if len(sys.argv)>2 else p/'Astros V3 stowed check.zip')
+assert set(v3)==set(parts) and all(m.is_volume for m in v3.values())
+with Path(__file__).with_name('volumes.csv').open('w',newline='') as f:
+    w=csv.writer(f)
+    w.writerow(['part','v3_mm3','v4_mm3','net_mm3','added_polymer_g'])
+    for k,v in sorted(parts.items()):
+        dv=v.volume-v3[k].volume
+        if abs(dv)>.001:
+            assert k.startswith(('Arm 0','Astros unibody'))
+            w.writerow([k,v3[k].volume,v.volume,dv,dv*.00124])
+for name,m in [('V3',v3),('V4',parts)]:
+    b=m['Astros unibody'].vertices
+    print(name,'wall edges near station 1',np.unique(np.round(b[(b[:,0]>29.5)&(abs(b[:,1])<8)&(b[:,2]>42)&(b[:,2]<55)],3),axis=0))
+
 from trimesh.collision import CollisionManager
 def station(k):
     if k.startswith(('Arm 0','TPU','Magnet')):

@@ -3,9 +3,9 @@ from pathlib import Path
 import markdown, csv, json, base64
 p=Path(__file__).resolve().parent
 article=markdown.markdown((p/'README.md').read_text(encoding='utf-8-sig'),extensions=['tables'])
-for name in ['geometry','performance']:
+for name in ['assembly','geometry','performance']:
     data=base64.b64encode((p/(name+'.png')).read_bytes()).decode('ascii')
-    article=article.replace(name+'.svg','data:image/png;base64,'+data)
+    article=article.replace(name+('.png' if name=='assembly' else '.svg'),'data:image/png;base64,'+data)
 rows=[r for r in csv.DictReader((p/'candidates.csv').open()) if r['fin']=='1' and r['base_slope_deg']=='0' and r['cut_x_mm']!='0']
 head="""<!doctype html>
 <html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
