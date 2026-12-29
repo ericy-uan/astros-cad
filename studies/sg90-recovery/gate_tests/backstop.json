@@ -1,0 +1,14 @@
+{
+  "btType": "BTFeatureScriptEvalResponse-1859",
+  "rejectMicroversionSkew": false,
+  "microversionSkew": false,
+  "console": "53.14767797142903\n{ maxCorner : (0.028250000000000004 meter, -0.006500000000000001 meter, 0.014750000000000001 meter) , minCorner : (0.018000000000000002 meter, -0.0103 meter, 0.01025 meter) }\n1.932267977516939\n{ maxCorner : (0.018600000000000002 meter, -0.006999999999999999 meter, 0.013600000000000001 meter) , minCorner : (0.018000000000000002 meter, -0.0092 meter, 0.0114 meter) }\n8.946627558893015\n{ maxCorner : (0.0245 meter, -0.007099999999999999 meter, 0.013500000000000002 meter) , minCorner : (0.016050000000000002 meter, -0.0091 meter, 0.0115 meter) }\n0.3242062951739678\n{ maxCorner : (0.021149913096135804 meter, -0.007229999999999998 meter, 0.013370000000000005 meter) , minCorner : (0.018600086903864197 meter, -0.008969999966648526 meter, 0.011629999999999998 meter) }\n6.193193040414744\n{ maxCorner : (0.028250000000000004 meter, -0.006 meter, 0.014750000000000001 meter) , minCorner : (0.02375 meter, -0.006500000000000001 meter, 0.01025 meter) }\nnose/head =  ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS\nnose/barrel = \nnose/guide = \nnose/wire = \nhead/barrel =  ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS\nhead/washer = \nwire/barrel = \nwire/guide = \nbarrel/guide = \nwasher/barrel =  ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS\npinBody/washer = \npinBody/barrel = \nnose/pinBody = \nnose/washer = \n27\n2057.490754555868\n{ maxCorner : (0.032899988444009605 meter, 0.02964582562299426 meter, 0.015000000000000003 meter) , minCorner : (-0.023045061658979727 meter, -0.02964582562299425 meter, 0.0025 meter) }\n",
+  "result": {
+    "btType": "com.belmonttech.serialize.fsvalue.BTFSValueUndefined",
+    "typeTag": ""
+  },
+  "notices": [],
+  "serializationVersion": "1.2.26",
+  "sourceMicroversion": "70ebe767c783d698da49c7f3",
+  "libraryVersion": 3149
+}
