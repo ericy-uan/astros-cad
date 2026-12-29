@@ -131,14 +131,14 @@ def run():
     ax.legend(frameon=False,fontsize=8,loc='lower left')
     ax.set(xlabel='Body tilt (degrees)',ylabel='Pitch moment (N mm)',xticks=xx,ylim=(-26,24))
     ax=axs[1,0]
-    ax.set_title('03    Wake development',loc='left',pad=12)
+    ax.set_title('03    Wake after the first three diameters',loc='left',pad=12)
     ax.axvspan(20,40,color='#E5F3EF')
     for name,label,c in cases:
         x=np.loadtxt(raw[name,0,3.2,512,40][1],delimiter=',',skiprows=1)
         ax.plot(x[:,1],x[:,5],lw=1,color=c,alpha=.8)
         ax.hlines(result(name)['drag_N'],20,40,lw=2,color=c)
-    ax.set(xlim=(0,40),ylim=(-.4,4.4),xlabel='Distance travelled by flow / 64 mm',ylabel='Upright drag (N)')
-    ax.text(39,3.93,'Mean window',ha='right',color=teal,fontsize=9)
+    ax.set(xlim=(3,40),ylim=(-.4,3.25),xlabel='Distance travelled by flow / 64 mm',ylabel='Upright drag (N)')
+    ax.text(39,2.91,'Mean window',ha='right',color=teal,fontsize=9)
     ax=axs[1,1]
     ax.set_title('04    With an assumed parachute',loc='left',pad=12)
     for e,c in [(0,grey),(.5,blue),(1,teal)]:
@@ -152,7 +152,7 @@ def run():
     fig.savefig(here/'performance.png',dpi=155)
     plt.close(fig)
     fig,axs=plt.subplots(1,3,figsize=(13.9,7.6))
-    fig.subplots_adjust(left=.069,right=.897,top=.765,bottom=.136,wspace=.19)
+    fig.subplots_adjust(left=.069,right=.881,top=.765,bottom=.136,wspace=.19)
     banner(fig,'Astros V5    /    Flow past the deployed brake','Mean axial velocity divided by inflow speed   •   12.5 m/s from below   •   Section at Y = +1.6 mm   •   Same scale in all panels')
     cf=LinearSegmentedColormap.from_list('axial',[(0,'#9E341D'),(.25,'#F8C76C'),(.47,'#FFF8E9'),(.75,'#71C8C7'),(1,'#15456C')])
     for i,(shape,ang,title) in enumerate([('v4',0,'V4   /   leg panels'),('80_24_6',0,'V5   /   upright'),('80_24_6',10,'V5   /   +10° tilt')]):
@@ -166,7 +166,7 @@ def run():
                   cmap=matplotlib.colors.ListedColormap([ink]),interpolation='nearest')
         ax.grid(False)
         ax.set(xlim=(-135,135),ylim=(-83,351),xlabel='X (mm)',xticks=[-100,0,100])
-        ax.set_title(title,fontsize=12,pad=12)
+        ax.set_title(title,fontsize=11,pad=12)
         if i==0:ax.set_ylabel('Height from base (mm)')
         else:ax.tick_params(labelleft=False)
         for pos in [-95,0,95]:

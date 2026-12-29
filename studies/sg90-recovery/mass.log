@@ -1,0 +1,8 @@
+gear, vehicle, top-up to 300, headroom to 350 before top-up 105.24230405894032 283.2423040589403 16.757695941059694 66.7576959410597
+area, projected area, fin each, slant, zmax, cut radii, gore angle 18882.70199703747 16889.20210569873 829.44 53.665631459994955 106.66563145999496 35.77708763999664 89.4427190999916 53.66563145999495
+folded area surplus per gore, bisector D in fin (X,Z above root) 50.26548245743669 18.802699085834288 30.423406201116457
+volume-average radial layer before gaps and seams 0.1336222128134331
+final mass g, predicted m/s assuming unchanged chute 300 10.055936337318926
+final mass g, predicted m/s assuming unchanged chute 310 10.222161422169231
+final mass g, predicted m/s assuming unchanged chute 324.2 10.453660537832743
+final mass g, predicted m/s assuming unchanged chute 350 10.861652646976873

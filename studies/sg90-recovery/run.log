@@ -29,7 +29,7 @@ elapsed 21.53 avg [ 2.81391111e+03  1.05521667e+01 -9.48381266e-02 -1.15772481e-
 elapsed 21.26 avg [ 2.81391111e+03  1.05521667e+01 -4.66837006e-01 -2.72175379e-06
   2.06941267e+00  1.95690825e+00  1.39341777e+01]
 sphere_a0_h3.2_b512 (200, 160, 160) time 09:21:28
-C:\Users\admin\AppData\Local\Temp\astros-v4-plot\pyopencl\__init__.py:583: CompilerWarning: Non-empty compiler output encountered. Set the environment variable PYOPENCL_COMPILER_OUTPUT=1 to see more.
+pyopencl/__init__.py:583: CompilerWarning: Non-empty compiler output encountered. Set the environment variable PYOPENCL_COMPILER_OUTPUT=1 to see more.
   lambda: self._prg.build(options_bytes, devices),
 elapsed 48.36 avg [ 4.02957692e+03  1.20887308e+01 -6.13944730e-05  1.15894725e-04
   2.23132054e-01  2.23132054e-01 -7.08554042e-04]

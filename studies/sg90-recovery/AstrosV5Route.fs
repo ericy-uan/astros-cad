@@ -188,6 +188,32 @@ function wireRunV5(context is Context,id is Id,positive)
     opBoolean(context,id+"open",{"targets":support,"tools":qUnion([qCreatedBy(id+"window",EntityType.BODY),qCreatedBy(id+"slit",EntityType.BODY)]),"operationType":BooleanOperationType.SUBTRACTION});
     label(context,support,"SG90 lead | split saddle",color(0.21,0.53,0.57));
 }
+// Cable stays only. The brake film and six fins remain native sketch features.
+// Each line has an integral bonded end at the shell and a small potted ferrule
+// against the underside of the membrane. These are deployed reference paths.
+function braceV5(context is Context,id is Id,i,hand)
+{
+    const az=i*60*degree;
+    const beam=vector(cos(az),sin(az),0);
+    const across=vector(-sin(az),cos(az),0);
+    const z=vector(0,0,1);
+    const a=az+hand*12*degree;
+    const normal=vector(cos(a),sin(a),0);
+    const low=32.6*normal+5*z;
+    const n=normalize(beam-2*z);
+    const surface=79*beam+76.5*z+hand*0.50*across;
+    const high=surface+0.30*n;
+    var cord=bar(context,id+"tension",low,high,0.20);
+    var tab=bar(context,id+"foot",low-0.8*normal,low+0.04*normal,1.20);
+    var trim=bar(context,id+"OD",0*z,8*z,32);
+    opBoolean(context,id+"saddle",{"targets":tab,"tools":trim,"operationType":BooleanOperationType.SUBTRACTION});
+    var tip=bar(context,id+"end",surface+0.05*n,surface+0.36*n,0.36);
+    opSphere(context,id+"low",{"center":low*millimeter,"radius":0.20*millimeter});
+    opSphere(context,id+"high",{"center":high*millimeter,"radius":0.20*millimeter});
+    opBoolean(context,id+"unite",{"tools":qUnion([cord,tab,tip,qCreatedBy(id+"low",EntityType.BODY),qCreatedBy(id+"high",EntityType.BODY)]),"operationType":BooleanOperationType.UNION});
+    const tag = hand==1 ? " R" : " L";
+    label(context,cord,"Flare stay 0"~(i+1)~tag~" | deployed",color(0.08,0.47,0.47));
+}
 annotation { "Feature Type Name" : "Astros V5 cable and pin routing" }
 export const astrosV5Route = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
@@ -198,9 +224,19 @@ export const astrosV5Route = defineFeature(function(context is Context, id is Id
         definition.cords is boolean;
         annotation {"Name":"Route local servo lead from positive X end","Default":true}
         definition.positiveEnd is boolean;
+        annotation {"Name":"Show deployed brake tension lines","Default":true}
+        definition.stays is boolean;
     }
     {
         for(var k=0;k<3;k+=1)
             stationV5(context,id+("leg"~k),k,definition.ports,definition.cords);
         wireRunV5(context,id+"servoLead",definition.positiveEnd);
-    },{"ports":true,"cords":true,"positiveEnd":true});
+        if (definition.stays)
+        {
+            for(var i=0;i<6;i+=1)
+            {
+                braceV5(context,id+("left"~i),i,-1);
+                braceV5(context,id+("right"~i),i,1);
+            }
+        }
+    },{"ports":true,"cords":true,"positiveEnd":true,"stays":true});

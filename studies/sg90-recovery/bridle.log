@@ -1,0 +1,11 @@
+positive candidates 25
+beta 10 leg 0.138 shell 0.308 lever 0.35 folded R 32.8238
+beta 11 leg 0.445 shell 0.284 lever 0.296 folded R 32.8238
+beta 12 leg 0.751 shell 0.258 lever 0.237 folded R 32.8238
+beta 13 leg 1.045 shell 0.229 lever 0.172 folded R 32.8238
+beta 14 leg 1.343 shell 0.198 lever 0.103 folded R 32.8238
+beta 15 leg 1.639 shell 0.164 lever 0.029 folded R 32.8238
+beta 16 leg 1.929 shell 0.128 lever -0.05 folded R 32.8238
+refined {'beta_deg': 12, 'anchor_R_mm': 32.6, 'anchor_Z_mm': 5, 'min_leg_clearance_mm': np.float64(0.7450691712185677), 'leg_conservative_bound_mm': np.float64(0.6879191375820749), 'at_flare_deg': 63.43494882292201, 'at_line_parameter': np.float64(0.45166666666666666), 'min_shell_mm': np.float64(0.2581900079061441), 'launch_outer_R_mm': np.float64(32.823805658267226), 'opening_lever_mm': np.float64(0.23677345487586626)}
+folded {'fold_angle_deg': 0.34889482065163374, 'anchor_x_mm': np.float64(31.88761178392207), 'anchor_y_mm': np.float64(6.777921120658955), 'anchor_z_mm': np.float64(5.0), 'x_mm': np.float64(32.61997387534804), 'y_mm': np.float64(0.5), 'z_mm': np.float64(105.5447964349838), 'line_mm': np.float64(100.74326150161362), 'extra_extension_mm': np.float64(15.036785253655665), 'opening_lever_mm': np.float64(0.23677345487586626), 'assumed_preload_N': np.float64(0.725551778804835), 'opening_per_fin_Nmm': np.float64(0.3435828027179022)} open {'fold_angle_deg': 63.43494882292201, 'anchor_x_mm': np.float64(31.88761178392207), 'anchor_y_mm': np.float64(6.777921120658955), 'anchor_z_mm': np.float64(5.0), 'x_mm': np.float64(79.13416407864999), 'y_mm': np.float64(0.5), 'z_mm': np.float64(76.23167184270002), 'line_mm': np.float64(85.70647624795795), 'extra_extension_mm': np.float64(0.0), 'opening_lever_mm': np.float64(26.367072927865625), 'assumed_preload_N': np.float64(0.5), 'opening_per_fin_Nmm': np.float64(26.367072927865625)}
+loaded example {'v_mps': 15, 'ref_axial_load_N': 2.302298, 'local_peak_factor': 1.5, 'assumed_per_station_Nmm': 28.41693531428571, 'min_per_strand_N': np.float64(0.5388716334199865), 'margin_at_05N_Nmm': np.float64(-2.0498623864200844), 'margin_at_08N_Nmm': np.float64(13.77038137029929)}

@@ -1,0 +1,11 @@
+leg 01 moving mass g, cg offset mm 1.6051206257171884 [ 8.41585194e-03 -1.42173336e-02  1.44678977e+01]
+20g inertial moment normal/axial when folded, Nmm 4.554741944515335 0.0026494543023042054
+15 m/s [{'test': 'low', 'v_mps': 15, 'peak_at_deg': np.float64(135.0), 'peak_Nmm': np.float64(1.5723370380103605), 'end_Nmm': np.float64(1.5723370380103605), 'servo_stall_pct_65pct': np.float64(6.560301022605801)}, {'test': 'reference', 'v_mps': 15, 'peak_at_deg': np.float64(135.0), 'peak_Nmm': np.float64(2.9690490908400156), 'end_Nmm': np.float64(2.9690490908400156), 'servo_stall_pct_65pct': np.float64(12.387837541149516)}, {'test': 'adverse', 'v_mps': 15, 'peak_at_deg': np.float64(135.0), 'peak_Nmm': np.float64(6.248092645518558), 'end_Nmm': np.float64(6.248092645518558), 'servo_stall_pct_65pct': np.float64(26.06907271204349)}]
+same 0.2606 mm 86.591 deg 25.329 Nmm True
+small_spread 0.3027 mm 86.912 deg 29.702 Nmm True
+slow_third 0.4931 mm 88.367 deg 49.479 Nmm False
+three_adverse 0.4931 mm 88.367 deg 49.479 Nmm False
+5_Nmm_each 0.4046 mm 87.691 deg 40.286 Nmm True
+severe_asymmetry 0.6174 mm 89.316 deg 62.381 Nmm False
+admissible K, 0.05 mm span, slow third []
+required effective G for chosen nominal bias MPa 2.742789690232571 max shear strain end band excluded 0.44749259869231267
