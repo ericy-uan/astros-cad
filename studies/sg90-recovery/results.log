@@ -1,0 +1,9 @@
+cases long / total 17 43
+sphere check Cd 0.6287494580381593
+{'shape': 'v4', 'cell_mm': 3.2, 'CG_mm': 55, 'minus10_Nmm': np.float64(3.2407132327520265), 'zero_Nmm': np.float64(0.22447246917888275), 'plus10_Nmm': np.float64(-6.362825430445754), 'slope_Nmm_rad': np.float64(-27.512111689597067), 'signs_oppose_tilt': True}
+{'shape': '80_24_0', 'cell_mm': 3.2, 'CG_mm': 55, 'minus10_Nmm': np.float64(17.894449457640633), 'zero_Nmm': np.float64(-0.17690065071336414), 'plus10_Nmm': np.float64(-20.907061545164886), 'slope_Nmm_rad': np.float64(-111.15814095955915), 'signs_oppose_tilt': True}
+{'shape': '80_24_6', 'cell_mm': 3.2, 'CG_mm': 55, 'minus10_Nmm': np.float64(18.621668618709943), 'zero_Nmm': np.float64(-0.12355347198848443), 'plus10_Nmm': np.float64(-20.736199284309947), 'slope_Nmm_rad': np.float64(-112.75198607382238), 'signs_oppose_tilt': True}
+{'shape': '76_32_6', 'cell_mm': 4, 'CG_mm': 55, 'minus10_Nmm': np.float64(13.14217611591503), 'zero_Nmm': np.float64(2.6757227273405517), 'plus10_Nmm': np.float64(-14.142645274760696), 'slope_Nmm_rad': np.float64(-78.16525552269943), 'signs_oppose_tilt': True}
+{'shape': '80_24_6', 'cell_mm': 4, 'CG_mm': 55, 'minus10_Nmm': np.float64(18.0865640373281), 'zero_Nmm': np.float64(-5.940979328623716), 'plus10_Nmm': np.float64(-13.520050746468526), 'slope_Nmm_rad': np.float64(-90.54628159036697), 'signs_oppose_tilt': True}
+drag gains 3.2,4 mm 1.328573141540618 1.2253709977145595 decel at 12.5 4.098004754906286
+base V, full gain V, full gain min baseline for 10 m/s 12.426 10.453660536061344 11.68367273833389
