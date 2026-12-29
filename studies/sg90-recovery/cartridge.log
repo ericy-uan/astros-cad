@@ -1,0 +1,18 @@
+V5 routing SHA256 576a0c5202ead1406f25fe60b855e71c7e4860f9e951df3302ac2ccf8cd71ca7
+Pin capture 53.12893 mm3 True
+Keeper bushing 1.931494 mm3 True
+Cross keeper 8.943039 mm3 True
+Keeper spring envelope 1.313284 mm3 True
+Pin seat 6.191196 mm3 True
+possible cartridge overlap >.0001 mm3 []
+nearest servo {'part_a': 'SG90 - Floor cradle · PA6-GF', 'part_b': 'Cross keeper 03', 'gap_mm': 0.9747068792804221, 'volume_overlap_mm3': 0.0}
+pull bead and stem clearance to external parts 0.9747077307402332
+shaft_gap_mm 0.39999961853027344
+min_keeper_clearance_mm 2.9999982254999145
+flare_vertical_clearance_mm 5.825738489705479
+band_vertical_clearance_mm 2.8857384897054814
+3 events [(135.0, 'Arm 01 vs Astros unibody'), (135.0, 'Arm 02 vs Astros unibody'), (135.0, 'Arm 03 vs Astros unibody')]
+TPU 85A - Sole 01 deployed zmin mm -14.988079381155991
+TPU 85A - Sole 03 deployed zmin mm -14.98807908182382
+TPU 85A - Sole 02 deployed zmin mm -14.988079081823813
+between-sample bound mm 0.07988006372748167

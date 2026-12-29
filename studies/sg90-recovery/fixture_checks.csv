@@ -1,0 +1,99 @@
+case,primary_mm,cross_mm,pair,onshape_result,deliberate_rejection
+backstop,-0.2,0,nose/head,ABUT_NO_CLASS,False
+backstop,-0.2,0,nose/barrel,no contact,False
+backstop,-0.2,0,nose/guide,no contact,False
+backstop,-0.2,0,nose/wire,no contact,False
+backstop,-0.2,0,head/barrel,ABUT_NO_CLASS,False
+backstop,-0.2,0,head/washer,no contact,False
+backstop,-0.2,0,wire/barrel,no contact,False
+backstop,-0.2,0,wire/guide,no contact,False
+backstop,-0.2,0,barrel/guide,no contact,False
+backstop,-0.2,0,washer/barrel,ABUT_NO_CLASS,False
+backstop,-0.2,0,pinBody/washer,no contact,False
+backstop,-0.2,0,pinBody/barrel,no contact,False
+backstop,-0.2,0,nose/pinBody,no contact,False
+backstop,-0.2,0,nose/washer,no contact,False
+riding,0,0,nose/head,ABUT_NO_CLASS,False
+riding,0,0,nose/barrel,no contact,False
+riding,0,0,nose/guide,no contact,False
+riding,0,0,nose/wire,no contact,False
+riding,0,0,head/barrel,no contact,False
+riding,0,0,head/washer,no contact,False
+riding,0,0,wire/barrel,no contact,False
+riding,0,0,wire/guide,no contact,False
+riding,0,0,barrel/guide,no contact,False
+riding,0,0,washer/barrel,ABUT_NO_CLASS,False
+riding,0,0,pinBody/washer,no contact,False
+riding,0,0,pinBody/barrel,no contact,False
+riding,0,0,nose/pinBody,no contact,False
+riding,0,0,nose/washer,no contact,False
+nearly,1.8,0,nose/head,ABUT_NO_CLASS,False
+nearly,1.8,0,nose/barrel,no contact,False
+nearly,1.8,0,nose/guide,no contact,False
+nearly,1.8,0,nose/wire,no contact,False
+nearly,1.8,0,head/barrel,no contact,False
+nearly,1.8,0,head/washer,no contact,False
+nearly,1.8,0,wire/barrel,no contact,False
+nearly,1.8,0,wire/guide,no contact,False
+nearly,1.8,0,barrel/guide,no contact,False
+nearly,1.8,0,washer/barrel,ABUT_NO_CLASS,False
+nearly,1.8,0,pinBody/washer,no contact,False
+nearly,1.8,0,pinBody/barrel,no contact,False
+nearly,1.8,0,nose/pinBody,no contact,False
+nearly,1.8,0,nose/washer,no contact,False
+halfway,2,0.325,nose/head,no contact,False
+halfway,2,0.325,nose/barrel,no contact,False
+halfway,2,0.325,nose/guide,no contact,False
+halfway,2,0.325,nose/wire,no contact,False
+halfway,2,0.325,head/barrel,no contact,False
+halfway,2,0.325,head/washer,ABUT_NO_CLASS,False
+halfway,2,0.325,wire/barrel,no contact,False
+halfway,2,0.325,wire/guide,no contact,False
+halfway,2,0.325,barrel/guide,no contact,False
+halfway,2,0.325,washer/barrel,ABUT_NO_CLASS,False
+halfway,2,0.325,pinBody/washer,no contact,False
+halfway,2,0.325,pinBody/barrel,no contact,False
+halfway,2,0.325,nose/pinBody,no contact,False
+halfway,2,0.325,nose/washer,no contact,False
+locked,2,0.65,nose/head,no contact,False
+locked,2,0.65,nose/barrel,ABUT_NO_CLASS,False
+locked,2,0.65,nose/guide,no contact,False
+locked,2,0.65,nose/wire,no contact,False
+locked,2,0.65,head/barrel,no contact,False
+locked,2,0.65,head/washer,ABUT_NO_CLASS,False
+locked,2,0.65,wire/barrel,no contact,False
+locked,2,0.65,wire/guide,no contact,False
+locked,2,0.65,barrel/guide,no contact,False
+locked,2,0.65,washer/barrel,ABUT_NO_CLASS,False
+locked,2,0.65,pinBody/washer,no contact,False
+locked,2,0.65,pinBody/barrel,no contact,False
+locked,2,0.65,nose/pinBody,no contact,False
+locked,2,0.65,nose/washer,no contact,False
+backload,1.9,0.65,nose/head,ABUT_NO_CLASS,False
+backload,1.9,0.65,nose/barrel,ABUT_NO_CLASS,False
+backload,1.9,0.65,nose/guide,no contact,False
+backload,1.9,0.65,nose/wire,no contact,False
+backload,1.9,0.65,head/barrel,no contact,False
+backload,1.9,0.65,head/washer,no contact,False
+backload,1.9,0.65,wire/barrel,no contact,False
+backload,1.9,0.65,wire/guide,no contact,False
+backload,1.9,0.65,barrel/guide,no contact,False
+backload,1.9,0.65,washer/barrel,ABUT_NO_CLASS,False
+backload,1.9,0.65,pinBody/washer,no contact,False
+backload,1.9,0.65,pinBody/barrel,no contact,False
+backload,1.9,0.65,nose/pinBody,no contact,False
+backload,1.9,0.65,nose/washer,no contact,False
+blocked,1.8,0.65,nose/head,INTERFERE,True
+blocked,1.8,0.65,nose/barrel,ABUT_NO_CLASS,False
+blocked,1.8,0.65,nose/guide,no contact,False
+blocked,1.8,0.65,nose/wire,no contact,False
+blocked,1.8,0.65,head/barrel,no contact,False
+blocked,1.8,0.65,head/washer,no contact,False
+blocked,1.8,0.65,wire/barrel,no contact,False
+blocked,1.8,0.65,wire/guide,no contact,False
+blocked,1.8,0.65,barrel/guide,no contact,False
+blocked,1.8,0.65,washer/barrel,ABUT_NO_CLASS,False
+blocked,1.8,0.65,pinBody/washer,no contact,False
+blocked,1.8,0.65,pinBody/barrel,no contact,False
+blocked,1.8,0.65,nose/pinBody,no contact,False
+blocked,1.8,0.65,nose/washer,no contact,False

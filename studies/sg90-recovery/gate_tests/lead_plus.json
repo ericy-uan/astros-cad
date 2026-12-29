@@ -1,0 +1,14 @@
+{
+  "btType": "BTFeatureScriptEvalResponse-1859",
+  "rejectMicroversionSkew": false,
+  "microversionSkew": false,
+  "result": {
+    "btType": "com.belmonttech.serialize.fsvalue.BTFSValueUndefined",
+    "typeTag": ""
+  },
+  "notices": [],
+  "console": "3\n335.8461892450753\n50.98487785231678\n{ maxCorner : (0.019800000000000005 meter, 0.0036000000000000003 meter, 0.0475 meter) , minCorner : (-0.000700000000000001 meter, -0.0036000000000000003 meter, 0.03385 meter) }\nContact: \nContact:  ABUT_NO_CLASS ABUT_NO_CLASS\nContact:  ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS ABUT_NO_CLASS\n30\n14440.94765260475\n{ maxCorner : (0.032899988444009605 meter, 0.02964582562299426 meter, 0.0475 meter) , minCorner : (-0.023045061658979727 meter, -0.02964582562299425 meter, 0.0025 meter) }\n",
+  "serializationVersion": "1.2.26",
+  "sourceMicroversion": "11f3bb5cca59c828b2b3493b",
+  "libraryVersion": 3149
+}

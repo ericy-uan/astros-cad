@@ -1,0 +1,6 @@
+stroke mm, slack allowance mm, taut deg, worst travel deg, sector reserve deg 11.074114103904021 0.55 84.60000000000001 88.80169049762605 31.198309502373945
+drum tangent XY, line to floor, line to stop 3.169636963055246 6.797308402774875 3.0999999999999996 0.8854999999999995
+per-leg budget at 25% stall, 65% efficiency 5.991863150000001
+post centre x,y, free span, buried-to-buried chord and arc length mm 18.067969134475998 1.45 26.32705736236137 45.70222128064158
+local ratio, index angle, shaft-side tip arc clearance 1.5957446808510638 65.0 4.083849164044942
+line clearance at neighbouring tangent 0.6846534196596711

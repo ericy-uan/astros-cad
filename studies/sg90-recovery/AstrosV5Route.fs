@@ -151,6 +151,43 @@ function stationV5(context is Context,id is Id,k,cutPorts,showLine)
         label(context,line1,"Tendon folded"~code,cyan);
     }
 }
+// Local power and control only. Fan the three leads through a split saddle on the
+// top of the motor keep-out. Use the opposite exit if the actual module differs.
+function wireRunV5(context is Context,id is Id,positive)
+{
+    const out = positive ? vector(1,0,0) : vector(-1,0,0);
+    const rise = vector(0,0,1);
+    const across = vector(0,1,0);
+    const side = positive ? 11 : 22;
+    const reach = positive ? 6.5 : 5;
+    const x = side+reach;
+    const col = [color(0.26,0.12,0.06),color(0.82,0.08,0.13),color(1,0.55,0.07)];
+    const tag = ["SG90 lead | return","SG90 lead | 4.8 V","SG90 lead | control"];
+    for(var j=0;j<3;j+=1)
+    {
+        var wId=id+("wire"~j);
+        var start=side*out+(j-1)*1.2*across+34.4*rise;
+        var p=start+(reach-4)*out;
+        var top=p+4*rise;
+        var end=top+4*out;
+        var a=bar(context,wId+"stub",start,p,0.55);
+        var b=bend(context,wId+"curve",p,out,top,0.55,90*degree);
+        var c=bar(context,wId+"vertical",end,end+9.1*rise,0.55);
+        opBoolean(context,wId+"one",{"tools":qUnion([a,b,c]),"operationType":BooleanOperationType.UNION});
+        label(context,a,tag[j],col[j]);
+    }
+    const pad=side-9;
+    var support=bar(context,id+"saddleBase",pad*out+38.4*rise,pad*out+41.4*rise,2.7);
+    fCuboid(context,id+"saddleTop",{"corner1":((pad-2.7)*out-3.6*across+41.2*rise)*millimeter,
+                                    "corner2":((x+2.3)*out+3.6*across+43.2*rise)*millimeter});
+    opBoolean(context,id+"saddle",{"tools":qUnion([support,qCreatedBy(id+"saddleTop",EntityType.BODY)]),"operationType":BooleanOperationType.UNION});
+    fCuboid(context,id+"window",{"corner1":((x-1.1)*out-2.3*across+41*rise)*millimeter,
+                                  "corner2":((x+1.1)*out+2.3*across+44*rise)*millimeter});
+    fCuboid(context,id+"slit",{"corner1":((x+0.8)*out-0.675*across+41*rise)*millimeter,
+                                "corner2":((x+3)*out+0.675*across+44*rise)*millimeter});
+    opBoolean(context,id+"open",{"targets":support,"tools":qUnion([qCreatedBy(id+"window",EntityType.BODY),qCreatedBy(id+"slit",EntityType.BODY)]),"operationType":BooleanOperationType.SUBTRACTION});
+    label(context,support,"SG90 lead | split saddle",color(0.21,0.53,0.57));
+}
 annotation { "Feature Type Name" : "Astros V5 cable and pin routing" }
 export const astrosV5Route = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
@@ -159,8 +196,11 @@ export const astrosV5Route = defineFeature(function(context is Context, id is Id
         definition.ports is boolean;
         annotation {"Name":"Show folded cord paths","Default":true}
         definition.cords is boolean;
+        annotation {"Name":"Route local servo lead from positive X end","Default":true}
+        definition.positiveEnd is boolean;
     }
     {
         for(var k=0;k<3;k+=1)
             stationV5(context,id+("leg"~k),k,definition.ports,definition.cords);
-    },{"ports":true,"cords":true});
+        wireRunV5(context,id+"servoLead",definition.positiveEnd);
+    },{"ports":true,"cords":true,"positiveEnd":true});

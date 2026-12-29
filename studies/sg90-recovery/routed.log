@@ -1,0 +1,50 @@
+Archive SHA256 576a0c5202ead1406f25fe60b855e71c7e4860f9e951df3302ac2ccf8cd71ca7
+39 solids, max diameter 65.79862315258407
+Arm 01 True 1 [23.5004 -3.      6.     32.4996  3.     46.    ]
+Arm 02 True 1 [-18.8479  18.8519   6.      -9.1521  29.6455  46.    ]
+Arm 03 True 1 [-18.8479 -29.6455   6.      -9.1521 -18.8519  46.    ]
+Astros access lid True 1 [-32. -32. 104.  32.  32. 111.]
+Astros unibody True 1 [-32. -32.   0.  32.  32. 108.]
+Fairlead 01 True 1 [16.018 -0.6    2.5   20.118  3.5    7.35 ]
+Fairlead 02 True 1 [-12.3397  12.8723   2.5     -8.2397  16.9723   7.35  ]
+Fairlead 03 True 1 [ -9.8282 -18.4223   2.5     -5.7282 -14.3223   7.35  ]
+Lock plunger 01 True 1 [24.5 -9.3 11.  27.5 -3.  14. ]
+Lock plunger 02 True 1 [-10.7769  23.3671  11.      -4.196   28.4657  14.    ]
+Lock plunger 03 True 1 [-21.804  -21.6662  11.     -15.2231 -16.5676  14.    ]
+Magnet 01 B True 1 [27.     -0.2     6.6716 29.      0.8     8.6716]
+Magnet 02 B True 1 [-15.1928  22.9827   6.6716 -13.3268  25.2147   8.6716]
+Magnet 03 B True 1 [-14.6732 -25.5147   6.6716 -12.8072 -23.2827   8.6716]
+Pin 01 True 1 [27.  -6.   9.5 29.   6.  11.5]
+Pin 02 True 1 [-19.6962  20.3827   9.5     -8.3038  28.1147  11.5   ]
+Pin 03 True 1 [-19.6962 -28.1147   9.5     -8.3038 -20.3827  11.5   ]
+Pin capture 01 True 1 [ 23.75 -10.3   10.25  28.25  -6.5   14.75]
+Pin capture 02 True 1 [-8.4958 23.8181 10.25   -2.9549 29.6152 14.75  ]
+Pin capture 03 True 1 [-23.0451 -21.2152  10.25   -17.5042 -15.4181  14.75  ]
+Pin seat 01 True 1 [23.75 -6.5  10.25 28.25 -6.   14.75]
+Pin seat 02 True 1 [-8.9288 23.5681 10.25   -6.2458 27.7152 14.75  ]
+Pin seat 03 True 1 [-19.7542 -21.4652  10.25   -17.0712 -17.3181  14.75  ]
+Plug 01 A · nonmagnetic True 1 [25.  -0.2 11.5 27.   0.8 13.5]
+Plug 02 A · nonmagnetic True 1 [-14.1928  21.2506  11.5    -12.3268  23.4827  13.5   ]
+Plug 03 A · nonmagnetic True 1 [-13.6732 -23.7827  11.5    -11.8072 -21.5506  13.5   ]
+SG90 - Common shaft · three outputs True 1 [-7.5993 -8.      4.2     7.5993  8.      9.8   ]
+SG90 - Floor cradle · PA6-GF True 1 [-26.   -8.5   2.5  13.    8.5  20.4]
+SG90 - Horn insert · fit sample True 1 [-7.8 -2.4  7.4  7.8  2.4 10. ]
+SG90 - Motor envelope · 33 × 13 × 28 True 1 [-22.   -6.5  10.4  11.    6.5  38.4]
+TPU 85A - Sole 01 True 1 [26.     -3.     41.5    31.6071  3.     47.1071]
+TPU 85A - Sole 02 True 1 [-18.3631  21.0167  41.5    -10.4019  28.8341  47.107 ]
+TPU 85A - Sole 03 True 1 [-18.3631 -28.8341  41.5    -10.4019 -21.0167  47.1071]
+Tendon folded 01 True 1 [-2.1084 -0.2     5.6    32.8993  6.997  14.0234]
+Tendon folded 02 True 1 [-16.5498  -3.642    5.6     -1.9086  28.5184  14.0234]
+Tendon folded 03 True 1 [-1.65498e+01 -2.85184e+01  5.60000e+00  4.50160e+00  9.80000e-03
+  1.40234e+01]
+Torsion spring - A True 1 [27.  -5.   9.5 29.   2.5 11.5]
+Torsion spring - B True 1 [-16.6651  22.1327   9.5     -9.1699  27.6147  11.5   ]
+Torsion spring - C True 1 [-18.8301 -26.3647   9.5    -11.3349 -20.8827  11.5   ]
+Static cradle and case vs shell and lid (floor bond is intended) SG90 - Floor cradle · PA6-GF vs Astros unibody
+min shaft clearance 0.39999961853027344 contacts {'Arm 02 vs Astros unibody', 'Arm 01 vs Astros unibody', 'Arm 03 vs Astros unibody'}
+lock contacts {'', 'Lock plunger 02 vs Pin seat 02', 'Lock plunger 01 vs Pin seat 01', 'Lock plunger 01 vs Pin capture 01', 'Lock plunger 03 vs Pin seat 03', 'Lock plunger 03 vs Pin capture 03', 'Lock plunger 02 vs Pin capture 02'} final {'station': 1, 'insertion_mm': np.float64(2.0), 'contact': 'Lock plunger 01 vs Pin seat 01', 'gap_to_arm': 0.04998619183676668}
+post x 18.067969134475998
+min line-line surface gap 0.6848401548255364
+nearest stationary except fairlead {'station': 1, 'part': 'Astros unibody', 'min_gap_mm': np.float64(0.8855339050292967), 'point_mm': '[28.   0.   5.8]'}
+pin events [(2, np.float64(-0.2), 'Lock plunger 02 vs Pin capture 02'), (3, np.float64(-0.2), 'Lock plunger 03 vs Pin capture 03'), (1, np.float64(-0.2), 'Lock plunger 01 vs Pin capture 01'), (2, np.float64(2.0), 'Lock plunger 02 vs Pin seat 02'), (3, np.float64(2.0), 'Lock plunger 03 vs Pin seat 03'), (1, np.float64(2.0), 'Lock plunger 01 vs Pin seat 01')]
+arm contacts [(np.float64(135.0), 'Arm 01 vs Astros unibody')]

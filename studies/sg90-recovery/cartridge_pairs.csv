@@ -1,0 +1,56 @@
+part_a,part_b,gap_mm,volume_overlap_mm3
+Lock plunger 02,Pin capture 02,0.199998753349755,0.0
+Lock plunger 02,Cross keeper 02,1.705395003415794e-07,0.0
+Lock plunger 02,Pin seat 02,0.19971541328307504,0.0
+Lock plunger 03,Pin capture 03,0.1999979785700462,0.0
+Lock plunger 03,Cross keeper 03,1.3251581619580097e-07,0.0
+Lock plunger 03,Pin seat 03,0.1997153477099322,0.0
+Lock plunger 01,Pin capture 01,0.19999980926513672,0.0
+Lock plunger 01,Cross keeper 01,0,0.0
+Lock plunger 01,Pin seat 01,0.19971556128716153,0.0
+Astros unibody,Pin capture 01,0.13047921214200056,0.0
+Astros unibody,Pin capture 02,0.13047869004847498,0.0
+Astros unibody,Pin capture 03,0.13047918241495024,0.0
+Astros unibody,Cross keeper 01,1.4000000953674316,0.0
+Astros unibody,Cross keeper 02,1.399999684300041,0.0
+Astros unibody,Cross keeper 03,1.399999222633418,0.0
+Astros unibody,Pin seat 01,0,0.0
+Astros unibody,Pin seat 02,0,4.186229361103957e-08
+Astros unibody,Pin seat 03,0,1.2666494953230318e-06
+Pin 01,Pin capture 01,0.5,0.0
+Pin 01,Pin seat 01,0.1496566142289383,0.0
+Pin 02,Pin capture 02,0.4999985624654364,0.0
+Pin 02,Pin seat 02,0.14965633418468685,0.0
+Pin 03,Pin capture 03,0.4999987161345168,0.0
+Pin 03,Pin seat 03,0.14965656089783336,0.0
+SG90 - Floor cradle · PA6-GF,Cross keeper 03,0.9747068792804221,0.0
+Torsion spring - A,Pin capture 01,1.5,0.0
+Torsion spring - A,Pin seat 01,1.011136539831525,0.0
+Torsion spring - B,Pin capture 02,1.4999989371804183,0.0
+Torsion spring - B,Pin seat 02,1.0111355870588976,0.0
+Torsion spring - C,Pin capture 03,1.4999988114401483,0.0
+Torsion spring - C,Pin seat 03,1.0111358106709685,0.0
+Pin capture 01,Keeper bushing 01,0.0299901628836875,0.0
+Pin capture 01,Cross keeper 01,0.09996840328817969,0.0
+Pin capture 01,Keeper spring envelope 01,0.2599209964602077,0.0
+Pin capture 01,Pin seat 01,0,0.0
+Pin capture 02,Keeper bushing 02,0.029990162883687423,0.0
+Pin capture 02,Cross keeper 02,0.09996840328817984,0.0
+Pin capture 02,Keeper spring envelope 02,0.2599209964602066,0.0
+Pin capture 02,Pin seat 02,0,0.0
+Pin capture 03,Keeper bushing 03,0.02999016288368734,0.0
+Pin capture 03,Cross keeper 03,0.09996840328817944,0.0
+Pin capture 03,Keeper spring envelope 03,0.2599209964602054,0.0
+Pin capture 03,Pin seat 03,0,0.0
+Keeper bushing 01,Cross keeper 01,0.10996485078687201,0.0
+Keeper bushing 01,Keeper spring envelope 01,0,0.0
+Keeper bushing 02,Cross keeper 02,0.10996485078687214,0.0
+Keeper bushing 02,Keeper spring envelope 02,0,0.0
+Keeper bushing 03,Cross keeper 03,0.10996485078687182,0.0
+Keeper bushing 03,Keeper spring envelope 03,0,0.0
+Cross keeper 01,Keeper spring envelope 01,0,0.0
+Cross keeper 01,Pin seat 01,0.9000000953674316,0.0
+Cross keeper 02,Keeper spring envelope 02,0,0.0
+Cross keeper 02,Pin seat 02,0.9000000953674313,0.0
+Cross keeper 03,Keeper spring envelope 03,0,0.0
+Cross keeper 03,Pin seat 03,0.9000000953674298,0.0

@@ -1,0 +1,4 @@
+kernel comparisons 98 pose checks 298 reverse overlap test 0.10000000000000142
+nominal spring N/mm 0.027275907379463456 force upper/lower 0.03545867959330249 0.017729339796651245
+ideal angular window deg, cord mismatch mm 1.012869044367702 0.08308612866400115
+steel pin, keeper grams 0.12064895005000001 0.0702310455 worst test case {'acceleration_g': 20, 'assumed_friction': 0.35, 'primary_inertia_N': 0.02366324052015665, 'keeper_inertia_N': 0.013774625647051501, 'min_pull_N_before_guide_drag': 0.03607377837781252, 'return_margin_N_before_guide_drag': 0.003954714149599744}

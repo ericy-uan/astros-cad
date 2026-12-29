@@ -1,0 +1,6 @@
+leg 1 intervals 286 not established 0 endpoint gaps [(134.99, 0.0009917, False), (134.999, 9.92e-05, False), (134.9995, 4.96e-05, False), (134.9999, 9.9e-06, False), (135, 0.0, True), (135.001, 0.0, True), (135.01, 0.0, True)]
+leg 2 intervals 286 not established 0 endpoint gaps [(134.99, 0.0009912, False), (134.999, 9.87e-05, False), (134.9995, 4.91e-05, False), (134.9999, 9.4e-06, False), (135, 0.0, True), (135.001, 0.0, True), (135.01, 0.0, True)]
+leg 3 intervals 286 not established 0 endpoint gaps [(134.99, 0.0009912, False), (134.999, 9.87e-05, False), (134.9995, 4.91e-05, False), (134.9999, 9.4e-06, False), (135, 0.0, True), (135.001, 0.0, True), (135.01, 0.0, True)]
+station, xmin, |Y|max, sector half-angle deg, lower bound on neighbour separation mm 1 23.49999916757232 3.0 7.2750052128269544 37.70319253606158
+station, xmin, |Y|max, sector half-angle deg, lower bound on neighbour separation mm 2 23.499998543179075 3.0000019196000483 7.275010009214462 37.70318953498071
+station, xmin, |Y|max, sector half-angle deg, lower bound on neighbour separation mm 3 23.49999854317908 3.000001818046445 7.275009765585172 37.70318963653432
