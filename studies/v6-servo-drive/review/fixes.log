@@ -1,0 +1,61 @@
+1. HINGE AXLE radius along y: [(-5.5, [(0.0, 1.04)]), (-4.5, [(0.0, 0.57)]), (-2, [(0.0, 0.57)]), (0, [(0.0, 0.57)]), (2, [(0.0, 0.57)]), (2.8, [(0.0, 1.04)]), (4.5, [(0.0, 1.04)])]
+   sleeve radius at y0 [(0.6, 1.0)]  arm bore at y0, y2.8: [[(1.0, 5.0)], [(1.0, 5.0)]]  cheek bore y-4.5, 4.5: [[(1.0, 5.0)], [(1.0, 5.0)]]
+
+2. DRUM  z runs at r3,45deg [(4.2, 7.4)]  r6 [(4.2, 9.8)]  horn insert on axis [] at r1.6 [(7.4, 10.0)] at r3 [(7.4, 10.0)]
+   centre bore radius [(4.5, [(1.25, 7.3)]), (5.8, [(1.25, 7.3)]), (7.2, [(1.25, 7.3)]), (7.6, [(7.2, 8.0)])]
+   motor envelope lowest Z 10.399999618530273 horn top 10.0 floor under drum: 2.5; drum bottom 4.199999809265137
+   Ø2.5 pin Z0-7.2 to present drum bore: 0.000 (bore r1.25 so it touches; open to Ø2.6-2.8)
+
+3. ANCHOR SPRING pockets in the drum. Line runs from R4 (55 deg ahead) to the rim at R7.5, z5.8
+   anchor-to-rim length 6.15, line passes 4.00 from the shaft axis
+   Ø2.6 bore walls: above/below 0.30 / 0.30 (drum plate Z4.2-7.4)
+   pocket from -1.5 to +2.5 along the line: outer corner radius 5.94 (plate R7.3), to next pocket 2.93, to Ø2.8 centre bore 1.30
+   pocket from -1.0 to +3.0 along the line: outer corner radius 6.19 (plate R7.3), to next pocket 3.35, to Ø2.8 centre bore 1.30
+   pocket from -0.5 to +3.5 along the line: outer corner radius 6.46 (plate R7.3), to next pocket 3.78, to Ø2.8 centre bore 1.30
+   pocket from +0.0 to +4.0 along the line: outer corner radius 6.76 (plate R7.3), to next pocket 4.21, to Ø2.8 centre bore 1.30
+   pocket from +0.5 to +4.5 along the line: outer corner radius 7.08 (plate R7.3), to next pocket 4.65, to Ø2.8 centre bore 1.39
+   pocket from +1.0 to +5.0 along the line: outer corner radius 7.42 (plate R7.3), to next pocket 5.08, to Ø2.8 centre bore 1.55
+
+4. LOCK PIN CUP proposal: cup back to y-10.9, pocket back y-10.2
+   Ø4.5 cup to y-10.3: gap to shell 0.130 at [ 28.25 -10.3   12.5 ] ; corner radius 30.07, bore 30.20
+   Ø4.5 cup to y-10.5: gap to shell 0.058 at [ 28.25 -10.5   12.5 ] ; corner radius 30.14, bore 30.20
+   Ø4.5 cup to y-10.6: gap to shell 0.022 at [ 28.25 -10.6   12.5 ] ; corner radius 30.17, bore 30.20
+   Ø4.5 cup to y-10.9: gap to shell 0.000 at [ 28.16 -10.9   11.87] ; corner radius 30.28, bore 30.20
+   rear part turned down to Ø3.8: corner radius at y-10.9 29.95
+   rear part turned down to Ø4.0: corner radius at y-10.9 30.05
+   longer cup to other parts: [(6.62, 'SG90 - Floor cradle · PA6-GF'), (7.2, 'Arm 01'), (7.2, 'Arm 02')]
+   and to swinging legs 0-135: 7.2
+   pin y range -9.3 -3.0 head radius 1.5  spring OD 2.65 in pocket Ø3.44; reset hole Ø1.76, so small coil must be over Ø1.8
+   pocket y runs beside the pin (x27.2) [(-10.3, -9.5)]
+
+5. PIN TIP TRACK: first arm surface met from y-3.6 at pin centre and +-0.7 round it, every deg. Depth below the y-3 face
+     0 deg [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+   109 deg [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), 9.0]
+   116 deg [np.float64(0.0), np.float64(0.0), 9.0, np.float64(0.0), 9.0]
+   120 deg [9.0, np.float64(0.0), 9.0, np.float64(0.0), 9.0]
+   133 deg [9.0, 9.0, 9.0, 9.0, 9.0]
+
+6. STOW DETENT at Z42
+   z40 arm x at y0/2.9 [(25.5, 30.5)] [(25.5, 30.5)]  pad []
+   z41 arm x at y0/2.9 [(25.5, 30.5)] [(25.5, 30.5)]  pad []
+   z42 arm x at y0/2.9 [(25.5, 29.99)] [(25.5, 29.99)]  pad [(29.99, 31.01)]
+   z43 arm x at y0/2.9 [(25.5, 26.57), (28.93, 28.99)] [(25.5, 28.99)]  pad [(28.99, 31.34)]
+   z45 arm x at y0/2.9 [(25.5, 26.99)] [(25.5, 26.99)]  pad [(26.99, 29.34)]
+   slot edge at z42, x30.9: y solid from [(-6.0, -3.4), (3.4, 6.0)]  slot top (z) at x31 [(17.6, 25.0)] +30
+    two side nibs on the slot edges, y3.4 to 2.8, x30.3-31.3, z41.5-42.5 [(0, 0.0), (0.5, 0.0), (1, 0.0), (2, 0.0), (3, 0.0), (4, 0.0), (5, 0.0), (6, 0.0), (8, 0.0), (10, 0.0), (15, 2.34), (30, 10.14), (60, 22.7), (100, 26.59), (135, 26.59)]
+    side nibs reaching only y2.9 [(0, 0.0), (0.5, 0.0), (1, 0.0), (2, 0.0), (3, 0.0), (4, 0.0), (5, 0.0), (6, 0.0), (8, 0.0), (10, 0.0), (15, 2.34), (30, 10.14), (60, 22.7), (100, 26.59), (135, 26.59)]
+    Ø2 x 1 magnet in a post behind the arm, x23.5-25.3, y+-1.5, z40.5-43.5 [(0, 0.2), (0.5, 0.46), (1, 0.72), (2, 1.25), (3, 1.77), (4, 2.29), (5, 2.8), (6, 3.32), (8, 4.35), (10, 5.37), (15, 7.87), (30, 14.84), (60, 24.83), (100, 25.62), (135, 25.62)]
+   magnet posts to servo envelope 12.68, to cradle 22.68
+
+7. REVIEW SUGGESTIONS. min gaps
+   drum lower lip Ø16, Z3.0-5.2: floor 0.5 below; [(5.2, 'SG90 - Floor cradle · PA6-GF'), (5.2, 'SG90 - Motor envelope · 33 × 13 × 28'), (8.08, 'Fairlead 01')] cords (r7.5 at z5.8) sit 0.4 above; legs 16.19
+   second cradle foot X11-13, Y-8.5 to -5 [(6.15, 'Fairlead 01'), (6.34, 'Tendon folded 01'), (6.5, 'Tendon folded 03')] legs 10.69 drum 4.08
+   second cradle foot X11-13, Y5 to 8.5 [(1.48, 'Tendon folded 01'), (4.14, 'Fairlead 01'), (8.43, 'Tendon folded 03')] legs 10.69 drum 4.08
+   second cradle foot X11-13, Y-8.5 to 8.5 [(0.0, 'Tendon folded 01'), (3.02, 'Fairlead 01'), (6.5, 'Tendon folded 03')] legs 10.5 drum 3.4
+   magnet bridges (V5 brake bridge shape, Z38-42) at all three legs: legs 0-135 0.3 | others [(11.96, 'SG90 - Motor envelope · 33 × 13 × 28'), (20.22, 'SG90 - Floor cradle · PA6-GF'), (23.27, 'Pin seat 01')]
+   side nibs outside the arm at X30.55-31.4, Z39-40.5, 0.2 past the arm edge: [(0, 0.05), (0.5, 0.0), (1, 0.0), (2, 0.0), (4, 0.0), (8, 0.0), (20, 4.05), (90, 24.11), (135, 24.11)]
+   axle hole Ø2.1 through the wall on the +y side: parts within reach [(3.2, 'Arm 01'), (3.7, 'Torsion spring - A'), (5.46, 'Magnet 01 B')]
+   cord at hub radius 4.7: outermost R 32.90
+   cord at hub radius 4.4: outermost R 32.60
+   leg angle change per 0.10 mm of stop height error: gap at 134 deg is 0.0988 mm, so 0.10 mm = about 1.0 deg
+   magnet pocket B to hub surface: 0.57 ; pin socket B to hub surface 0.87

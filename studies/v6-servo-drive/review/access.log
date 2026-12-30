@@ -1,0 +1,52 @@
+1. BASE RINGS: 0.1 glue + 3.6 deep, leg 1 every 0.5 deg
+  dish ring          min gap 2.17 at 135.0 deg, at [32.  -0.  -0.1]; lowest Z -3.70; touches only at 146.5 deg
+  cup ring + 6 ribs  min gap 2.17 at 135.0 deg, at [32.  -0.  -0.1]; lowest Z -3.70; touches only at 146.5 deg
+  floor on the axis: solid Z [(0.0, 2.5)] ; holes: none in the V5 STL
+
+2. STRAIGHT LIFT up the bore, every 0.5 mm. min gap (0 = blocked)
+  SG90 envelope  shell 7.25 | cartridges 2.97 | cradle 0.00 (lift 0.5, at [-22.   -6.5  20.4]) | arms 12.36
+  drum + horn    cradle 0.00 (lift 0.6, at [-4.3  6.8 10.4]) | shell 1.80 | fairleads 8.08 | cartridges 9.62
+  cradle         shell 0.50 (lift 0.5, at [-22.    0.8   3. ]) | cartridges 0.97 | fairleads 4.66
+  cradle opening at z15: x [(-26.0, -22.0), (11.0, 13.0)]  y at x0 [(-8.5, -6.5), (6.5, 8.5)]  at z6 x [(-26.0, -22.0)] | drum + horn Ø16
+  cradle underside over the drum: z [(10.4, 20.4)]
+
+3. HINGE AXLE sliding along the hinge line
+  slid +0.0: gap to outer wall 0.61
+  slid +4.0: gap to outer wall 0.00
+  slid +5.0: gap to outer wall 0.00
+  slid +5.3: gap to outer wall 0.00
+  slid +5.5: gap to outer wall 0.00
+  must slide 12 to clear the arm and both cheeks (9.3 to clear the arm and near cheek). Wall on this line [(11.3, 15.48)] , outside point 29.0 deg round from the leg
+
+4. TOOL LINES: Ø1 rod gap to each part under 1.0 (0 = blocked)
+  reset bead 1, straight down the bore: clear by 1 or more
+  reset bead 2, straight down the bore: clear by 1 or more
+  reset bead 3, straight down the bore: clear by 1 or more
+  reset bead 1 through the open leg slot from (45,-2,20): {'Astros unibody': 0.0, 'Pin seat 01': 0.4, 'Pin capture 01': 0.51}
+  reset bead 1 through the open leg slot from (45,0,20): {'Astros unibody': 0.0, 'Pin seat 01': 0.53, 'Pin capture 01': 0.83}
+  reset bead 1 through the open leg slot from (45,2,20): {'Astros unibody': 0.0, 'Pin seat 01': 0.84}
+  reset bead 1 through the open leg slot from (45,0,30): {'Astros unibody': 0.0}
+  reset bead 1 through the open leg slot from (45,-2,30): {'Astros unibody': 0.0}
+  hub cord port from outside, 45 deg down: clear by 1 or more
+  SG90 horn screw from below: floor closed; drum bore Ø2.5 z4.2-7.4 with a typical M2 pan head about Ø3.8
+  reset bead to cradle/servo: [3.05, 9.07, 0.97]
+
+5. LAUNCH TUBE: leg angle at which it passes the Ø66 envelope, and Ø65.8
+  R32.9 reached at 2.08 deg
+  R33.0 reached at 2.26 deg
+  folded radius: legs 32.64, cords 32.90, lid top Z111.0
+
+6. LOCK PIN pull and stow magnets (estimates)
+  gap 3.0: field 0.0148 T; flat-pole pull 0.15 mN, with 3x flux gathering 1.39 mN
+  gap 2.8: field 0.0175 T; flat-pole pull 0.21 mN, with 3x flux gathering 1.93 mN
+  gap 1.8: field 0.0466 T; flat-pole pull 1.53 mN, with 3x flux gathering 13.76 mN
+  gap 0.8: field 0.1721 T; flat-pole pull 20.83 mN, with 3x flux gathering 187.49 mN
+  against: pin weight 1.18 mN; cross-keeper rub 0.35 x 27-35 mN = 9.5-12.4 mN
+  two Ø2x1 N48 discs 0.2 apart: pull 0.86 N
+  two Ø2x1 N48 discs 0.3 apart: pull 0.70 N
+  two Ø2x1 N48 discs 0.5 apart: pull 0.49 N
+  two Ø2x1 N48 discs 0.7 apart: pull 0.35 N
+  two Ø2x1 N48 discs 1.0 apart: pull 0.22 N
+  two Ø2x1 N48 discs 1.5 apart: pull 0.11 N
+
+7. MASS with ring: base 283.2; {'dish PETG': 290.4, 'ribbed cup PETG': 286.1} before ballast; height 111+3.7 = 114.7
