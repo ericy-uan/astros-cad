@@ -1,6 +1,6 @@
 # V6 single-servo leg drive: fixes
 
-30 December 2026. Calculated and checked against exported parts. **All four fixes are now in the V6 CAD, but nothing has been printed or bench tested.** The design notes were written before that, so they still say the scripts are not compiled.
+30 December 2026. Calculated and checked against exported parts. **All four fixes and the new core are now in the V6 CAD, but nothing has been printed or bench tested.** The notes for the first four were written before that, so they still say the scripts are not compiled.
 
 One SG92R servo pulls three cords and opens all three legs.
 
@@ -10,18 +10,20 @@ One SG92R servo pulls three cords and opens all three legs.
 | [lock](lock/design.md) | 2 mm steel pin and light spring that lock each leg open | Fails at 20 g on one leg. Borderline at 5 g on one leg |
 | [cords](cords/design.md) | Short fishing-line link in each cord, which snaps if a leg jams | Must break between 6.0 and 9.5 N |
 | [support](support/design.md) | One screw clamping the drum to the servo, and proper servo mounts | Needs a 1000 g side pull test |
-| [vehicle](vehicle/design.md) | Mass, parts, cost and ten [bench tests](vehicle/bench_tests.md) | About 281 g before ballast. Cost will probably pass £400 |
+| [core](core/design.md) | Parachute plate, spine, lid screws and switch opening | About 2 times spare at 50 N by hand sums. Not pull tested |
+| [vehicle](vehicle/design.md) | Mass, parts, cost and ten [bench tests](vehicle/bench_tests.md) | About 293 g before ballast with the core in. Cost will probably pass £400 |
 
 ## Overlap check in Onshape
 
-`AstrosFullCheck.fs` tests all 49 parts against each other with the legs folded, then swings each leg to 15, 45, 90, 120 and 134 degrees against every part that does not move with it.
+`AstrosFullCheck.fs` tests all 65 parts against each other with the legs folded, then swings each leg to 15, 45, 90, 120 and 134 degrees against every part that does not move with it.
 
 - The only overlaps are with the drawn folded cords. That cord is drawn in its folded position only, so a swinging leg passes through it. Nothing else clashes.
 - With the dish ring fitted, the folded can is 114.7 mm tall (limit 115) and stays inside 66 mm diameter.
 - Not tested: legs against each other while moving, angles in between, bending, print tolerance, and wires or boards.
+- The finished core lifts out of the can, and the battery out of the core, without a clash.
 
 ## Still missing
 
-Parachute attachment, master switch opening, lid fixing and an internal spine. A hard landing on one leg will probably break it.
+Circuit board layout, wiring, and a check that the steel strip and battery do not weaken the radio or GPS. The master switch sizes are guesses until one is measured. A hard landing on one leg will probably break it.
 
 The scripts named `check_fit*.py` need the exported parts and the `review` folder of [v6-servo-drive](../v6-servo-drive). Replace `PROJECT` with your own path.
