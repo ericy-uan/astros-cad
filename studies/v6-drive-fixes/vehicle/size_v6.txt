@@ -1,0 +1,100 @@
+1. BALLAST STRIP, 25 x 5 mild steel, 0.981 g/mm, aim 325 g, leave alone if 308 to 342 g
+   weighed 240 g: L 85 mm, final 325 g, worst 320 to 330  (over 80: cut as two strips)
+   weighed 246 g: L 78 mm, final 325 g, worst 320 to 330
+   weighed 250 g: L 74 mm, final 325 g, worst 320 to 330
+   weighed 260 g: L 64 mm, final 325 g, worst 320 to 330
+   weighed 270 g: L 54 mm, final 325 g, worst 321 to 329
+   weighed 281 g: L 43 mm, final 325 g, worst 321 to 329
+   weighed 285 g: L 39 mm, final 325 g, worst 321 to 329
+   weighed 292 g: L 32 mm, final 325 g, worst 322 to 328
+   weighed 300 g: L 31 mm, final 332 g, worst 329 to 336
+   weighed 307 g: L 31 mm, final 339 g, worst 336 to 343
+   weighed 308 g: no strip
+   weighed 330 g: no strip
+   weighed 342 g: no strip
+   weighed 345 g: too heavy, take mass out
+   31 mm strip with screws 32 g: 20 g pull = 648 g on the scale; 340 g landing 54 N per screw, 6 MPa in a 3 mm plate
+   43 mm strip with screws 44 g: 20 g pull = 884 g on the scale; 340 g landing 74 N per screw, 8 MPa in a 3 mm plate
+   60 mm strip with screws 61 g: 20 g pull = 1218 g on the scale; 340 g landing 102 N per screw, 11 MPa in a 3 mm plate
+   80 mm strip with screws 80 g: 20 g pull = 1610 g on the scale; 340 g landing 134 N per screw, 15 MPa in a 3 mm plate
+   strip load at 20 g: 8.7 N; at a 340 g hard landing (buildability.md): 147 N, 74 N per M3 screw, 8 MPa bearing in 3 mm plate
+
+2. SERVO. Stall torque scaled in proportion to voltage (ASSUMED) against the 86.5 N mm adverse peak
+   weak SG90 clone 3.5 V  86 = 0.99x | 3.7 V  91 = 1.05x | 4.2 V 103 = 1.19x | 5.0 V 123 = 1.42x
+   SG90            3.5 V 129 = 1.49x | 3.7 V 136 = 1.57x | 4.2 V 154 = 1.79x | 5.0 V 184 = 2.13x
+   SG92R           3.5 V 179 = 2.07x | 3.7 V 189 = 2.18x | 4.2 V 215 = 2.48x | 5.0 V 255 = 2.95x
+   MG90S           3.5 V 129 = 1.49x | 3.7 V 136 = 1.57x | 4.2 V 154 = 1.79x | 5.0 V 184 = 2.13x
+   MG90D           3.5 V 150 = 1.74x | 3.7 V 159 = 1.84x | 4.2 V 180 = 2.08x | 5.0 V 215 = 2.48x
+   pass mark 2 x 86.5 = 173 at the voltage you fly. A servo that just makes 173 at 4.2 V makes 206 at 5.0 V and only 144 at 3.5 V
+   25 mm lever: 173 N mm at 4.2 V = 705 g on the scale
+   25 mm lever: 206 N mm at 5.0 V = 840 g on the scale
+   25 mm lever: 255 N mm at 5.0 V = 1041 g on the scale
+   with the OTHER JOBS' DRAFTS of 29 Dec (they may change): catch band 42 to 46 g, lock pin drag 1.66 N mm per leg, links from 5.0 N
+   catch 42 g, lock drag 0.00: 85 N mm, cord 3.79 N | servo at pass mark, 5 V 2.4x, good SG92R 3.0x | weakest link 1.32x
+   catch 42 g, lock drag 1.66: 95 N mm, cord 4.22 N | servo at pass mark, 5 V 2.2x, good SG92R 2.7x | weakest link 1.18x
+   catch 46 g, lock drag 0.00: 92 N mm, cord 4.09 N | servo at pass mark, 5 V 2.2x, good SG92R 2.8x | weakest link 1.22x
+   catch 46 g, lock drag 1.66: 102 N mm, cord 4.53 N | servo at pass mark, 5 V 2.0x, good SG92R 2.5x | weakest link 1.10x
+   the catch job's own model gives 101 N mm and 4.5 N at the top of its band: servo at pass mark 2.0x, good SG92R 2.5x, link of 5.0 N 1.11x, of 6.0 N 1.33x
+   straight from the cell at 3.5 V, 2 x 101 needs 242 N mm at 4.2 V: more than the SG92R catalogue figure of 215
+   if ALL legs are held shut and the servo is run: SG92R at 5 V pulls 11.4 N per cord, links break at 5.0 to 8.0 N
+
+3. CURRENT
+   nominal  stall: boost out 0.65 A of 1.0 A; cell gives 1.00 A for servo + 0.20 A for the rest = 1.20 A (cell: 0.6 A advised, 1.2 A max)
+   worst    stall: boost out 0.75 A of 1.0 A; cell gives 1.34 A for servo + 0.35 A for the rest = 1.69 A (cell: 0.6 A advised, 1.2 A max)
+   normal opening: current taken as proportional to torque (ASSUMED), 0.22 A at 5 V, cell gives 0.54 A with the electronics
+   nominal  average 204 mA: 3 h uses 612 mAh of 1200; runs 4.7 h on 80 % of the cell
+   worst    average 303 mA: 3 h uses 909 mAh of 1200; runs 3.2 h on 80 % of the cell
+
+4. BENCH TEST NUMBERS
+   catch job hold needed, 0.361 N                  0.361 N =    37 g
+   catch job band low                              0.410 N =    42 g
+   catch job band high                             0.450 N =    46 g
+   one leg at 20 g sideways, 4.55 N mm at Z40      0.154 N =    16 g
+   leg own weight, 1.605 g at 14.47, felt at Z40   0.008 N =     1 g
+   catch low limit with a magnet in the arm, 9.58 N mm at Z40  0.325 N =    33 g
+   hinge friction aim 0.5 N mm at Z40              0.017 N =     2 g
+   hinge friction limit 2.0 N mm at Z40            0.068 N =     7 g
+   link proof load, cords job                      4.512 N =   460 g
+   link low                                        5.000 N =   510 g
+   link high, cords job                            8.000 N =   815 g
+   fold-back push, 5 g landing shared by three     5.224 N =   533 g
+   parachute 50 N                                 50.000 N =  5097 g
+   battery 23 g at 20 g                            4.513 N =   460 g
+   strip at 20 g                                   8.675 N =   884 g
+   whole can 325 g at 20 g                        63.765 N =  6500 g
+   drop 0.10 m: hits at 1.4 m/s
+   drop 0.25 m: hits at 2.2 m/s
+   drop 0.50 m: hits at 3.1 m/s
+   drop 1.00 m: hits at 4.4 m/s
+   foam drop from 0.5 m: average g = 500 / stopping distance in mm, so 20 g needs 25 mm; 50 mm gives 10 g
+
+5. PARACHUTE, flat round, drag coefficient 0.75 (ASSUMED), can drag ignored
+   10 m/s: 297 mm at 325 g (289 at 308 g, 305 at 342 g)
+   12 m/s: 248 mm at 325 g (241 at 308 g, 254 at 342 g)
+   15 m/s: 198 mm at 325 g (193 at 308 g, 203 at 342 g)
+   250 mm: 11.9 m/s nominal; 10.6 to 13.6 for 308 to 342 g and drag 0.9 to 0.6
+   LIGHT DROP at a quarter of the flight mass: final speed is half. Speed read over the last 2 m:
+     from 4 m: flight 10 m/s reads 4.7, flight 12 m/s reads 5.3, flight 15 m/s reads 6.0
+     from 5 m: flight 10 m/s reads 4.9, flight 12 m/s reads 5.6, flight 15 m/s reads 6.5
+     from 6 m: flight 10 m/s reads 4.9, flight 12 m/s reads 5.8, flight 15 m/s reads 6.8
+   FULL MASS, speed read over the last 3 m (why a window drop cannot be judged on 10 to 15 m/s):
+     from 6 m: flight 10 m/s reads 7.6, flight 12 m/s reads 8.0, flight 15 m/s reads 8.4
+     from 9 m: flight 10 m/s reads 8.7, flight 12 m/s reads 9.6, flight 15 m/s reads 10.3
+     from 15 m: flight 10 m/s reads 9.6, flight 12 m/s reads 11.0, flight 15 m/s reads 12.5
+     from 20 m: flight 10 m/s reads 9.9, flight 12 m/s reads 11.5, flight 15 m/s reads 13.4
+
+6. TIPPING on flat ground, foot circle 51 (feet touch 48 to 54), sole plane 15 below the floor
+   centre at Z54.0: tips at 20 deg
+   centre at Z61.5: tips at 18 deg
+   centre at Z69.0: tips at 17 deg
+
+7. MONEY. Workbook v10 plus V6 changes. Prices marked in parts.md. The four other jobs are NOT in this sum
+   workbook 349.36, cuts -15.98, additions 18.29 / 51.79 / 81.29 (low / best / high)
+   total 351.67 / 385.17 / 414.67, left under 400: 48.33 / 14.83 / -14.67
+   without the two cuts, best guess: 401.15, left -1.15
+
+8. ARM GAP, arm 6.0 in fork 6.6 (0.30 each side)
+   nominal                              gap 0.30 each side
+   likely, arm +0.10 and slot -0.10     gap 0.20 each side
+   worst, arm +0.20 and slot -0.30      gap 0.05 each side
+   loose, arm -0.10 and slot +0.10      gap 0.40 each side

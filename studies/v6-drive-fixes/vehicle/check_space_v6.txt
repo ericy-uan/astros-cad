@@ -1,0 +1,12 @@
+strip, 80 long (chosen)
+   SG90 - Floor cradle · PA6-GF 1.89, CATCH bracket 3 (draft) 2.59, SG90 - Motor envelope · 33 × 13 × 28 3.00, Astros access lid 6.00, Astros unibody 6.68, Arm 03 6.72, TPU 85A - Sole 03 7.22
+second strip outside it, Z47 to 102, 55 long (chosen)
+   Arm 03 2.57, TPU 85A - Sole 03 3.03, CATCH bracket 3 (draft) 3.80, Astros access lid 5.23, Astros unibody 7.03, SG90 - Motor envelope · 33 × 13 × 28 11.75, CATCH bracket 1 (draft) 12.24
+REJECTED second strip, full 80 long
+   CATCH bracket 3 (draft) 0.00, Arm 03 2.36, TPU 85A - Sole 03 2.86, Astros unibody 4.37, Astros access lid 5.23, SG90 - Floor cradle · PA6-GF 6.21, SG90 - Motor envelope · 33 × 13 × 28 8.00
+battery 1200, X-13.5 to 21.5 (chosen)
+   CATCH bracket 2 (draft) 1.66, SG90 - Floor cradle · PA6-GF 1.89, CATCH bracket 1 (draft) 2.50, SG90 - Motor envelope · 33 × 13 × 28 3.00, Astros unibody 3.98, Arm 02 5.88, TPU 85A - Sole 02 6.37
+REJECTED battery centred, X-17.5 to 17.5
+   CATCH bracket 2 (draft) 0.03, SG90 - Floor cradle · PA6-GF 1.89, SG90 - Motor envelope · 33 × 13 × 28 3.00, CATCH bracket 1 (draft) 4.63, Astros unibody 4.75, Arm 02 5.58, TPU 85A - Sole 02 6.02
+REJECTED battery 2000 mAh, 36 x 7.5 x 60 (size assumed)
+   CATCH bracket 2 (draft) 0.03, SG90 - Floor cradle · PA6-GF 1.89, Astros unibody 2.00, CATCH bracket 1 (draft) 2.50, SG90 - Motor envelope · 33 × 13 × 28 3.00, Arm 02 4.03, TPU 85A - Sole 02 4.53

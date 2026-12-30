@@ -1,0 +1,24 @@
+V6 MASS, no ring. Calculated, nothing weighed. Waiting rows count as zero.
+  Printed, V6 keeps                            73.9   (68.4 to 78.3)
+  Hardware, V6 keeps                            0.9   (0.9 to 1.0)
+  V5 PLACEHOLDER, another job will replace      5.0   (4.6 to 5.3)
+  Electronics                                 118.0   (88.3 to 152.0)
+  Structure and recovery                       83.0   (59.0 to 103.0)
+  WAITING FOR ANOTHER JOB                       0.0   (0.0 to 0.0)
+  TOTAL before ballast 280.8 g | likely 265 to 296 | every row low/high 221 to 340
+  change 19.2 g to reach 300, 44.2 g to reach 325, room to 350 69.2 g
+
+WHAT-IF (best guess totals, before any strip)
+  as planned                                            280.8 g  strip 43 mm = 44 g
+  no aluminium core or acrylic plates                   228.8 g  strip 96 mm = 96 g, cut as two strips (design.md)
+  core swapped for 20 g of printed frame                248.8 g  strip 76 mm = 76 g
+  hatch magnets 23 g and carbon tape 15 g still fly     318.8 g  strip none needed
+  2000 mAh battery (34 g) instead of 1200, does not fit  291.8 g  strip 32 mm = 33 g
+  PETG dish base ring                                   288.0 g  strip 36 mm = 37 g
+
+CENTRE OF GRAVITY (heights of electronics, core and parachute are ASSUMED)
+  in rocket, no strip                    281 g  x +0.1  y +1.0  Z 69.9  (Z 61 to 79 if every assumed height is low/high)
+  in rocket, with strip                  325 g  x +0.0  y -0.7  Z 66.3  (Z 59 to 74 if every assumed height is low/high)
+  chute out, legs folded, with strip     300 g  x +0.1  y -0.8  Z 62.0  (Z 55 to 69 if every assumed height is low/high)
+  landed, legs open, with strip          300 g  x +0.1  y -0.8  Z 61.6  (Z 54 to 69 if every assumed height is low/high)
+  STL parts alone: 78.8 g at Z 53.0 (this one is measured geometry)
