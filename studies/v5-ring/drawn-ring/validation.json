@@ -1,0 +1,107 @@
+{
+ "cantilever": [
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 8,
+   "load_PL2_over_EI": 0.1,
+   "sim_mm": 1.465,
+   "theory_mm": 1.332,
+   "err_pct": 10
+  },
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 8,
+   "load_PL2_over_EI": 1,
+   "sim_mm": 12.303,
+   "theory_mm": 12.071,
+   "err_pct": 1.9
+  },
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 8,
+   "load_PL2_over_EI": 2,
+   "sim_mm": 19.929,
+   "theory_mm": 19.741,
+   "err_pct": 1
+  },
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 16,
+   "load_PL2_over_EI": 0.1,
+   "sim_mm": 1.422,
+   "theory_mm": 1.332,
+   "err_pct": 6.8
+  },
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 16,
+   "load_PL2_over_EI": 1,
+   "sim_mm": 12.234,
+   "theory_mm": 12.071,
+   "err_pct": 1.4
+  },
+  {
+   "strip": "film 50 um, 40 x 8 mm",
+   "elements": 16,
+   "load_PL2_over_EI": 2,
+   "sim_mm": 19.866,
+   "theory_mm": 19.741,
+   "err_pct": 0.6
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 12,
+   "load_PL2_over_EI": 0.1,
+   "sim_mm": 1.923,
+   "theory_mm": 1.798,
+   "err_pct": 7
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 12,
+   "load_PL2_over_EI": 1,
+   "sim_mm": 17.166,
+   "theory_mm": 16.296,
+   "err_pct": 5.3
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 12,
+   "load_PL2_over_EI": 2,
+   "sim_mm": 27.538,
+   "theory_mm": 26.65,
+   "err_pct": 3.3
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 24,
+   "load_PL2_over_EI": 0.1,
+   "sim_mm": 1.889,
+   "theory_mm": 1.798,
+   "err_pct": 5
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 24,
+   "load_PL2_over_EI": 1,
+   "sim_mm": 16.934,
+   "theory_mm": 16.296,
+   "err_pct": 3.9
+  },
+  {
+   "strip": "steel rib 0.08 x 6, 54 mm",
+   "elements": 24,
+   "load_PL2_over_EI": 2,
+   "sim_mm": 27.304,
+   "theory_mm": 26.65,
+   "err_pct": 2.5
+  }
+ ],
+ "vibration": {
+  "sim_Hz": 9.145114679738086,
+  "theory_Hz": 9.257966485809082,
+  "err_pct": -1.2189696975462017,
+  "energy_drift_pct": 5.941269698439555e-9,
+  "energy_band_pct": 9.622592172848024e-8
+ }
+}

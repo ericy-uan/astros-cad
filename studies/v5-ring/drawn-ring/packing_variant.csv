@@ -1,0 +1,16 @@
+set,crease,stack_mm,outer_R_mm,at_Z,spare_mm,heights_over_R33_pct,fits_R33,rib_push_on_cord_N,cord_tension_N,pin_load_with_20g_N,pin_design_load_x3_N,pin_1mm_bending_MPa,rib_packed_MPa,rib_safety
+as drawn,hard pressed,0.95,32.95,65.8,0.05,0.0,True,0.59,0.59,0.71,2.12,43.0,823,1.17
+as drawn,normal,0.95,32.95,65.8,0.05,0.0,True,0.59,0.59,0.71,2.12,43.0,823,1.17
+as drawn,springy,1.25,33.25,58.5,-0.25,17.7,False,0.59,0.59,0.71,2.12,43.0,823,1.17
+drawn + strips,hard pressed,1.08,33.08,65.8,-0.08,1.4,False,0.59,0.59,0.71,2.12,43.0,823,1.17
+drawn + strips,normal,1.08,33.08,65.8,-0.08,1.4,False,0.59,0.59,0.71,2.12,43.0,823,1.17
+drawn + strips,springy,1.25,33.25,58.5,-0.25,17.7,False,0.59,0.59,0.71,2.12,43.0,823,1.17
+materials study set,hard pressed,0.883,32.883,65.8,0.117,0.0,True,1.53,1.53,1.65,4.95,101.0,223,1.79
+materials study set,normal,0.883,32.883,65.8,0.117,0.0,True,1.53,1.53,1.65,4.95,101.0,223,1.79
+materials study set,springy,1.069,33.069,60.0,-0.069,31.2,False,1.53,1.53,1.65,4.95,101.0,223,1.79
+"materials study set, 0.15 cord",hard pressed,0.733,32.733,65.8,0.267,0.0,True,1.53,1.53,1.65,4.95,101.0,223,1.79
+"materials study set, 0.15 cord",normal,0.733,32.733,65.8,0.267,0.0,True,1.53,1.53,1.65,4.95,101.0,223,1.79
+"materials study set, 0.15 cord",springy,1.069,33.069,60.0,-0.069,29.8,False,1.53,1.53,1.65,4.95,101.0,223,1.79
+"materials study set, lip R60, 0.15 cord",hard pressed,0.733,32.733,65.7,0.267,0.0,True,1.14,1.14,1.26,3.78,77.0,174,2.3
+"materials study set, lip R60, 0.15 cord",normal,0.833,32.833,57.2,0.167,0.0,True,1.14,1.14,1.26,3.78,77.0,174,2.3
+"materials study set, lip R60, 0.15 cord",springy,1.183,33.183,57.2,-0.183,24.2,False,1.14,1.14,1.26,3.78,77.0,174,2.3

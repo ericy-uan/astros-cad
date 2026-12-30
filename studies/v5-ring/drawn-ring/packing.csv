@@ -1,0 +1,10 @@
+layout,crease,max_film_plies,max_gusset_plies,max_stack_mm,max_at_Z,max_at_c,worst_R_mm,heights_over_R33_pct,stack_at_cord_Z66,stack_above_Z90,pleat_crosses_fin_line_mm,crosses_above_Z
+as drawn in patterns.py (all one way),hard pressed,3,2,0.95,65.8,2.8,32.95,0.0,0.95,0.65,2.09,88.8
+as drawn in patterns.py (all one way),normal,3,2,1.0,65.8,30.6,33.0,0.0,1.0,0.8,2.09,88.8
+as drawn in patterns.py (all one way),springy,3,2,1.38,77.8,15.2,33.38,22.8,1.15,0.95,2.09,88.8
+alternating + - + -,hard pressed,5,2,0.95,65.8,2.8,32.95,0.0,0.95,0.55,0,
+alternating + - + -,normal,5,2,0.95,65.8,2.8,32.95,0.0,0.95,0.65,0,
+alternating + - + -,springy,5,2,1.25,58.5,3.3,33.25,17.7,1.15,0.95,0,
+mirrored + + - -,hard pressed,5,2,0.95,65.8,2.8,32.95,0.0,0.95,0.55,0,
+mirrored + + - -,normal,5,2,0.95,65.8,2.8,32.95,0.0,0.95,0.68,0,
+mirrored + + - -,springy,5,2,1.38,77.8,15.2,33.38,27.4,1.15,0.98,0,
