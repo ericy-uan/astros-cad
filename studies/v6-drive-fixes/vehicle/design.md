@@ -1,6 +1,6 @@
 # V6 mass, servo and power: the choice
 
-**Update, 30 Dec:** the spine, parachute attachment, switch opening and lid fixing now exist. See `../core/design.md`. The steel strip there is **31 mm**, not the length given below, because the dish ring and real part masses are now counted.
+**Update, 30 Dec:** the spine, parachute attachment, switch opening and lid fixing now exist. See `../core/design.md`. The steel strip there is **30 x 25 x 5 and sits inside the spine**, not the size and place given below, because the dish ring and real part masses are now counted.
 
 Tags: **[M]** measured from the CAD export, **[S]** sourced (links in `parts.md`), **[T]** team file, **[C]** calculated, **[A]** assumed. Nothing has been weighed or bench tested. Sums: `mass_v6.py`, `size_v6.py`, `check_space_v6.py`. Lengths in mm.
 
