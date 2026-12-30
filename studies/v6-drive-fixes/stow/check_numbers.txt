@@ -1,0 +1,94 @@
+1 HOLD (2 x 20 g about the hinge X28 Z10.5, worst direction)
+  arm 1192.4 mm3 at x27.97 z23.99; sole 83.3 mm3 at x28.65 z44.15
+  PETG, no screw           mass 1.679 g  need 9.79 N mm = 0.332 N at Z40
+  PETG + screw 0.15 g      mass 1.829 g  need 11.17 N mm = 0.379 N at Z40
+  PETG + screw 0.22 g      mass 1.899 g  need 11.81 N mm = 0.400 N at Z40
+  PA6-GF + screw 0.15 g    mass 1.936 g  need 11.73 N mm = 0.397 N at Z40
+  PA6-GF + screw 0.22 g    mass 2.006 g  need 12.37 N mm = 0.419 N at Z40
+
+2 MAGNET PULL (coaxial current-loop model, independent of the lead)
+  gap 1.90: 0.427 N; 1.75: 0.482; 2.05: 0.379 (+13 / -11 %); tape 0.05: -3.9 %
+  0.5 mm off line: -4.6 %
+  band 0.41-0.45 then +/-0.15: 0.364 to 0.509 N (needs 0.379)
+  margins on 20 g: band 2.17..2.38, drifted low 1.92 (PETG), 1.83 (PA6-GF+0.15), 1.74 (PA6-GF+0.22)
+  at 40 C (Br -0.12 %/K both magnets): force x0.953: band low 0.391 N = 2.06x; drifted low 0.347 N = 1.83x
+  at 50 C (Br -0.12 %/K both magnets): force x0.929: band low 0.381 N = 2.01x; drifted low 0.339 N = 1.79x
+  at 60 C (Br -0.12 %/K both magnets): force x0.906: band low 0.372 N = 1.96x; drifted low 0.330 N = 1.74x
+  drifted low AND PA6-GF + 0.22 g AND 50 C: 1.61x
+
+3 TUNING RANGE (skin 1.2..1.6, tape 0..0.2, recess 0.2; model scale 0.8..1.2; print error +/-0.15)
+  scale 0.8, skin err -0.15: reachable 0.356..0.588 N; tape on 1.6 skin for 0.43 N = -0.03 mm
+  scale 0.8, skin err +0.00: reachable 0.316..0.517 N; tape on 1.6 skin for 0.43 N = -0.18 mm
+  scale 0.8, skin err +0.15: reachable 0.281..0.455 N; tape on 1.6 skin for 0.43 N = -0.33 mm
+  scale 1.0, skin err -0.15: reachable 0.445..0.735 N; tape on 1.6 skin for 0.43 N = 0.24 mm
+  scale 1.0, skin err +0.00: reachable 0.394..0.646 N; tape on 1.6 skin for 0.43 N = 0.09 mm
+  scale 1.0, skin err +0.15: reachable 0.351..0.569 N; tape on 1.6 skin for 0.43 N = -0.06 mm
+  scale 1.2, skin err -0.15: reachable 0.534..0.882 N; tape on 1.6 skin for 0.43 N = 0.47 mm   CANNOT REACH 0.45
+  scale 1.2, skin err +0.00: reachable 0.473..0.775 N; tape on 1.6 skin for 0.43 N = 0.32 mm   CANNOT REACH 0.45
+  scale 1.2, skin err +0.15: reachable 0.421..0.683 N; tape on 1.6 skin for 0.43 N = 0.17 mm
+  lead design gap 1.90 untuned extreme: 0.328 .. 0.628 N
+
+4 SERVO (adverse friction and air, lock drag 1.66, 6 N/mm link, 0.08 cord error)
+  band top 0.450   peak 100.9 N mm, cord 4.51 N, home True
+      4.2 V: clone 1.02x, SG90 book 1.53x, SG92R 2.13x
+      3.5 V: clone 0.85x, SG90 book 1.28x, SG92R 1.77x
+      3.3 V: clone 0.80x, SG90 book 1.20x, SG92R 1.67x
+  drift 0.509      peak 111.4 N mm, cord 4.96 N, home True
+      4.2 V: clone 0.92x, SG90 book 1.39x, SG92R 1.93x
+      3.5 V: clone 0.77x, SG90 book 1.16x, SG92R 1.60x
+      3.3 V: clone 0.73x, SG90 book 1.09x, SG92R 1.51x
+  drift, 0 C       peak 115.9 N mm, cord 5.16 N, home True
+      4.2 V: clone 0.89x, SG90 book 1.33x, SG92R 1.85x
+      3.5 V: clone 0.74x, SG90 book 1.11x, SG92R 1.54x
+      3.3 V: clone 0.70x, SG90 book 1.05x, SG92R 1.45x
+  untuned 0.63     peak 132.3 N mm, cord 5.89 N, home True
+      4.2 V: clone 0.78x, SG90 book 1.17x, SG92R 1.62x
+      3.5 V: clone 0.65x, SG90 book 0.97x, SG92R 1.35x
+      3.3 V: clone 0.61x, SG90 book 0.92x, SG92R 1.27x
+  strongest catch with 2x, clone at 4.2 V: 0.161 N
+  strongest catch with 2x, SG90 book at 4.2 V: 0.313 N
+  strongest catch with 2x, SG92R at 4.2 V: 0.483 N
+  SG92R at 3.5 V: strongest catch with 2x: 0.380 N
+
+5 SAME CATCH WITH THE CORDS JOB VALUES (drum 7.4, hub 4.6, command 93 deg)
+  band top 0.450   peak 135.3 N mm, cord 6.36 N (link minimum 5.0), SG92R 1.58x
+  drift 0.509      peak 135.3 N mm, cord 6.36 N (link minimum 5.0), SG92R 1.58x
+  drift, 0 C       peak 135.3 N mm, cord 6.36 N (link minimum 5.0), SG92R 1.58x
+  untuned 0.63     peak 135.3 N mm, cord 6.36 N (link minimum 5.0), SG92R 1.58x
+  drift, link 3.5 N/mm: peak 113.0, cord 5.09, home True
+  drift, link 10.0 N/mm: peak 204.6, cord 9.61, home True
+
+6 END OF TRAVEL, 87.5 deg command
+  cord long 0.00: load 4.94, cord 1.93 N, left over 2.42 N mm
+  cord long 0.08: load 4.94, cord 1.52 N, left over 0.87 N mm
+
+7 CLEARANCES (own sampling of STL; bracket = back wall and two feet)
+  leg 1: min to bracket 0.10 at 0 deg; to servo box 10.40
+  leg 2: min to bracket 0.10 at 0 deg; to servo box 8.53
+  leg 3: min to bracket 0.10 at 0 deg; to servo box 8.53
+
+8 EXTRAS
+  cords values, band top 0.450 link  3.5: peak 102.2 N mm, cord 4.62 N, SG92R 2.10x, home True
+  cords values, band top 0.450 link  6.0: peak 102.0 N mm, cord 4.62 N, SG92R 2.10x, home True
+  cords values, band top 0.450 link 10.0: peak 102.1 N mm, cord 4.61 N, SG92R 2.10x, home True
+  cords values, drift 0.509    link  3.5: peak 112.6 N mm, cord 5.09 N, SG92R 1.90x, home True
+  cords values, drift 0.509    link  6.0: peak 112.9 N mm, cord 5.09 N, SG92R 1.90x, home True
+  cords values, drift 0.509    link 10.0: peak 112.0 N mm, cord 5.08 N, SG92R 1.91x, home True
+  cords values, drift, 0 C     link  3.5: peak 117.2 N mm, cord 5.28 N, SG92R 1.83x, home True
+  cords values, drift, 0 C     link  6.0: peak 117.3 N mm, cord 5.28 N, SG92R 1.83x, home True
+  cords values, drift, 0 C     link 10.0: peak 116.4 N mm, cord 5.28 N, SG92R 1.84x, home True
+  cords values, untuned 0.63   link  3.5: peak 134.0 N mm, cord 6.03 N, SG92R 1.60x, home True
+  cords values, untuned 0.63   link  6.0: peak 134.0 N mm, cord 6.04 N, SG92R 1.60x, home True
+  cords values, untuned 0.63   link 10.0: peak 134.0 N mm, cord 6.04 N, SG92R 1.60x, home True
+  with groove removed, PETG + screw 0.15 g    need 10.96 N mm = 0.372 N; drifted-low margin 1.96x
+  with groove removed, PETG + screw 0.22 g    need 11.60 N mm = 0.393 N; drifted-low margin 1.85x
+  with groove removed, PA6-GF + screw 0.15 g  need 11.52 N mm = 0.390 N; drifted-low margin 1.87x
+  two 3x1 N48 at 1.35: ratio 1.37
+  fraction of 0.427 N left at 2 / 6 deg: 0.46 / 0.13
+  clamp screw head to bracket: folded 0.90, min 0.70
+  leg 1 to feet only, 0..10 deg: 0.60
+  leg 2 to feet only, 0..10 deg: 0.60
+  leg 3 to feet only, 0..10 deg: 0.60
+  battery to bracket 2: 1.78
+  steel strip to bracket 3: 2.59
+  dipole field of one 4x2 at 35 mm on axis: about 126 uT (Earth about 50)

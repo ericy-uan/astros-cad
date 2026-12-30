@@ -1,0 +1,72 @@
+parsed: face 25.40 back 21.40 gapY 3.60 half 7.00 z 36.8..43.2 gap 1.90
+bracket volume 415.8 mm3 (0.53 g PETG), surface samples 13174
+
+=== body-finding points (all meshes that contain each) ===
+ k0 arm    ['Arm 01 (depth 2.50)']
+ k0 sole   ['TPU 85A - Sole 01 (depth 0.39)']
+ k0 spring ['Torsion spring - A (depth 0.20)']
+ k0 pin    ['Pin 01 (depth 1.00)']
+ k1 arm    ['Arm 02 (depth 2.50)']
+ k1 sole   ['TPU 85A - Sole 02 (depth 0.39)']
+ k1 spring ['Torsion spring - B (depth 0.20)']
+ k1 pin    ['Pin 02 (depth 1.00)']
+ k2 arm    ['Arm 03 (depth 2.50)']
+ k2 sole   ['TPU 85A - Sole 03 (depth 0.39)']
+ k2 spring ['Torsion spring - C (depth 0.20)']
+ k2 pin    ['Pin 03 (depth 1.00)']
+ shell     ['Astros unibody (depth 0.90)']
+ servo     ['SG90 - Motor envelope · 33 × 13 × 28 (depth 6.50)']
+ drum      ['SG90 - Common shaft · three outputs (depth 1.30)']
+
+=== sweep 0..135 (41 poses); gaps nominal; print-print gap with 0.15 growth = nominal-0.30 ===
+ bracket 1 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 1 x sole min gap 0.600 at 0 deg; overlaps none
+ bracket x cords clamp screw head (dia4, Z33.9) min 0.70 at 3.50 deg, overlap none
+ arm magnet 1 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+ bracket 2 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 2 x sole min gap 0.600 at 0 deg; overlaps none
+ arm magnet 2 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+ bracket 3 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 3 x sole min gap 0.600 at 0 deg; overlaps none
+ arm magnet 3 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+
+=== fixed parts: bracket and shell magnet against every other STL (folded pose), per station ===
+ station 1 shell magnet x shell gap 6.364, overlap points 0
+ station 1 bracket feet to bore 0.293
+ station 1: Astros unibody 0.29
+ station 2 shell magnet x shell gap 6.364, overlap points 0
+ station 2 bracket feet to bore 0.293
+ station 2: Astros unibody 0.29; SG90 - Motor envelope · 33 × 13 × 28 10.29
+ station 3 shell magnet x shell gap 6.364, overlap points 0
+ station 3 bracket feet to bore 0.293
+ station 3: Astros unibody 0.29; SG90 - Motor envelope · 33 × 13 × 28 10.29
+
+=== arm pocket inside the arm mesh, web to other surfaces ===
+ arm 1: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.714
+ arm 2: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.714
+ arm 3: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.714
+pocket volume expected 10.26 mm3
+
+=== hinge pin ===
+ pin 1 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 1 ['Torsion spring - A']
+ pin 2 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 2 ['Torsion spring - B']
+ pin 3 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 3 ['Torsion spring - C']
+
+=== slide the bracket in from the top (z offset 0..70) ===
+ station 1 blocked by: nothing
+ station 2 blocked by: nothing
+ station 3 blocked by: nothing
+
+=== battery / strip as now in vehicle/design.md (plan view, bracket with sloped corners) ===
+ battery X-13.5..21.5 to bracket 1: 4.17 (with 0.15 bracket growth 4.02)
+ battery X-13.5..21.5 to bracket 2: 1.81 (with 0.15 bracket growth 1.66)
+ steel strip to bracket 3: 2.60 (with 0.15 bracket growth 2.45)
+
+=== thicker skins: back face moves inwards; plan view against battery, strip and lead saddle ===
+ skin 1.6: back X21.4, battery to bracket 2 1.81, steel strip to bracket 3 2.60, servo lead saddle (X19.8, leg 1) 1.60
+ skin 1.8: back X21.2, battery to bracket 2 1.62, steel strip to bracket 3 2.40, servo lead saddle (X19.8, leg 1) 1.40
+ skin 2.0: back X21.0, battery to bracket 2 1.44, steel strip to bracket 3 2.20, servo lead saddle (X19.8, leg 1) 1.20
+ foot outer corner lies 13.5 deg from the leg line

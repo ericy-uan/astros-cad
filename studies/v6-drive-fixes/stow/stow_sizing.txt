@@ -1,0 +1,58 @@
+1 HOLD NEEDED (power off, 2 x 20 g, worst direction, by the magnet alone: friction is not counted)
+  PETG arm, nylon screw    leg 1.63 g: 9.76 N mm = 0.331 N at Z40 (34 g on a scale). Along the can only 0.02 N mm
+  PETG arm, steel screw    leg 1.80 g: 11.33 N mm = 0.384 N at Z40 (39 g on a scale). Along the can only 0.18 N mm
+  PA6-GF arm, nylon screw  leg 1.73 g: 10.30 N mm = 0.349 N at Z40 (36 g on a scale). Along the can only 0.02 N mm
+  PA6-GF arm, steel screw  leg 1.90 g: 11.86 N mm = 0.402 N at Z40 (41 g on a scale). Along the can only 0.18 N mm
+
+2 MAGNET PULL, calculated (treat as +-20 % until measured)
+  design gap 1.90 = skin 1.60 + recess 0.20 + tape 0.10: 0.428 N
+  gap mm : pull N   1.4: 0.65  1.5: 0.59  1.6: 0.55  1.7: 0.50  1.8: 0.46  1.9: 0.43  2.0: 0.40  2.1: 0.37  2.2: 0.34  2.3: 0.31  2.4: 0.29  3.0: 0.19  4.0: 0.10
+  0.5 mm sideways: -5 %. Gap -0.15 / +0.15: +13 / -11 %. One 0.05 tape layer: -3.9 %
+  pull left when the leg has opened 2 / 6 deg: 46 / 13 %
+  N35 shell magnet (Br 1.19): x0.88. N35 for both: x0.75
+  fit used in the FeatureScript, x = gap - 1.90: 0.428 * exp(-0.802 x + 0.052 x^2), good to 0.5 % from 1.2 to 2.8
+  band 0.41 to 0.45 N (42 to 46 g). After a further 0.15 mm change: 0.364 to 0.509 N
+  margin on 20 g, PA6-GF arm, steel screw: band 2.04x to 2.24x | bottom of band at 40 C 1.94x | after 0.15 mm 1.81x | both 1.73x
+  margin on 20 g, PETG   arm, steel screw: band 2.14x to 2.34x | bottom of band at 40 C 2.03x | after 0.15 mm 1.90x | both 1.81x
+  1.6 skin as printed, no tape, model +-20 % and gap +-0.15: 0.33 to 0.63 N
+
+3 CAN EVERY LEG BE TUNED?  model +-20 %, gap error +-0.15, 0 to 4 tape layers of 0.05
+  skins 1.2, 1.4, 1.6: 52 of 273 cases cannot reach the band
+  skins 1.2, 1.4, 1.6, 1.8, 2.0: 0 of 273 cases cannot reach the band
+  a print 0.15 fat on both faces of the 1.6 skin, no tape: 0.365 N. Same with the 1.4 skin: 0.428 N
+
+4 SERVO AND CORDS (drum 7.4, hub 4.6, lock pin drag included, 15 m/s). Spare at 4.2 V, and at 5 V with stall taken as proportional to voltage [A]
+  bottom of the band       0.410 N: cord 4.31 N (1.39x on a 6.0 N link), servo 96 N mm | weak clone 1.08 / 1.28x, book SG90 1.62 / 1.92x, SG92R 2.24 / 2.67x
+  top of the band          0.450 N: cord 4.62 N (1.30x on a 6.0 N link), servo 103 N mm | weak clone 1.00 / 1.19x, book SG90 1.51 / 1.79x, SG92R 2.09 / 2.49x
+  top, then 0.15 closer    0.509 N: cord 5.09 N (1.18x on a 6.0 N link), servo 113 N mm | weak clone 0.91 / 1.09x, book SG90 1.37 / 1.63x, SG92R 1.90 / 2.26x
+  never tuned, strongest   0.629 N: cord 6.04 N (0.99x on a 6.0 N link), servo 134 N mm | weak clone 0.77 / 0.91x, book SG90 1.15 / 1.37x, SG92R 1.60 / 1.90x
+  nominal case, top of the band: cord 3.54 N, servo 79 N mm
+  strongest catch that keeps 2x, weak clone: 0.159 N at 4.2 V, 0.215 N at 5 V (2x hold needs 0.402)
+  strongest catch that keeps 2x, book SG90 : 0.306 N at 4.2 V, 0.389 N at 5 V (2x hold needs 0.402)
+  strongest catch that keeps 2x, SG92R     : 0.476 N at 4.2 V, 0.593 N at 5 V (2x hold needs 0.402)
+  servo must stall at 206 N mm or more at the voltage you fly. That is 173 at 4.2 V if you fly 5 V
+  step by step check with cords 0.08 out, catch 0.45 N: peak 102 N mm, cord 4.61 N, all legs home True
+  step by step check with cords 0.08 out, catch 0.63 N: peak 134 N mm, cord 6.04 N, all legs home True
+
+5 PULL TEST IN THE FINISHED CAN: the hinge and the lock pin add to the reading
+  nominal  drag at Z40 0.044 N = 5 g, so a 42 g reading could be a 37 g magnet
+  adverse  drag at Z40 0.134 N = 14 g, so a 42 g reading could be a 28 g magnet
+  the leg lying level adds about 1.0 g at Z40
+
+6 HINGE SPRINGS AND THE STOP
+  each 1 N mm of opening spring needs 2 N mm more catch: 0.068 N at Z40
+  end of travel at 94.5 deg: cords leave 2.33 N or more [J], 1.32 N is needed, so 3.7 N mm or more presses the leg on its stop
+
+7 COMPARISON: strongest / weakest pull. The SG92R leaves room for 1.18 at 4.2 V, 1.47 at 5 V
+  PETG bump, 1.0 thick strip, 0.9 deflection: ratio 3.7. Friction alone after tuning 1.46
+  0.5 mm wire, 1.2 deflection: ratio 1.9. Friction alone after tuning 1.46
+  TPU bump: loses 26 % of its squeeze in 3 days [S]: ratio 1.35 before print error or friction
+  magnet pair: 1.27 from gap error. Two 3x1 magnets: 1.37. No friction term
+
+8 STRAY FIELD on the can axis (dipole estimate; the Earth is about 50 uT)
+  Z60: 527 uT folded, 432 with the legs open
+  Z75: 193 uT folded, 152 with the legs open
+  Z95: 53 uT folded, 41 with the legs open
+
+9 BRACKET
+  glue area 44 mm2. A 30 N thumb push [A]: 0.69 MPa on the glue, about 6 MPa in the back wall (simple beam)

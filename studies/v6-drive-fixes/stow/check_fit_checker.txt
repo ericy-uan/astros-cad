@@ -1,0 +1,33 @@
+parsed: face 25.40 back 21.40 gapY 3.60 half 7.00 z 36.8..43.2 gap 1.90
+bracket volume 427.7 mm3 (0.54 g PETG), surface samples 13324
+
+=== body-finding points (all meshes that contain each) ===
+ k0 arm    ['Arm 01 (depth 2.50)']
+ k0 sole   ['TPU 85A - Sole 01 (depth 0.39)']
+ k0 spring ['Torsion spring - A (depth 0.20)']
+ k0 pin    ['Pin 01 (depth 1.00)']
+ k1 arm    ['Arm 02 (depth 2.50)']
+ k1 sole   ['TPU 85A - Sole 02 (depth 0.39)']
+ k1 spring ['Torsion spring - B (depth 0.20)']
+ k1 pin    ['Pin 02 (depth 1.00)']
+ k2 arm    ['Arm 03 (depth 2.50)']
+ k2 sole   ['TPU 85A - Sole 03 (depth 0.39)']
+ k2 spring ['Torsion spring - C (depth 0.20)']
+ k2 pin    ['Pin 03 (depth 1.00)']
+ shell     ['Astros unibody (depth 0.90)']
+ servo     ['SG90 - Motor envelope � 33 � 13 � 28 (depth 6.50)']
+ drum      ['SG90 - Common shaft � three outputs (depth 1.30)']
+
+=== sweep 0..135 (41 poses); gaps nominal; print-print gap with 0.15 growth = nominal-0.30 ===
+ bracket 1 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 1 x sole min gap 0.600 at 0 deg; overlaps none
+ bracket x cords clamp screw head (dia4, Z33.9) min 0.70 at 3.50 deg, overlap none
+ arm magnet 1 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+ bracket 2 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 2 x sole min gap 0.600 at 0 deg; overlaps none
+ arm magnet 2 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+ bracket 3 x arm  min gap 0.100 at 0 deg; overlaps none
+ bracket 3 x sole min gap 0.600 at 0 deg; overlaps none
+ arm magnet 3 x bracket min 0.300 at 0 deg; x shell min 1.900 at 7 deg, overlap none
+
+=== fixed parts: bracket and shell magnet against every other STL (folded pose), per station ===

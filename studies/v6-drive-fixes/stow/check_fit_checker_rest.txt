@@ -1,0 +1,56 @@
+parsed: face 25.40 back 21.40 gapY 3.60 half 7.00 z 36.8..43.2 gap 1.90
+bracket volume 427.7 mm3 (0.54 g PETG), surface samples 13324
+
+=== body-finding points (all meshes that contain each) ===
+ k0 arm    ['Arm 01 (depth 2.50)']
+ k0 sole   ['TPU 85A - Sole 01 (depth 0.39)']
+ k0 spring ['Torsion spring - A (depth 0.20)']
+ k0 pin    ['Pin 01 (depth 1.00)']
+ k1 arm    ['Arm 02 (depth 2.50)']
+ k1 sole   ['TPU 85A - Sole 02 (depth 0.39)']
+ k1 spring ['Torsion spring - B (depth 0.20)']
+ k1 pin    ['Pin 02 (depth 1.00)']
+ k2 arm    ['Arm 03 (depth 2.50)']
+ k2 sole   ['TPU 85A - Sole 03 (depth 0.39)']
+ k2 spring ['Torsion spring - C (depth 0.20)']
+ k2 pin    ['Pin 03 (depth 1.00)']
+ shell     ['Astros unibody (depth 0.90)']
+ servo     ['SG90 - Motor envelope � 33 � 13 � 28 (depth 6.50)']
+ drum      ['SG90 - Common shaft � three outputs (depth 1.30)']
+
+=== sweep 0..135 (41 poses); gaps nominal; print-print gap with 0.15 growth = nominal-0.30 ===
+
+=== fixed parts: bracket and shell magnet against every other STL (folded pose), per station ===
+ station 1 shell magnet x shell gap 6.364, overlap points 0
+ station 1 bracket feet to bore 0.093
+ station 1: Astros unibody 0.09
+ station 2 shell magnet x shell gap 6.364, overlap points 0
+ station 2 bracket feet to bore 0.093
+ station 2: Astros unibody 0.09; SG90 - Motor envelope � 33 � 13 � 28 10.29
+ station 3 shell magnet x shell gap 6.364, overlap points 0
+ station 3 bracket feet to bore 0.093
+ station 3: Astros unibody 0.09; SG90 - Motor envelope � 33 � 13 � 28 10.29
+
+=== arm pocket inside the arm mesh, web to other surfaces ===
+ arm 1: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.756
+ arm 2: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.756
+ arm 3: pocket surface points inside arm 7560 of 7560; min web to any surface except inner face 0.756
+pocket volume expected 9.65 mm3
+
+=== hinge pin ===
+ pin 1 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 1 ['Torsion spring - A']
+ pin 2 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 2 ['Torsion spring - B']
+ pin 3 y -6.000..6.000  (y,r) levels [(-6.0, 0.0), (-6.0, 1.0), (-5.05, 0.55), (-5.05, 1.0), (2.55, 0.55), (2.55, 1.0), (6.0, 0.0), (6.0, 1.0)]
+ spring at station 3 ['Torsion spring - C']
+
+=== slide the bracket in from the top (z offset 0..70) ===
+ station 1 blocked by: nothing
+ station 2 blocked by: nothing
+ station 3 blocked by: nothing
+
+=== battery / strip as now in vehicle/design.md (plan view, bracket with sloped corners) ===
+ battery X-13.5..21.5 to bracket 1: 4.17 (with 0.15 bracket growth 4.02)
+ battery X-13.5..21.5 to bracket 2: 1.81 (with 0.15 bracket growth 1.66)
+ steel strip to bracket 3: 2.60 (with 0.15 bracket growth 2.45)
