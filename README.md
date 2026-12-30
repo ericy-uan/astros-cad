@@ -7,7 +7,7 @@
 | Study, 29 to 30 December 2026 | Result |
 |---|---|
 | [V6 base shapes](studies/v6-base-shapes/README.md) | Three buildable rings add about 4 to 6% drag. They cannot be told apart |
-| [V6 leg drive fixes](studies/v6-drive-fixes/README.md) | Four fixes designed and checked on paper. Not yet in the CAD |
+| [V6 leg drive fixes](studies/v6-drive-fixes/README.md) | Four fixes, now in the V6 CAD with no part clashes found. Not built or tested |
 | [V6 leg drive review](studies/v6-servo-drive/README.md) | First version was not ready to print |
 | [V5 fold-out ring](studies/v5-ring/README.md) | **Did not pass.** Too big when folded, and opening is unproven |
 
