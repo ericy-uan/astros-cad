@@ -1,0 +1,61 @@
+1 LAYOUT  withdrawn pin y -13.0 to -3.0 | locked y -8.5 to 1.5 | bore end y -15.4
+  shell left outside the bore end: 0.87 mm
+  hub web outside / inside the socket: 0.52 bare (1.15 with boss) / 0.63
+
+2 DOES IT DROP IN?  worst corner of: hole position +-0.1 in both directions, stop +-1 deg, hinge play 0.05
+  old pin 1.5 in 1.6       margin nominal +0.050, worst -0.179 mm -> CAN MISS | worst leg locks 3.0 deg short of its stop
+  new, no early set        margin nominal +0.200, worst -0.029 mm -> CAN MISS | worst leg locks 0.8 deg short of its stop
+  new, set 1.5 deg early   margin nominal +0.200, worst +0.025 mm -> drops in | worst leg locks 2.3 deg short of its stop
+  same sum, other errors (socket 2.3, then opened to 2.4):
+    0.1 out on shell AND on arm          -0.116, -0.066 mm
+    stop 2 deg out (0.2 of stop height)  -0.010, +0.040 mm
+    hinge play 0.10                      -0.025, +0.025 mm
+  a pin can sit in the socket from 129.4 to 137.6 deg
+  free play of a locked leg: nominal 5.6 deg back from the stop (foot 3.5 mm), worst 8.1 deg (5.2 mm)
+
+3 SPRING  0.15 wire, OD 1.85, 11 active + 2 end coils, free 8.0
+  nominal    k 0.093 N/mm | force withdrawn 0.52 N, locked 0.10 N | 20 g on pin 0.048 N, held 2.1x | shear when solid 809 MPa
+             time to drop 4.5 mm: about 2.1 ms
+  soft -25%  k 0.069 N/mm | force withdrawn 0.39 N, locked 0.08 N | 20 g on pin 0.048 N, held 1.6x | shear when solid 607 MPa
+             time to drop 4.5 mm: about 2.4 ms
+  stiff +25% k 0.116 N/mm | force withdrawn 0.65 N, locked 0.13 N | 20 g on pin 0.048 N, held 2.6x | shear when solid 1011 MPa
+             time to drop 4.5 mm: about 1.9 ms
+  at the edges of the size limits:
+    free 8.0, OD 1.90, soft 25%              withdrawn 0.36 N (36 g), locked 0.070 N (7.1 g) = 1.45x the pin at 20 g
+    free 8.5, OD 1.75                        withdrawn 0.68 N (69 g), locked 0.178 N (18.1 g) = 3.67x the pin at 20 g
+    OLD limit free 7.5, soft 25%: rejected   withdrawn 0.35 N (36 g), locked 0.042 N (4.2 g) = 0.86x the pin at 20 g
+  side knock that could throw the pin right out, no friction, nominal: 3.4 m/s (spring gives way above 42 g)
+  side knock that could throw the pin right out, no friction, soft: 2.9 m/s (spring gives way above 32 g)
+  solid length 1.95, space 2.40 withdrawn, 2.10 if the leg leans 0.3 on the pin | pin can be pushed 0.45 past flush for reset
+
+4 DRAG ON THE SERVO  (pin presses the leg sideways, so both faces rub)
+  nominal: 0.66 N mm per leg, +3.5 N mm at the servo: 60.7 -> 64.2 | clone 1.60x, SG90 2.41x, SG92R 3.34x
+  adverse: 1.66 N mm per leg, +9.8 N mm at the servo: 86.5 -> 96.3 | clone 1.07x, SG90 1.60x, SG92R 2.23x
+
+5 STRENGTH  load tries to fold the leg; the whole load goes through the pin
+  working length hub 4.2, shell guide 4.9 | effective area hub 3.2, guide 3.7 mm2 (old lock 1.1)
+  case                 foot    pin | plain bearing old/hub | all yielded: old, hub, guide | first peak: hub, guide | pin shear, bending
+  5 g, three legs       5.2     45 |   16    5 |   43   14   12 |   24   20 |   14   63
+  5 g, one leg         17.2    149 |   52   18 |  140   47   40 |   78   66 |   47  206
+  20 g, three legs     20.9    181 |   64   22 |  171   57   49 |   96   81 |   58  251
+  20 g, one leg        68.7    595 |  209   71 |  561  188  159 |  314  265 |  189  825
+  load at which the whole hole has yielded (NOT the start of damage), and the g it equals (material values sourced in options.md):
+   old lock, PETG 47          50 N =  1.7 g on one leg,  5.5 g shared by three
+   shell guide, PETG 47      175 N =  5.9 g on one leg, 19.4 g shared by three
+   hub, PA6-GF dry 80        252 N =  8.5 g on one leg, 27.9 g shared by three
+   hub, PA6-GF soaked 40     126 N =  4.2 g on one leg, 13.9 g shared by three
+   hub, PETG 47              148 N =  5.0 g on one leg, 16.4 g shared by three
+  load at which the hottest point first yields:
+   shell guide, PETG 47          105 N =  3.5 g on one leg, 11.6 g shared by three
+   shell guide, PETG 30 upright   67 N =  2.3 g on one leg,  7.4 g shared by three
+   hub, PA6-GF dry 80            152 N =  5.1 g on one leg, 16.7 g shared by three
+   hub, PA6-GF soaked 40          76 N =  2.6 g on one leg,  8.4 g shared by three
+   hub, PETG 47                   89 N =  3.0 g on one leg,  9.8 g shared by three
+  worst fit, leg leaning 0.3 away from the pin: shell guide PETG 47 5.3 g on one leg, hub dry 8.1, hub soaked 4.1
+  arm beam 6 x 5 at 20 g on one leg: 67 MPa bending
+
+6 LOCK CHECK WITH THE ROD: from the outside of the wall to the pin tip along the lock line
+  locked 17.2 mm deep, not locked 21.7 mm deep
+  15.7 mm deep means the rod is stopped by the side of the arm: the leg is not open
+  reset: lift the leg 11 deg from the stop before pulling the rod out; the rod lets it go about 16
+  drill reach from outside to the bore end: 34.1 mm (a 2.1 jobber drill is about 49 long overall [assumed standard size])

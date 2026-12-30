@@ -1,0 +1,65 @@
+derived: x0 23.60 top 14.90 rear -13.00 deep -15.40 socket (27.926, 7.673) reach 2.828 wall outside hole 0.873 held 5.20
+--- arm rework ---
+fill volume 36.7 mm3; outside arm mesh 29.53 mm3; of that outside old magnet/plug bodies 23.91 mm3
+old pocket volume not covered by fill: 0.00 mm3
+lump 23.3 mm3, shared with arm 18.6 mm3, new 4.7 mm3
+hinge bore radius at y=-2.9 about 1.01
+hinge bore radius at y=0.0 about 1.01
+web socket to hinge axis 1.678, mouth to hinge axis 1.378
+--- pin face support: share of the 2 mm pin end over solid arm (y=-2.95 and -2.6) ---
+y -2.95 85:0.98 87.5:0.95 90:0.93 92.5:0.88 95:0.86 97.5:0.82 100:0.76 102.5:0.70 105:0.47 107.5:0.42 110:0.37 112.5:0.28 115:0.24 117.5:0.20 120:0.13 122.5:0.08 125:0.00 127.5:0.00 130:0.00 132.5:0.00 135:0.00
+y -2.6 90:0.98 92.5:0.96 95:0.93 97.5:0.89 100:0.87 102.5:0.83 105:0.78 107.5:0.72 110:0.68 112.5:0.43 115:0.39 117.5:0.30 120:0.27 122.5:0.22 125:0.15 127.5:0.11 130:0.01 132.5:0.00 135:0.00
+--- static: new shell parts and loose parts against every STL body kept (grid 0.25) ---
+  leg 1 pin+spring overlaps Astros unibody: 636 points
+  leg 2 pin+spring overlaps Astros unibody: 622 points
+  leg 3 pin+spring overlaps Astros unibody: 618 points
+static done
+--- clearances from exact mesh distance (mm), legs swept 0..135 step 2.5, all three legs ---
+  arm x shell, 135                                 0.000 at 135 deg leg 1
+  arm x shell, to 132.5                            0.245 at 132.5 deg leg 2
+  arm x own pad                                    0.300 at 85 deg leg 3
+  lump x shell                                     0.300 at 115 deg leg 3
+  lump x own pad                                   0.300 at 135 deg leg 2
+  lump x folded tendon (0 deg)                     0.700 at 0 deg leg 3
+  lump x own hinge pin                             1.649 at 17.5 deg leg 3
+  arm x own block                                  3.000 at 117.5 deg leg 3
+  lump x own block                                 3.000 at 60 deg leg 2
+  lump x Fairlead 02                               3.837 at 67.5 deg leg 2
+  lump x Fairlead 01                               3.837 at 67.5 deg leg 1
+  lump x Fairlead 03                               3.837 at 67.5 deg leg 3
+--- static distances ---
+  block/pad 1 x hinge pin 1: 0.000
+  block/pad 2 x hinge pin 2: 0.000
+  block/pad 3 x hinge pin 3: 0.000
+--- containment check: pushed-back pin / block corner inside arm at any angle ---
+pin tip inside arm at none
+--- dropped pin y -8.5..1.5 against the reworked arm, angle window ---
+  nominal r1.00 fits for angles (np.float64(130.5), np.float64(136.5))
+  socket printed 0.15 small (effective pin r1.15) fits for angles (np.float64(133.5), np.float64(133.5))
+--- blind hole wall, entry hole and rod path ---
+  leg 1: 0.30 mm wall round blind hole, missing points 0 
+  leg 1: 0.60 mm wall round blind hole, missing points 0 
+  leg 1: 0.85 mm wall round blind hole, missing points 33 (array([27.22, -5.9 , 11.04]), array([27.46, -3.4 , 11.28]))
+  leg 1 far cheek solid round entry hole (r to 1.8): 0.606
+  leg 2: 0.30 mm wall round blind hole, missing points 0 
+  leg 2: 0.60 mm wall round blind hole, missing points 0 
+  leg 2: 0.85 mm wall round blind hole, missing points 33 (array([27.22, -5.9 , 11.04]), array([27.46, -3.4 , 11.28]))
+  leg 2 far cheek solid round entry hole (r to 1.8): 0.606
+  leg 3: 0.30 mm wall round blind hole, missing points 0 
+  leg 3: 0.60 mm wall round blind hole, missing points 0 
+  leg 3: 0.85 mm wall round blind hole, missing points 33 (array([27.22, -5.9 , 11.04]), array([27.46, -3.4 , 11.28]))
+  leg 3 far cheek solid round entry hole (r to 1.8): 0.606
+done
+=== DETAIL ===
+pin footprint over arm outline, ignoring socket: fully supported at every angle
+near cheek solid x runs at z=12.5 [(np.float64(9.5), np.float64(10.2)), (np.float64(11.8), np.float64(16.661))]
+near cheek solid x runs at z=10.5 [(np.float64(9.5), np.float64(12.0)), (np.float64(14.0), np.float64(16.661))]
+near cheek solid runs from pin axis towards hinge axis [(np.float64(0.8), np.float64(1.828)), (np.float64(3.828), np.float64(5.0))]
+far cheek solid x runs at z=12.5 [(np.float64(9.5), np.float64(10.2)), (np.float64(11.8), np.float64(16.661))]
+far cheek solid x runs at z=10.5 [(np.float64(9.5), np.float64(12.0)), (np.float64(14.0), np.float64(16.661))]
+far cheek solid runs from pin axis towards hinge axis [(np.float64(0.8), np.float64(1.828)), (np.float64(3.828), np.float64(5.0))]
+runs along +y from y=6.05 outward on hinge axis: [(np.float64(5.25), np.float64(9.425))]
+runs along +y from y=6.05 outward on pin axis: [(np.float64(9.302), np.float64(12.593))]
+runs along -y from y=-6.05 outward on hinge axis: [(np.float64(5.25), np.float64(9.425))]
+runs along -y from y=-6.05 outward on pin axis: [(np.float64(9.302), np.float64(12.593))]
+wall exit y at x=26: 18.65, at x=28: 15.49

@@ -1,0 +1,69 @@
+LOCK AXIS x26 z12.5 along +y from y=-20 (subtract 20)
+   Lock plunger 01            [(np.float64(10.687), np.float64(16.987))]
+   Astros unibody             [(np.float64(1.36), np.float64(4.655)), (np.float64(35.319), np.float64(38.614))]
+   Arm 01                     [(np.float64(16.987), np.float64(19.787))]
+   Plug 01 A · nonmagnetic    [(np.float64(19.787), np.float64(20.787))]
+HINGE AXIS x28 z10.5 along +y from y=-20 (subtract 20)
+   Astros unibody             [(np.float64(4.534), np.float64(8.718)), (np.float64(31.256), np.float64(35.44))]
+   Pin 01                     [(np.float64(13.987), np.float64(25.987))]
+corner block to the wall [ 23.6 -19.5   2.6] [31.   -6.05 14.9 ]
+  station 1 [('Lock plunger 01', 249, [24.5, -9.3, 11.0], [27.5, -6.44, 14.0]), ('Pin seat 01', 144, [23.75, -6.5, 10.25], [28.25, -6.5, 14.75]), ('Pin capture 01', 1100, [23.75, -10.3, 10.25], [28.25, -6.5, 14.75])]
+  station 2 [('Lock plunger 02', 295, [24.5, -9.3, 11.0], [27.5, -6.44, 14.0]), ('Pin seat 02', 164, [23.75, -6.5, 10.25], [28.25, -6.5, 14.75]), ('Pin capture 02', 1187, [23.75, -10.3, 10.25], [28.25, -6.5, 14.75])]
+  station 3 [('Lock plunger 03', 291, [24.5, -9.3, 11.0], [27.5, -6.44, 14.0]), ('Pin capture 03', 1193, [23.75, -10.3, 10.25], [28.25, -6.5, 14.75]), ('Pin seat 03', 164, [23.75, -6.5, 10.25], [28.25, -6.5, 14.75])]
+cheek pad [23.6 -6.   2.6] [24.45 -3.3  14.9 ]
+  station 1 EMPTY
+  station 2 [('Pin seat 02', 9, [23.75, -6.0, 11.29], [24.43, -6.0, 13.87])]
+  station 3 [('Pin seat 03', 10, [23.76, -6.0, 11.55], [24.41, -6.0, 14.02])]
+far cheek pad [23.6  3.3  2.6] [24.45  6.   14.9 ]
+  station 1 EMPTY
+  station 2 EMPTY
+  station 3 EMPTY
+rod path, +y side [24.8   6.05 11.3 ] [27.2 19.  13.7]
+  station 1 EMPTY
+  station 2 EMPTY
+  station 3 EMPTY
+CORNER BLOCK to everything but the shell and its own hinge pin
+   Arm 01                             nearest 3.00 at leg 0 deg
+   Tendon folded 01                   nearest 5.80 at leg 0 deg
+   block volume about 607 mm3
+   block 01 to all three arms swung 0-135: nearest 3.00 (arm 1 at 85 deg)
+FAR CHEEK PAD to everything but the shell
+   Arm 01                             nearest 0.30 at leg 0 deg
+   Pin 01                             nearest 2.60 at leg 0 deg
+   Tendon folded 01                   nearest 3.12 at leg 0 deg
+   Fairlead 01                        nearest 3.78 at leg 0 deg
+   far pad to its own swinging arm: nearest 0.30
+HUB BOSS, swept 0-135
+   Astros unibody                     nearest 0.30 at leg 45 deg
+   Tendon folded 01                   nearest 0.70 at leg 9 deg
+   Fairlead 01                        nearest 3.84 at leg 69 deg
+   floor stop only: 0.66 at 0 deg
+NEW BODY POINTS used by the script (inside which STL body)
+   shell     1 ['Astros unibody']
+   arm       1 ['Arm 01']
+   arm       2 ['Arm 02']
+   arm       3 ['Arm 03']
+   servo     1 ['SG90 - Motor envelope · 33 × 13 × 28']
+   drum      1 ['SG90 - Common shaft · three outputs']
+   old pin   1 ['Lock plunger 01']
+   old pin   2 ['Lock plunger 02']
+   old pin   3 ['Lock plunger 03']
+   old cup   1 ['Pin capture 01']
+   old cup   2 ['Pin capture 02']
+   old cup   3 ['Pin capture 03']
+   old seat  1 ['Pin seat 01']
+   old seat  2 ['Pin seat 02']
+   old seat  3 ['Pin seat 03']
+   magnet    1 ['Magnet 01 B']
+   magnet    2 ['Magnet 02 B']
+   magnet    3 ['Magnet 03 B']
+   plug      1 ['Plug 01 A · nonmagnetic']
+   plug      2 ['Plug 02 A · nonmagnetic']
+   plug      3 ['Plug 03 A · nonmagnetic']
+CROSS KEEPER FILTER: size across the corners of each body in the studio frame (leg 1, 2, 3). Limit in the script 11
+   keeper               [ 8.91 10.42 10.42]
+   spring               [3.47 4.41 4.41]
+   bushing              [3.17 3.51 3.51]
+   capture with barrel  [11.82 14.39 14.39]
+HINGE PIN HOLE: is the wall solid at (28, 13.4, 10.5)? [['Astros unibody'], ['Astros unibody'], ['Astros unibody']]
+LOCK LINE through the arm at 133.5 deg: []

@@ -1,0 +1,11 @@
+CHEEK (PETG, 2.7 thick) beside the pin hole. Load tries to fold the leg.
+  pin load carried inside the cheek itself: 1.33 x the pin force; hinge pin reaction taken as 0.75 x [assumed]
+  drilled as listed, hinge bore 2.0  web to hinge 0.78 mm: average 22.7, highest 31.2 MPa per 100 N | outer side 2.30 mm: 6.4, 27.7
+     5 g shared: 10 avg, 14 high | 5 g one leg: 34 avg, 46 high | 20 g shared: 41 avg, 56 high | 20 g one leg: 135 avg, 185 high
+  hinge bore opened to 2.1           web to hinge 0.73 mm: average 22.8, highest 31.9 MPa per 100 N | outer side 2.30 mm: 6.5, 27.8
+     5 g shared: 10 avg, 14 high | 5 g one leg: 34 avg, 48 high | 20 g shared: 41 avg, 58 high | 20 g one leg: 136 avg, 190 high
+ARM HUB beside the socket. The real answer lies between these two slices.
+  cautious, front 2.1 mm takes 1.27 x the load alone: web to hinge 0.63 mm average 47.0, highest 49.0 MPa per 100 N | outer web 1.15 mm: 12.4, 50.2
+     5 g shared: 21 avg, 23 high | 5 g one leg: 70 avg, 75 high | 20 g shared: 85 avg, 91 high | 20 g one leg: 279 avg, 299 high
+  hopeful, load spread evenly along the socket: web to hinge 0.63 mm average 18.5, highest 19.3 MPa per 100 N | outer web 1.15 mm: 4.9, 19.8
+     5 g shared: 8 avg, 9 high | 5 g one leg: 28 avg, 29 high | 20 g shared: 34 avg, 36 high | 20 g one leg: 110 avg, 118 high
