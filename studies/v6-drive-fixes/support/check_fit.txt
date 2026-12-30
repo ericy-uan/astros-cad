@@ -1,0 +1,100 @@
+Results of check_fit.py, 30 Dec 2026, collected from separate runs. Gaps are capped at 1.5 (2.0 in F and G), so 1.500 means 1.5 or more.
+Each touching pair in C is an intended joint. Drum on horn, servo ears on ledges, cradle on floor.
+
+FINAL DESIGN
+A. Derived: bossZ 11.20 ledgeZ 20.00 seatZ 5.90 hubTop 10.90 splineTip 8.00 drumLow 4.20 doorTop 10.40 servo top 38.40
+B. Points the .fs uses to find bodies (bodies of the V5 export holding each point)
+  shell        (8.00, 0.00, 1.25) -> ['Astros unibody']
+  drum         (0.00, 5.00, 4.80) -> ['SG90 - Common shaft · three outputs']
+  cradle       (-24.00, 0.00, 5.00) -> ['SG90 - Floor cradle · PA6-GF']
+  servo        (-5.00, 0.00, 25.00) -> ['SG90 - Motor envelope · 33 × 13 × 28']
+  horn         (3.00, 0.00, 8.70) -> ['SG90 - Horn insert · fit sample']
+  below floor  (0.00, 0.00, -1.50) -> []
+  arm 1        (28.00, 0.00, 25.00) -> ['Arm 01']
+  pad 1        (29.50, 0.00, 44.50) -> ['TPU 85A - Sole 01']
+  cord 1       (23.00, 0.00, 5.80) -> ['Tendon folded 01']
+  arm 2        (-14.00, 24.25, 25.00) -> ['Arm 02']
+  pad 2        (-14.75, 25.55, 44.50) -> ['TPU 85A - Sole 02']
+  cord 2       (-11.50, 19.92, 5.80) -> ['Tendon folded 02']
+  arm 3        (-14.00, -24.25, 25.00) -> ['Arm 03']
+  pad 3        (-14.75, -25.55, 44.50) -> ['TPU 85A - Sole 03']
+  cord 3       (-11.50, -19.92, 5.80) -> ['Tendon folded 03']
+  new-shape points: drum (0,5,4.8) inside new drum True ; cradle (-24,0,5) inside new cradle True ; servo (-5,0,25) True ; shell (8,0,1.25) True
+C. New and changed bodies, fit sample legs stowed
+  drum x horn                gap -0.000   with 0.15 growth -0.150 at (0.1, 3.5, 7.4) 
+  drum x servo               gap  0.600   with 0.15 growth  0.450 at (-0.7, -1.3, 8.0) 
+  drum x cradle              gap  0.600   with 0.15 growth  0.300 at (-4.5, -6.6, 9.8) 
+  drum x shell               gap  1.500   with 0.15 growth  1.200 
+  horn x servo               gap  0.050   with 0.15 growth  0.050 at (0.8, 2.3, 8.2) 
+  horn x cradle              gap  1.500   with 0.15 growth  1.350 
+  horn x shell               gap  1.500   with 0.15 growth  1.350 
+  servo x cradle             gap -0.000   with 0.15 growth -0.150 at (-21.8, -6.1, 20.0) 
+  servo x shell              gap  1.500   with 0.15 growth  1.350 
+  cradle x shell             gap  0.000   with 0.15 growth -0.300 at (-26.0, -6.5, 2.5) 
+  drum x fairlead 1          gap  1.500   with 0.15 growth  1.200 
+  drum x fairlead 2          gap  1.500   with 0.15 growth  1.200 
+  drum x fairlead 3          gap  1.500   with 0.15 growth  1.200 
+  drum x gate 1              gap  1.500   with 0.15 growth  1.350 
+  drum x gate 2              gap  1.500   with 0.15 growth  1.350 
+  drum x gate 3              gap  1.500   with 0.15 growth  1.350 
+  drum x lock block 1        gap  1.500   with 0.15 growth  1.350 
+  drum x lock block 2        gap  1.500   with 0.15 growth  1.350 
+  drum x lock block 3        gap  1.500   with 0.15 growth  1.350 
+  horn x fairlead 1          gap  1.500   with 0.15 growth  1.350 
+  horn x fairlead 2          gap  1.500   with 0.15 growth  1.350 
+  horn x fairlead 3          gap  1.500   with 0.15 growth  1.350 
+  horn x gate 1              gap  1.500   with 0.15 growth  1.500 
+  horn x gate 2              gap  1.500   with 0.15 growth  1.500 
+  horn x gate 3              gap  1.500   with 0.15 growth  1.500 
+  horn x lock block 1        gap  1.500   with 0.15 growth  1.500 
+  horn x lock block 2        gap  1.500   with 0.15 growth  1.500 
+  horn x lock block 3        gap  1.500   with 0.15 growth  1.500 
+  servo x fairlead 1         gap  1.500   with 0.15 growth  1.350 
+  servo x fairlead 2         gap  1.500   with 0.15 growth  1.350 
+  servo x fairlead 3         gap  1.500   with 0.15 growth  1.350 
+  servo x gate 1             gap  1.500   with 0.15 growth  1.500 
+  servo x gate 2             gap  1.500   with 0.15 growth  1.500 
+  servo x gate 3             gap  1.500   with 0.15 growth  1.500 
+  servo x lock block 1       gap  1.500   with 0.15 growth  1.500 
+  servo x lock block 2       gap  1.500   with 0.15 growth  1.500 
+  servo x lock block 3       gap  1.500   with 0.15 growth  1.500 
+  cradle x fairlead 1        gap  1.500   with 0.15 growth  1.200 
+  cradle x fairlead 2        gap  1.500   with 0.15 growth  1.200 
+  cradle x fairlead 3        gap  1.500   with 0.15 growth  1.200 
+  cradle x gate 1            gap  1.500   with 0.15 growth  1.350 
+  cradle x gate 2            gap  1.500   with 0.15 growth  1.350 
+  cradle x gate 3            gap  1.500   with 0.15 growth  1.350 
+  cradle x lock block 1      gap  1.500   with 0.15 growth  1.350 
+  cradle x lock block 2      gap  1.500   with 0.15 growth  1.350 
+  cradle x lock block 3      gap  1.500   with 0.15 growth  1.350 
+  drum    other bodies within 2 mm: []
+  horn    other bodies within 2 mm: [(1.4, 'Tendon folded 02'), (1.4, 'Tendon folded 03'), (1.477, 'Tendon folded 01')]
+  servo   other bodies within 2 mm: [(1.5, 'Tendon folded 01'), (1.5, 'Tendon folded 02'), (1.5, 'Tendon folded 03')]
+  cradle  other bodies within 2 mm: [(1.5, 'Tendon folded 01'), (1.5, 'Tendon folded 02'), (1.5, 'Tendon folded 03')]
+E. Drum and horn turned right round
+  x cradle 0.60, x shell 1.70, x fairleads 7.94, x gates and lock blocks over 9
+F. Assembly. Drum+horn (stowed angle) carried in under the glued cradle, servo out
+  lowering at (4,17)           least gap 0.50 drum x cradle at offset (4.0, 17.0, 
+12.0)
+  straight slide to the axis   least gap 0.50 drum x shell at offset (4.0, 17.0, 
+-1.2)
+  lift onto the axis           least gap 0.50 drum x shell at offset (0.0, 0.0, 
+-1.2)
+G. Servo lowered from above into the cradle with the drum and horn in place
+  servo x cradle  least gap -0.000 at lift 0.00
+  servo x horn    least gap 0.050 at lift 0.00
+  servo x drum    least gap 0.600 at lift 0.00
+H. Screw head to shell 1.5 or more, 4 mm driver to shell 0.50, lead saddle to servo 0.00 (it sits on it)
+  Ear screw at x-19.5 is clear of the saddle. Ear screw at x8.5 is covered by it (-1.99): fit ear screws first
+I. The drum is solid from r1.35 to r3.2 at Z4.4, 5.8 and 7.2, so the screw seat has material
+
+FALLBACK (tube, bush, doorway to X7)
+  drum+horn x cradle       least 0.60
+  drum+horn x shell        least 1.70
+  drum+horn x fairlead 1   least 7.94
+  drum+horn x fairlead 2   least 7.94
+  drum+horn x fairlead 3   least 7.94
+  drum+horn x bush         least 0.10
+  lowering at (4,17)           least gap 0.30 drum x shell at offset (4.0, 17.0, 0.2)
+  straight slide to the axis   least gap 0.25 horn x cradle at offset (2.08, 8.84, 0.2)
+  lift onto the axis           least gap 0.40 drum x cradle at offset (0.0, 0.0, 0.2)

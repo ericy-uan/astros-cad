@@ -1,0 +1,71 @@
+All results: typical / worst case
+
+1 HEIGHTS
+  servo boss face Z                                              11.20 / 11.60 
+  ear ledge top Z                                                20.00 / 20.70 (frame top is Z20.4)
+  drum with horn, height                                         6.70 / 7.10 
+  gap under the cradle, minus that height (no doorway)           1.20 / 0.80 
+  screw 2.0 x 6: thread in the servo shaft                       3.90 / 3.50 
+  horn on the spline when fitted: hub top minus spline tip       2.90 / 2.90 
+  same after a 1.7 drop, if the screw is lost                    1.20 / 1.20 
+
+2 IS A LOWER BEARING NEEDED? one leg jammed
+  side pull                                                      6.70 / 8.50 N
+  bending at the servo face                                      36 / 49 N mm
+  bending stress in the hollow spline root                       4.4 / 8.4 MPa
+  force on the servo bearing nearest the drum                    12 / 19 N
+  gear force at stall on the same bearings, output gear radius 7 (A): 29 N at 206, 36 N at 255 N mm
+  extra drag in the servo during that jam                        11 / 24 N mm
+  stall at 5 V / jam torque, weak clone                          1.09 / 0.91 x
+  stall at 5 V / jam torque, book SG90                           1.64 / 1.37 x
+  stall at 5 V / jam torque, servo that just passes the test     1.83 / 1.53 x
+  stall at 5 V / jam torque, book SG92R                          2.27 / 1.90 x
+  side pull can never pass the strongest accepted link: 9.5 N = 968 g. Bench weight 1000 g = 9.8 N
+  bench weight on a cord at R7.4 also loads the servo with 73 N mm; in-servo drag then about 17 to 28 N mm
+
+3 LOWER SUPPORTS COMPARED
+  2.5 steel pin in a 2.6 bore, perfectly in line, jam only       2.5 / 4.2 N mm
+    pin 0.3 / 0.6 out of line, all the time, joint 15 N/mm (A)   1.4 / 4.1 N mm
+    pin 0.3 / 0.6 out of line, all the time, joint 60 N/mm (A)   5.6 / 16.5 N mm
+    pin 0.3 / 0.6 out of line, all the time, joint 300 N/mm (A)  28.1 / 82.5 N mm
+  fallback bush: share of the side pull it takes                 5.2 / 6.8 N
+  fallback bush: total drag in a jam                             6 / 10 N mm (it replaces the servo drag above)
+  fallback bush: pressure on 1.4 x 6.3                           0.6 / 0.8 MPa
+
+4 HOW FAR THE DRUM MOVES
+  sideways at the cord, from servo play                          0.13 / 0.41 
+  dip of the drum edge at r8                                     0.08 / 0.24 (gap below is 1.7)
+  cord the two free legs lose after the link snaps, shift x cos 60 0.07 / 0.21 (cords job has 0.14 to 0.29 spare)
+  1 deg more servo winds 0.13 of cord
+  Drum centre off the servo axis by e. Lengths are set at 93 deg, flight is 94.5 deg (J):
+    e 0.05: cord error when open 0.001, when stowed 0.07 (least slack when stowed 0.32, J)
+    e 0.12: cord error when open 0.003, when stowed 0.17 (least slack when stowed 0.32, J)
+    e 0.15: cord error when open 0.004, when stowed 0.22 (least slack when stowed 0.32, J)
+    e 0.22: cord error when open 0.006, when stowed 0.32 (least slack when stowed 0.32, J)
+    one pointer, 160 deg sweep: the gap changes by at least 0.83 e. A change of 0.10 means e is 0.12 or less
+  one spline tooth (20 or 21 teeth, J): 17 deg = 2.2 of cord
+
+5 HORN IN THE DRUM SLOT, arm 1.5 thick (A), bearing from r4.9 to 7.8, book SG92R stalled at 5 V
+  2 arm(s) working: 20 N each, slot wall 4.6 MPa, arm root bending 11 MPa
+  1 arm(s) working: 40 N each, slot wall 9.2 MPa, arm root bending 22 MPa
+  play today, measured by turning the STL horn: 1.5 to 1.6 deg = 0.20 to 0.21 of cord. Glued: none
+  printed slot 5.0, or about 4.7 with 0.15 growth on each wall (A). Horn 4.6 wide still goes in; 4.8 does not
+  screw pull needed to stop the drum tipping                     3.6 / 4.5 N
+  screw pull needed to stop it sliding, no glue at all           34 / 42 N (mu 0.2)
+  seat pressure under the screw head at 60 N: 6.8 MPa; shear through the 1.5 web: 3.2 MPa
+
+6 SERVO HELD BY ITS TWO EAR SCREWS, 28 apart (A)
+  sideways per screw, normal jam / SG92R stalled at 5 V          3.9 / 9.5 N
+  lift per screw at 20 g, 9 / 12 g servo                         0.9 / 1.2 N
+  extra pull on one ear edge from a jam                          3.1 / 4.2 N
+
+7 CRADLE GLUE. Post 4 x 13 at X-24, one front foot 3 x 5.5 at X11.5
+  20 g along X, post only (today)                                1.65 / 2.04 MPa peel
+  20 g along X, with the foot 35.5 away                          0.10 / 0.12 MPa pull
+  20 g along Y, post alone (foot ignored)                        0.51 / 0.63 MPa peel
+  servo turning reaction at the foot, jam / stalled SG92R        3.1 / 7.2 N
+    peel at the foot, 5.5 wide                                   0.81 / 1.88 MPa
+    same with a 3.5 wide foot                                    2.00 / 4.64 MPa
+  foot give in a jam                                             0.002 / 0.003 
+
+8 ADDED CRADLE PLASTIC about 839 mm3, 1.0 g at 1.2 g/cm3 (A)
