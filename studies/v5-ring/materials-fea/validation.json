@@ -1,0 +1,68 @@
+{
+ "cantilever PL2/EI=0.1 n=36": {
+  "fea": 0.03330815373460408,
+  "theory": 0.033295319268397475,
+  "err_pct": 0.03854735887391936
+ },
+ "cantilever PL2/EI=0.1 n=72": {
+  "fea": 0.03329852790198065,
+  "theory": 0.033295319268397475,
+  "err_pct": 0.009636890871389525
+ },
+ "cantilever PL2/EI=1 n=36": {
+  "fea": 0.30182998422160495,
+  "theory": 0.3017207738000563,
+  "err_pct": 0.03619585757161925
+ },
+ "cantilever PL2/EI=1 n=72": {
+  "fea": 0.30174807670915454,
+  "theory": 0.3017207738000563,
+  "err_pct": 0.00904906505256875
+ },
+ "cantilever PL2/EI=5 n=36": {
+  "fea": 0.7140402567359986,
+  "theory": 0.7137915236114419,
+  "err_pct": 0.034846746750116786
+ },
+ "cantilever PL2/EI=5 n=72": {
+  "fea": 0.7138537033145712,
+  "theory": 0.7137915236114419,
+  "err_pct": 0.008711185419341128
+ },
+ "free preform angle deg": {
+  "fea": 100.0000000004187,
+  "theory": 100.0
+ },
+ "force = slope of energy": {
+  "fea": 3466.7080197580567,
+  "theory": 3466.7080138035544,
+  "err_pct": 1.7176244870853452e-07
+ },
+ "vertical load on flat sector N": {
+  "fea": 0.19179729398278234,
+  "theory": 0.19185816666666666,
+  "err_pct": -0.03172796078578788
+ },
+ "inflated disc n=10, centre rise mm": {
+  "fea": 1.5369789554551057,
+  "theory": 1.5275068664424014,
+  "err_pct": 0.6201012395292915,
+  "converged": true
+ },
+ "inflated disc n=10, centre force N/mm": {
+  "fea": 0.2933477622927598,
+  "theory": 0.29479985320706253,
+  "err_pct": -0.49256839801844476
+ },
+ "inflated disc n=20, centre rise mm": {
+  "fea": 1.5296741906245184,
+  "theory": 1.5275068664424014,
+  "err_pct": 0.14188637902261547,
+  "converged": true
+ },
+ "inflated disc n=20, centre force N/mm": {
+  "fea": 0.2945095263387946,
+  "theory": 0.29479985320706253,
+  "err_pct": -0.0984827044890002
+ }
+}

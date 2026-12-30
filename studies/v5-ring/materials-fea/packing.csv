@@ -1,0 +1,15 @@
+set,creases,thickest_mm,radius_mm,at_Z,fits_R33
+as drawn,normal,0.95,32.95,65.78947291803618,True
+as drawn,springy,1.25,33.25,58.51702753327051,False
+drawn + steel strip,normal,1.08,33.08,65.78947291803618,False
+drawn + steel strip,springy,1.25,33.25,58.51702753327051,False
+"PET 50, 50 fins, G10 0.25, steel 0.08 strip",normal,0.9800000000000001,32.98,65.78947291803618,True
+"PET 50, 50 fins, G10 0.25, steel 0.08 strip",springy,1.15,33.15,58.51702753327051,False
+"PET 23, 50 fins, G10 0.25, steel 0.08 strip",normal,0.953,32.953,65.78947291803618,True
+"PET 23, 50 fins, G10 0.25, steel 0.08 strip",springy,1.123,33.123,58.51702753327051,False
+"PET 23, 50 fins, G10 0.25, steel 0.05 strip",normal,0.9229999999999999,32.923,65.78947291803618,True
+"PET 23, 50 fins, G10 0.25, steel 0.05 strip",springy,1.123,33.123,58.51702753327051,False
+"PET 23, 50 fins, G10 0.25 on fin line",normal,1.123,33.123,65.78947291803618,False
+"PET 23, 50 fins, G10 0.25 on fin line",springy,1.223,33.223,53.0,False
+"nylon, 50 fins, G10 0.25, steel 0.08 strip",normal,0.9900000000000001,32.99,65.78947291803618,True
+"nylon, 50 fins, G10 0.25, steel 0.08 strip",springy,1.18,33.18,60.02167140598065,False
