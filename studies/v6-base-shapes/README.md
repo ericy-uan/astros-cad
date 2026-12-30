@@ -25,5 +25,5 @@ The deep 28 mm cup gave +20.8% but does not fit. Rounded edges reduced drag by 5
 
 - [literature.md](literature.md), [buildability.md](buildability.md): published drag values and what can be printed.
 - `AstrosBaseForm.fs`: parametric base shapes, used in Onshape.
-- `AstrosDishRing.fs`: the bonded dish ring. **Not compiled in Onshape yet.**
+- `AstrosDishRing.fs`: the bonded dish ring, now in the V6 CAD (about 7.2 g in PETG by calculation).
 - `les3d/summary.csv`, `les3d/results.csv`, `axisym/results.csv`: results. About 83 MB of raw 3D run files are not included.
