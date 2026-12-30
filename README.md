@@ -1,5 +1,20 @@
 # Astros CanSat landing gear
 
+**Current design: V6.** Bare body, one servo for all three legs, and a small drag ring under the floor. It is a prototype: simulated and calculated, not built or tested.
+
+[Open V6](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/8363fa9ab5f19868541c64df/e/ac1d79908e7505e28be45f65) · [Open V5](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/297dad6d517af18493a8c250/e/ac1d79908e7505e28be45f65)
+
+| Study, 29 to 30 December 2026 | Result |
+|---|---|
+| [V6 base shapes](studies/v6-base-shapes/README.md) | Three buildable rings add about 4 to 6% drag. They cannot be told apart |
+| [V6 leg drive fixes](studies/v6-drive-fixes/README.md) | Four fixes designed and checked on paper. Not yet in the CAD |
+| [V6 leg drive review](studies/v6-servo-drive/README.md) | First version was not ready to print |
+| [V5 fold-out ring](studies/v5-ring/README.md) | **Did not pass.** Too big when folded, and opening is unproven |
+
+V7 was meant to combine both brakes. It is on hold because the V5 ring did not pass.
+
+## V4, passive airbrakes
+
 [V4, folded](https://cad.onshape.com/documents/e838913d37944bf528a59db3/v/b11760db39aae2266d6254a9/e/aa09980533eb7a89a33f4409) · [Open Main, deployed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/aa09980533eb7a89a33f4409) · [Open V3, stowed](https://cad.onshape.com/documents/e838913d37944bf528a59db3/v/41d88692648f2eeb87944576/e/aa09980533eb7a89a33f4409) · [Edit the Part Studio](https://cad.onshape.com/documents/e838913d37944bf528a59db3/w/7261055f3f4a9e6a6899a03b/e/ac1d79908e7505e28be45f65)
 
 **V4 – Close-fit slots and passive airbrakes** retains 36 parts and 26 assembly mates. The Part Studio has 88 tree entries. Each 6 mm arm now passes through a 6.8 × 45.1 mm window. A radial web carries an external curved brake on each leg. The nominal folded envelope is Ø65.4 × 111 mm. The provisional vehicle mass is 324.20 g.
