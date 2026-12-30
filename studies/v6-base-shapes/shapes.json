@@ -1,0 +1,23 @@
+{
+  "units": "mm; axis Z; air arrives from -Z (base first descent)",
+  "body": {"radius": 32, "top_z": 111, "side": "plain closed cylinder, no slots, legs, fins, ribs, lips or lid step", "reference_area_mm2": 3216.99},
+  "limits": {"max_radius_anywhere": 32, "lowest_z": -4, "why": "111 mm body in a 115 mm envelope leaves 4 mm; no part may stick out past the cylinder"},
+  "profile_convention": "polyline of [r, z] on the wetted base surface, from the axis to the outer wall; the solid is above it. Then the wall goes up at r=32 to z=111 with a flat top.",
+  "shapes": [
+    {"id":"B0","name":"flat, sharp edge (current)","fits":true,"profile":[[0,0],[32,0]]},
+    {"id":"K1","name":"control: 3 mm rounded edge","fits":true,"arc_edge_radius":3},
+    {"id":"K2","name":"control: 8 mm rounded edge","fits":true,"arc_edge_radius":8},
+    {"id":"K3","name":"control: convex cone 4 mm","fits":true,"profile":[[0,-4],[32,0]]},
+    {"id":"C1","name":"conical dish 4 mm","fits":true,"profile":[[0,0],[32,-4]]},
+    {"id":"C2","name":"spherical dish 4 mm","fits":true,"spherical_dish_depth":4},
+    {"id":"C3","name":"cup: 1.8 mm skirt, 4 mm deep, flat floor","fits":true,"profile":[[0,0],[30.2,0],[30.2,-4],[32,-4]]},
+    {"id":"C4","name":"cup 8 mm deep (needs floor raised 4 mm)","fits":"check","profile":[[0,4],[30.2,4],[30.2,-4],[32,-4]]},
+    {"id":"C5","name":"cup 16 mm deep (bound only)","fits":false,"profile":[[0,12],[30.2,12],[30.2,-4],[32,-4]]},
+    {"id":"C6","name":"deep spherical cup 28 mm (upper bound only)","fits":false,"spherical_dish_depth":28,"rim_z":-4},
+    {"id":"C7","name":"three concentric grooves, 4 mm deep","fits":true,"profile":[[0,0],[8,0],[8,-4],[10,-4],[10,0],[19,0],[19,-4],[21,-4],[21,0],[30.2,0],[30.2,-4],[32,-4]]},
+    {"id":"D1","name":"C3 with six radial ribs 1.6 mm wide, 4 mm deep","fits":true,"three_dimensional":true,"base":"C3","ribs":{"count":6,"width":1.6,"z_from":-4,"z_to":0}},
+    {"id":"D2","name":"C3 with 12 rim notches 4 mm wide, 4 mm deep","fits":true,"three_dimensional":true,"base":"C3","notches":{"count":12,"width":4}}
+  ],
+  "flow": {"speeds_m_s":[10,12.5,15],"reference_speed":12.5,"rho":1.225,"nu":1.5e-5,"Re_D_at_12.5":53300},
+  "report": "Cd on pi*32^2 for every shape, split into base-face pressure, top-face pressure and side friction, with run-to-run/averaging uncertainty"
+}
