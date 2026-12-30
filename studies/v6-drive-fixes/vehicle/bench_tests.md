@@ -202,7 +202,7 @@ A 1 m drop hits at only 4.4 m/s. A real landing at 10 to 15 m/s is much harder, 
 
 **Record:** full load, stretch in mm, any crack, slip or lid movement.
 **Pass:** holds 50 N for 60 seconds both ways, with no crack or slip and the lid still on.
-**Gap:** no V6 part shows where the parachute fixes on. Design that first. The load must go into the shell or spine, not into a push-fit or magnetic lid.
+**Update, 30 Dec:** the parachute now fixes to a plate screwed into the can wall. See `../core/design.md`. Test that plate in its real can top.
 
 ---
 
