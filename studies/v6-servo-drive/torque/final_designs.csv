@@ -1,0 +1,9 @@
+design,worst_Nmm,home_deg,cord1_N,cord2_N,cord3_N,side_N,lag_deg,SG90 clone 1.2 @4.2 V,SG90 clone @3.3 V (LiPo direct),SG90 book 1.8 @4.2 V,SG92R book 2.5 @4.2 V
+"A present cords (stiff 58 N/mm), no detents, brake pin mu .25",328.201,85.3,17.55,17.55,17.55,9.28,3.0,0.3137,0.2465,0.4706,0.6536
+B same with 8 N/mm springs,64.3487,86.0,5.24,3.15,3.15,4.6925,9.0,1.6002,1.2573,2.4003,3.3337
+"C equal drum, detents 2.0x, springs, low-drag brake pin",97.1602,86.0,6.61,3.78,3.78,6.0374,11.1,1.0598,0.8327,1.5897,2.2079
+"D staggered drum, detents 2.0x, springs",65.406,86.0,6.6,3.78,3.78,5.9991,18.7,1.5743,1.237,2.3615,3.2798
+"E staggered, detents 1.5x",64.1613,86.0,5.79,3.05,3.15,5.1949,17.6,1.6049,1.261,2.4073,3.3435
+F as D nominal loads,51.8393,85.4,5.18,2.63,2.63,5.056,17.5,1.9863,1.5607,2.9795,4.1382
+G as D with closing 0.5+0.5/rad springs,74.0189,86.4,6.75,3.98,3.98,5.982,18.8,1.3911,1.093,2.0867,2.8982
+H as D with V4 leg panels,74.0189,86.4,6.6,3.78,3.78,5.9335,18.6,1.3911,1.093,2.0867,2.8982

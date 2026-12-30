@@ -1,0 +1,75 @@
+SUMMARY FOR DESIGN. Calculated only, nothing bench tested. This replaces the V5 leg 01 changes (8.0 sector, lost motion, 8.5-10.5 N link).
+CALCULATED: peak 86.5 N mm adverse, 60.7 nominal. Adverse margin 1.19x weak clone, 1.79x book SG90, 2.48x SG92R (pass mark 2x).
+USE: drum cord radius 7.5 on all three, hub 4.7, no lost motion, no hinge springs, servo command about 87.5 deg after calibration.
+USE: detent minimum 0.29 N at Z42 (2x at 20 g sideways). Hold 0.29-0.34 N for a book SG90, 0.29-0.39 N for an SG92R.
+USE: identical break links, 5.0-6.5 N measured with their knots. Normal cord force reaches 3.84 N adverse.
+USE: floor pin dia 2.5 steel in a 2.6 bore. Side load 0 N equal, 3.2 N with one cord 0.08 mm out, 5.9 N with one jam.
+OPTION: one nylon link per cord, about 5 mm free length, about 6 N/mm, can replace both spring and link.
+  ASSUMED 20 percent stretch at break. Test stiffness and break load first, and check in CAD that it clears the drum and fairlead.
+DO NOT omit compliance: links on bare stiff cord see 10.2 N in normal opening and break. DO NOT omit links: springs alone stall on a jam.
+LIMIT: a jam within roughly the last 10 deg does not break the link. The other two still get home.
+SERVO: stall figures are catalogue values scaled to 4.2 V, not measured. Accept only >= 172 N mm (1.76 kg cm) measured at 4.2 V
+  with 0.29-0.39 N detents. ASSUMED inputs are listed next.
+
+V6, NO BRAKE RING. 15 m/s, three drum cords at R7.5, hub 4.7, no pin drag, no hinge springs.
+ASSUMED: friction, drag coefficients, detent fade in 2 deg, 8 N/mm anchor spring, 0.3 mm UHMWPE cord 33 N/mm, 1 deg dead band, 4.2 V rail.
+Servo limits N mm: {'clone 1.2 @4.2V': 103.0, 'book SG90 1.8 @4.2V': 154.5, 'SG92R 2.5 @4.2V': 214.5}
+spring 8 N/mm in series with cord 33 N/mm = 6.44 N/mm
+fixed servo command 87.2 deg (73 deg spare of 160)
+
+1+2 PEAK TORQUE, WORK SHARE, CORD FORCE (detent min 9.11 N mm; nominal x1.18, adverse x1.36)
+with anchor springs
+  nominal perfect                peak 60.7 (release 60.7, end 49.3) | clone 1.2 @4.2V 1.70x, book SG90 1.8 @4.2V 2.55x, SG92R 2.5 @4.2V 3.53x | share 33/33/33 % | peak cord 2.70/2.70/2.70 N | side 0.00 N | all home True
+  nominal leg 1 cord 0.08 short  peak 53.4 (release 52.6, end 53.4) | clone 1.2 @4.2V 1.93x, book SG90 1.8 @4.2V 2.89x, SG92R 2.5 @4.2V 4.02x | share 34/33/33 % | peak cord 2.71/2.70/2.70 N | side 2.55 N | all home True
+  nominal leg 1 cord 0.08 long   peak 57.0 (release 57.0, end 45.6) | clone 1.2 @4.2V 1.81x, book SG90 1.8 @4.2V 2.71x, SG92R 2.5 @4.2V 3.76x | share 32/34/34 % | peak cord 2.69/2.70/2.70 N | side 2.55 N | all home True
+  adverse perfect                peak 86.5 (release 86.5, end 49.3) | clone 1.2 @4.2V 1.19x, book SG90 1.8 @4.2V 1.79x, SG92R 2.5 @4.2V 2.48x | share 33/33/33 % | peak cord 3.84/3.84/3.84 N | side 0.00 N | all home True
+  adverse leg 1 cord 0.08 short  peak 78.4 (release 78.4, end 53.4) | clone 1.2 @4.2V 1.31x, book SG90 1.8 @4.2V 1.97x, SG92R 2.5 @4.2V 2.74x | share 34/33/33 % | peak cord 3.82/3.84/3.84 N | side 3.24 N | all home True
+  adverse leg 1 cord 0.08 long   peak 82.8 (release 82.8, end 45.6) | clone 1.2 @4.2V 1.24x, book SG90 1.8 @4.2V 1.87x, SG92R 2.5 @4.2V 2.59x | share 33/34/34 % | peak cord 3.83/3.84/3.84 N | side 3.24 N | all home True
+
+3 SMALLEST DETENT
+minimum holding moment for 2x at 20 g sideways: 9.11 N mm = 0.289 N at Z42 (31.5 mm arm)
+  nominal: detent exactly at that minimum, peak 53.4, clone 1.93x; with no detent at all 53.4, clone 1.93x
+  adverse: detent exactly at that minimum, peak 66.8, clone 1.54x; with no detent at all 53.4, clone 1.93x
+
+4 ONE IDENTICAL BREAK LINK
+highest normal cord force, adverse, any 0.08 mm error: 3.84 N
+  link breaks at 4.5 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 5.0 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 5.5 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 6.0 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 6.5 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 7.0 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  link breaks at 8.0 N: 0 deg 90.5 N mm (clone 1.14x) breaks, others home True; 45 deg 86.5 N mm (clone 1.19x) breaks, others home True; 90 deg 86.5 N mm (clone 1.19x) breaks, others home True; 134 deg 86.5 N mm (clone 1.19x) holds, others home True
+  6.5 N link stops breaking for jams beyond about 128 deg; other legs home True
+
+5 SIMPLER OPTIONS
+  springs, no links: k 6.4 N/mm, command 87.2 deg, normal peak 86.5 N mm (clone 1.19x, book 1.79x, SG92R 2.48x), cord max 3.84 N, link margin nan
+     jam at no link: 0 deg 614.9, others home True; 45 deg 427.7, others home True; 90 deg 240.5, others home True; 134 deg 86.5, others home True
+  links, no springs (stiff cord): k 33.0 N/mm, command 86.4 deg, normal peak 191.8 N mm (clone 0.54x, book 0.81x, SG92R 1.12x), cord max 10.24 N, link margin 0.49
+     jam at 6.5 N: 0 deg 106.3 breaks, others home True; 45 deg 101.0 breaks, others home True; 90 deg 101.0 breaks, others home True; 134 deg 148.3 breaks, others home True
+  single nylon link, 4 N/mm: k 3.6 N/mm, command 88.0 deg, normal peak 86.6 N mm (clone 1.19x, book 1.78x, SG92R 2.48x), cord max 3.85 N, link margin 1.30
+     jam at 6.5 N: 0 deg 88.8 breaks, others home True; 45 deg 86.6 breaks, others home True; 90 deg 86.6 breaks, others home True; 134 deg 86.6, others home True
+  single nylon link, 6 N/mm: k 5.1 N/mm, command 87.5 deg, normal peak 86.1 N mm (clone 1.20x, book 1.79x, SG92R 2.49x), cord max 3.85 N, link margin 1.30
+     jam at 6.5 N: 0 deg 89.3 breaks, others home True; 45 deg 86.1 breaks, others home True; 90 deg 86.1 breaks, others home True; 134 deg 86.1, others home True
+  single nylon link, 8 N/mm: k 6.4 N/mm, command 87.2 deg, normal peak 86.5 N mm (clone 1.19x, book 1.79x, SG92R 2.48x), cord max 3.84 N, link margin 1.30
+     jam at 6.5 N: 0 deg 90.5 breaks, others home True; 45 deg 86.5 breaks, others home True; 90 deg 86.5 breaks, others home True; 134 deg 86.5, others home True
+  single nylon link, 12 N/mm: k 8.8 N/mm, command 86.9 deg, normal peak 86.0 N mm (clone 1.20x, book 1.79x, SG92R 2.49x), cord max 3.84 N, link margin 1.30
+     jam at 6.5 N: 0 deg 91.6 breaks, others home True; 45 deg 86.0 breaks, others home True; 90 deg 86.0 breaks, others home True; 134 deg 86.0, others home True
+  nylon link free length for stiffness k: L = F/(0.20 k) with 20 percent stretch at break ASSUMED; F 5.75 N: 4 N/mm 7.2 mm, 6 N/mm 4.8 mm, 8 N/mm 3.6 mm, 12 N/mm 2.4 mm
+
+6 SIDE LOAD
+  equal pulls: 0.00 N
+  one cord 0.08 mm out: 3.24 N
+  one jam, 6.5 N link: 5.90 N, x 4.6 mm = 27 N mm bending at the servo face without the floor pin
+
+7 EXTRA: WHAT GETS TO 2x (not asked for, same model)
+  clone 1.2 @4.2V, 8 N/mm springs: cannot reach 2x with any detent (53.4 N mm with none)
+  clone 1.2 @4.2V, 6 N/mm nylon link: strongest detent allowed 6.52 N mm = 0.207 N at Z42 (needs >= 0.289 N): NO
+  book SG90 1.8 @4.2V, 8 N/mm springs: strongest detent allowed 10.82 N mm = 0.344 N at Z42 (needs >= 0.289 N): OK
+  book SG90 1.8 @4.2V, 6 N/mm nylon link: strongest detent allowed 10.88 N mm = 0.345 N at Z42 (needs >= 0.289 N): OK
+  SG92R 2.5 @4.2V, 8 N/mm springs: strongest detent allowed 15.97 N mm = 0.507 N at Z42 (needs >= 0.289 N): OK
+  SG92R 2.5 @4.2V, 6 N/mm nylon link: strongest detent allowed 15.96 N mm = 0.507 N at Z42 (needs >= 0.289 N): OK
+  servo acceptance with detents 0.29-0.39 N: stall >= 172 N mm (1.76 kg cm) measured at 4.2 V
+  6 N/mm nylon link breaking at 5.0 N: jam side load 4.40 N
+  6 N/mm nylon link breaking at 6.5 N: jam side load 5.90 N
+  that link stops breaking for jams beyond about 124 deg

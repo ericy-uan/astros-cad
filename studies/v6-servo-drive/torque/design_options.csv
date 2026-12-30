@@ -1,0 +1,7 @@
+design,case,k,brake_drag,done_deg,cmd_deg,peak_open_Nmm,at_deg,end_Nmm,peak_all,margin,max_cord_N,max_side_N,max_lag_deg
+"present, no stow hold, no brake pin",nominal,20.0,0,84.7,85.7,6.4403,62.4,64.7953,64.7953,1.5892,2.8798,0.0,0.0
+"present, no stow hold, brake pin",nominal,20.0,7.08,84.7,85.7,15.6818,2.0,64.7953,64.7953,1.5892,2.8798,1.8047,1.1
+"present + detents, all at once",nominal,20.0,7.08,84.7,85.7,58.9049,1.0,64.7953,64.7953,1.5892,4.1888,4.1015,2.5
+"present, no stow hold, no brake pin",adverse,20.0,0,84.9,85.9,21.7555,63.6,76.5763,76.5763,1.3447,3.4034,0.0,0.0
+"present, no stow hold, brake pin",adverse,20.0,17.7,84.9,85.9,48.0402,2.8,76.5763,76.5763,1.3447,5.236,4.7578,2.9
+"present + detents, all at once",adverse,20.0,17.7,84.9,85.9,82.4668,1.4,76.5763,82.4668,1.2486,8.3776,7.8749,4.8

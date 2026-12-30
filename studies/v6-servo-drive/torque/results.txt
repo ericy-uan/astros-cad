@@ -1,0 +1,181 @@
+Available torque N mm: book 4.8 V 177 | clone 4.8 V 118 | clone 4.2 V 103 (pass limit 51.5) | clone 3.3 V 81
+20 g lateral moment per leg 4.55; axial 20 g 0.0026; required hold 9.11 N mm = 0.29 N at the foot detent
+nominal cord path efficiency 0.897 (fairlead capstan 0.937, hinge bearing 0.957), brake pin drag on leg 01 7.1 N mm
+adverse cord path efficiency 0.812 (fairlead capstan 0.877, hinge bearing 0.926), brake pin drag on leg 01 17.7 N mm
+
+1 TRAVEL
+cord travel 11.074 mm, taut servo angle 84.6 deg at R7.5, cord error to leg error 12.2 deg/mm
+cord mismatch that uses the whole lock window: +-0.083 mm
+10 us dead band = 0.84 deg servo = 0.110 mm cord = 1.3 deg leg
+
+2 MOVING TORQUE, three legs, R7.5 / R4.7
+nominal  no spring                       panels False 10.0 m/s peak 0.77 at 105 deg, servo 4.1, margin 4.2V 24.92 3.3V 19.58
+nominal  no spring                       panels False 12.5 m/s peak 0.97 at 102 deg, servo 5.2, margin 4.2V 19.92 3.3V 15.65
+nominal  no spring                       panels False 15.0 m/s peak 1.21 at 101 deg, servo 6.4, margin 4.2V 15.98 3.3V 12.56
+nominal  no spring                       panels True  10.0 m/s peak 1.86 at  92 deg, servo 9.9, margin 4.2V 10.37 3.3V 8.15
+nominal  no spring                       panels True  12.5 m/s peak 2.67 at  92 deg, servo 14.3, margin 4.2V 7.23 3.3V 5.68
+nominal  no spring                       panels True  15.0 m/s peak 3.66 at  92 deg, servo 19.5, margin 4.2V 5.27 3.3V 4.14
+adverse  no spring                       panels False 10.0 m/s peak 3.05 at  97 deg, servo 18.0, margin 4.2V 5.73 3.3V 4.50
+adverse  no spring                       panels False 12.5 m/s peak 3.34 at  98 deg, servo 19.7, margin 4.2V 5.23 3.3V 4.11
+adverse  no spring                       panels False 15.0 m/s peak 3.70 at  98 deg, servo 21.8, margin 4.2V 4.72 3.3V 3.71
+adverse  no spring                       panels True  10.0 m/s peak 4.41 at  92 deg, servo 26.0, margin 4.2V 3.96 3.3V 3.11
+adverse  no spring                       panels True  12.5 m/s peak 5.47 at  92 deg, servo 32.3, margin 4.2V 3.19 3.3V 2.51
+adverse  no spring                       panels True  15.0 m/s peak 6.77 at  92 deg, servo 39.9, margin 4.2V 2.58 3.3V 2.03
+adverse  closing 0.5+0.5/rad (V5 notes)  panels False 10.0 m/s peak 4.51 at 126 deg, servo 26.6, margin 4.2V 3.87 3.3V 3.04
+adverse  closing 0.5+0.5/rad (V5 notes)  panels False 12.5 m/s peak 4.77 at 116 deg, servo 28.1, margin 4.2V 3.66 3.3V 2.88
+adverse  closing 0.5+0.5/rad (V5 notes)  panels False 15.0 m/s peak 5.11 at 111 deg, servo 30.1, margin 4.2V 3.42 3.3V 2.69
+adverse  closing 0.5+0.5/rad (V5 notes)  panels True  10.0 m/s peak 5.75 at 100 deg, servo 33.9, margin 4.2V 3.04 3.3V 2.39
+adverse  closing 0.5+0.5/rad (V5 notes)  panels True  12.5 m/s peak 6.80 at  97 deg, servo 40.1, margin 4.2V 2.57 3.3V 2.02
+adverse  closing 0.5+0.5/rad (V5 notes)  panels True  15.0 m/s peak 8.09 at  96 deg, servo 47.7, margin 4.2V 2.16 3.3V 1.70
+adverse  closing 1+1/rad                 panels False 10.0 m/s peak 6.18 at 135 deg, servo 36.4, margin 4.2V 2.83 3.3V 2.22
+adverse  closing 1+1/rad                 panels False 12.5 m/s peak 6.39 at 135 deg, servo 37.6, margin 4.2V 2.74 3.3V 2.15
+adverse  closing 1+1/rad                 panels False 15.0 m/s peak 6.65 at 127 deg, servo 39.2, margin 4.2V 2.63 3.3V 2.07
+adverse  closing 1+1/rad                 panels True  10.0 m/s peak 7.15 at 108 deg, servo 42.2, margin 4.2V 2.44 3.3V 1.92
+adverse  closing 1+1/rad                 panels True  12.5 m/s peak 8.17 at 102 deg, servo 48.1, margin 4.2V 2.14 3.3V 1.68
+adverse  closing 1+1/rad                 panels True  15.0 m/s peak 9.44 at  99 deg, servo 55.6, margin 4.2V 1.85 3.3V 1.45
+adverse  opening 2 N mm                  panels False 10.0 m/s peak 1.05 at  97 deg, servo 6.2, margin 4.2V 16.69 3.3V 13.12
+adverse  opening 2 N mm                  panels False 12.5 m/s peak 1.34 at  98 deg, servo 7.9, margin 4.2V 13.04 3.3V 10.25
+adverse  opening 2 N mm                  panels False 15.0 m/s peak 1.70 at  98 deg, servo 10.0, margin 4.2V 10.29 3.3V 8.09
+adverse  opening 2 N mm                  panels True  10.0 m/s peak 2.41 at  92 deg, servo 14.2, margin 4.2V 7.24 3.3V 5.69
+adverse  opening 2 N mm                  panels True  12.5 m/s peak 3.47 at  92 deg, servo 20.5, margin 4.2V 5.03 3.3V 3.95
+adverse  opening 2 N mm                  panels True  15.0 m/s peak 4.77 at  92 deg, servo 28.1, margin 4.2V 3.66 3.3V 2.88
+
+2b BREAKAWAY with a stow detent of 2.0x at 20 g (nominal +18 %, adverse +36 % on the minimum)
+present, no stow hold, no brake pin          nominal k  20 open peak 6.4 @62, end 64.8, margin 1.59, all home 84.7 deg, cord max 2.9 N, side 0.0 N, lag 0.0 deg
+present, no stow hold, brake pin             nominal k  20 open peak 15.7 @2, end 64.8, margin 1.59, all home 84.7 deg, cord max 2.9 N, side 1.8 N, lag 1.1 deg
+present + detents, all at once               nominal k  20 open peak 58.9 @1, end 64.8, margin 1.59, all home 84.7 deg, cord max 4.2 N, side 4.1 N, lag 2.5 deg
+present, no stow hold, no brake pin          adverse k  20 open peak 21.8 @64, end 76.6, margin 1.34, all home 84.9 deg, cord max 3.4 N, side 0.0 N, lag 0.0 deg
+present, no stow hold, brake pin             adverse k  20 open peak 48.0 @3, end 76.6, margin 1.34, all home 84.9 deg, cord max 5.2 N, side 4.8 N, lag 2.9 deg
+present + detents, all at once               adverse k  20 open peak 82.5 @1, end 76.6, margin 1.25, all home 84.9 deg, cord max 8.4 N, side 7.9 N, lag 4.8 deg
+brake pin drag with polished pin and waxed eye (mu 0.15, 1.2 N): 10.6 N mm
+scan {'R2': 8.0, 'R3': 8.2, 'k': 8, 'worst_Nmm': 63.27650203963172, 'margin': 1.6272995769504979}
+scan {'R2': 8.0, 'R3': 8.4, 'k': 8, 'worst_Nmm': 64.51704471802307, 'margin': 1.596009635128793}
+scan {'R2': 7.5, 'R3': 8.4, 'k': 5, 'worst_Nmm': 65.21896573152463, 'margin': 1.5788325350616208}
+scan {'R2': 7.5, 'R3': 8.1, 'k': 8, 'worst_Nmm': 66.7588438887831, 'margin': 1.5424147424054047}
+scan {'R2': 7.5, 'R3': 8.2, 'k': 8, 'worst_Nmm': 66.7588438887831, 'margin': 1.5424147424054047}
+scan {'R2': 7.5, 'R3': 8.4, 'k': 8, 'worst_Nmm': 66.7588438887831, 'margin': 1.5424147424054047}
+scan {'R2': 7.6, 'R3': 8.4, 'k': 5, 'worst_Nmm': 68.9684860281412, 'margin': 1.4929981927975808}
+scan {'R2': 7.9, 'R3': 8.4, 'k': 8, 'worst_Nmm': 69.70726800959694, 'margin': 1.4771748763102241}
+best with R3<=8.0 {'R2': 7.5, 'R3': 8.0, 'k': 8, 'worst_Nmm': 70.69167544041133, 'margin': 1.4566046759890017}
+
+3 JAM / FEWER LEGS (present R7.5, cord 20 N/mm, adverse, 15 m/s, no detent)
+3 legs moving: 21.8 N mm, margin 4.72
+2 legs moving: 14.5 N mm, margin 7.09
+1 legs moving: 7.3 N mm, margin 14.17
+{'jam_deg': 0, 'k': 1, 'stall_at_servo_deg': 91.4, 'free_leg_deg': 135.0, 'jam_cord_N': 11.964232022421129, 'free_legs_home': True, 'torque': 103.08350894591507}
+{'jam_deg': 0, 'k': 3, 'stall_at_servo_deg': 31.0, 'free_leg_deg': 46.300000000000004, 'jam_cord_N': 12.173671532660448, 'free_legs_home': False, 'torque': 102.99711514794132}
+{'jam_deg': 0, 'k': 20, 'stall_at_servo_deg': 4.800000000000001, 'free_leg_deg': 7.300000000000001, 'jam_cord_N': 12.566370614359172, 'free_legs_home': False, 'torque': 103.09659891530501}
+{'jam_deg': 45, 'k': 1, 'stall_at_servo_deg': 100.80000000000001, 'free_leg_deg': 135.0, 'jam_cord_N': 9.503317777109126, 'free_legs_home': True, 'torque': 103.08350894591513}
+{'jam_deg': 45, 'k': 3, 'stall_at_servo_deg': 58.400000000000006, 'free_leg_deg': 89.30000000000001, 'jam_cord_N': 11.85951226730147, 'free_legs_home': False, 'torque': 103.31127441330031}
+{'jam_deg': 45, 'k': 20, 'stall_at_servo_deg': 33.0, 'free_leg_deg': 52.2, 'jam_cord_N': 12.566370614359181, 'free_legs_home': False, 'torque': 105.5575131606172}
+{'jam_deg': 90, 'k': 1, 'stall_at_servo_deg': 110.2, 'free_leg_deg': 135.0, 'jam_cord_N': 7.042403531797119, 'free_legs_home': True, 'torque': 103.08350894591509}
+{'jam_deg': 90, 'k': 3, 'stall_at_servo_deg': 86.9, 'free_leg_deg': 135.0, 'jam_cord_N': 11.977321991811088, 'free_legs_home': True, 'torque': 103.37803325718914}
+{'jam_deg': 90, 'k': 20, 'stall_at_servo_deg': 61.0, 'free_leg_deg': 96.80000000000001, 'jam_cord_N': 12.04277183876087, 'free_legs_home': False, 'torque': 103.62019769090304}
+{'jam_deg': 134, 'k': 1, 'stall_at_servo_deg': 119.4, 'free_leg_deg': 135.0, 'jam_cord_N': 4.637339822548931, 'free_legs_home': True, 'torque': 103.10968888469495}
+{'jam_deg': 134, 'k': 3, 'stall_at_servo_deg': 96.10000000000001, 'free_leg_deg': 135.0, 'jam_cord_N': 4.762130864066528, 'free_legs_home': True, 'torque': 103.45657307352894}
+{'jam_deg': 134, 'k': 20, 'stall_at_servo_deg': 86.2, 'free_leg_deg': 135.0, 'jam_cord_N': 5.829399701661053, 'free_legs_home': True, 'torque': 106.55235083425411}
+floating (whippletree) drum, one leg jammed at 0: drum rotation 7.4 mm at rim, lateral float needed 7.38 mm
+float needed to equalise a cord error e: 2/3 e, so 0.2 mm error needs 0.13 mm
+series spring for a leg jammed at 0 must stretch 11.1 mm; with 5 N start and 81 N mm total its rate <= 0.30 N/mm
+
+2c LOCK PIN
+magnet gap 2.8 mm: B 0.017 T, pull on 1.5 mm pin 0.0002 to 0.0019 N (flux gain 1 to 3); pin weight 0.0012 N, friction at 20 g up to 0.0237 N
+magnet gap 1.8 mm: B 0.047 T, pull on 1.5 mm pin 0.0015 to 0.0138 N (flux gain 1 to 3); pin weight 0.0012 N, friction at 20 g up to 0.0237 N
+magnet gap 0.8 mm: B 0.172 T, pull on 1.5 mm pin 0.0208 to 0.1875 N (flux gain 1 to 3); pin weight 0.0012 N, friction at 20 g up to 0.0237 N
+magnet gap 0.5 mm: B 0.266 T, pull on 1.5 mm pin 0.0496 to 0.4462 N (flux gain 1 to 3); pin weight 0.0012 N, friction at 20 g up to 0.0237 N
+proposed conical pin spring wire 0.15, mean dia 2.5, 3 turns: 0.104 N/mm; free 3.9 -> 0.31 N withdrawn (0.9 long), 0.10 N engaged (2.9) shear MPa 647
+
+4b LANDED
+resting, equal share: foot 1.0 N, hinge 26 N mm, lock pin 9 N, pin shear 5 MPa, socket bearing 3 MPa
+5 g, equal share: foot 5.2 N, hinge 128 N mm, lock pin 45 N, pin shear 26 MPa, socket bearing 16 MPa
+20 g, equal share: foot 20.9 N, hinge 512 N mm, lock pin 181 N, pin shear 102 MPa, socket bearing 63 MPa
+stop from 10.45 m/s in 20 mm = 278 g
+
+4 POWER / 5 TIME
+nominal 4.8 V: opening 0.19 s, shaft work 0.008 J, peak shaft power 0.05 W, load fraction max 0.05
+adverse 4.2 V: opening 0.25 s, shaft work 0.030 J, peak shaft power 0.17 W, load fraction max 0.33
+stall 0.36 A (measured SG90): battery 0.58 A at 3.5 V, sag at 0.20 ohm 0.12 V, over 1 A boost limit: False
+stall 0.65 A (typical datasheet): battery 1.06 A at 3.5 V, sag at 0.20 ohm 0.21 V, over 1 A boost limit: False
+stall 0.75 A (MS18 class): battery 1.22 A at 3.5 V, sag at 0.20 ohm 0.24 V, over 1 A boost limit: False
+stall 1.40 A (bad clone, maker figure): battery 2.27 A at 3.5 V, sag at 0.20 ohm 0.45 V, over 1 A boost limit: True
+bridging a 0.4 A shortfall for 20 ms at 0.5 V droop needs 16000 uF
+
+6 RECOMMENDED CHANGE: staggered start, common finish (lever arm differs per cord, lost motion inside drum)
+scan {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 5, 'worst_Nmm': 59.996123733574564, 'home': 86.5}
+scan {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 6, 'worst_Nmm': 60.15353206487411, 'home': 86.5}
+scan {'R1': 7.5, 'R2': 7.5, 'R3': 8.4, 'k': 6, 'worst_Nmm': 60.628778329051805, 'home': 86.5}
+scan {'R1': 7.8, 'R2': 7.5, 'R3': 7.5, 'k': 8, 'worst_Nmm': 61.27879152781346, 'home': 86.0}
+scan {'R1': 7.8, 'R2': 8.6, 'R3': 7.5, 'k': 6, 'worst_Nmm': 61.57969707845156, 'home': 86.5}
+scan {'R1': 7.5, 'R2': 8.6, 'R3': 7.5, 'k': 5, 'worst_Nmm': 61.90486225480862, 'home': 86.5}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 5, 'worst_Nmm': 65.83185307179586, 'home': 86.5, 'lag': 25.5, 'side': 6.339645756074068}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 6, 'worst_Nmm': 67.79534848028948, 'home': 86.30000000000001, 'lag': 24.6, 'side': 6.337499305913596}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 7, 'worst_Nmm': 68.97344572538566, 'home': 86.10000000000001, 'lag': 23.8, 'side': 6.332433659762884}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.6, 'k': 8, 'worst_Nmm': 70.98734572675735, 'home': 86.0, 'lag': 23.1, 'side': 6.3359751654257686}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.4, 'k': 5, 'worst_Nmm': 70.72259409225747, 'home': 86.5, 'lag': 23.0, 'side': 6.339645756074068}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.4, 'k': 6, 'worst_Nmm': 67.79534848028948, 'home': 86.30000000000001, 'lag': 21.900000000000002, 'side': 6.337499305913596}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.4, 'k': 7, 'worst_Nmm': 68.97344572538566, 'home': 86.10000000000001, 'lag': 21.1, 'side': 6.332433659762884}
+fine {'R1': 7.5, 'R2': 7.5, 'R3': 8.4, 'k': 8, 'worst_Nmm': 69.71999479105548, 'home': 86.0, 'lag': 20.5, 'side': 6.3359751654257686}
+fine {'R1': 7.8, 'R2': 7.5, 'R3': 7.5, 'k': 5, 'worst_Nmm': 79.65570121093278, 'home': 86.5, 'lag': 21.0, 'side': 6.010527111822079}
+fine {'R1': 7.8, 'R2': 7.5, 'R3': 7.5, 'k': 6, 'worst_Nmm': 78.64993133592166, 'home': 86.30000000000001, 'lag': 18.7, 'side': 5.971887480026911}
+fine {'R1': 7.8, 'R2': 7.5, 'R3': 7.5, 'k': 7, 'worst_Nmm': 76.4340199707478, 'home': 86.10000000000001, 'lag': 17.1, 'side': 6.015856945111314}
+fine {'R1': 7.8, 'R2': 7.5, 'R3': 7.5, 'k': 8, 'worst_Nmm': 72.40289637032973, 'home': 86.0, 'lag': 15.9, 'side': 6.025250117147459}
+fine {'R1': 7.9, 'R2': 7.5, 'R3': 7.5, 'k': 5, 'worst_Nmm': 74.5187055836672, 'home': 86.5, 'lag': 22.400000000000002, 'side': 6.001777765186824}
+fine {'R1': 7.9, 'R2': 7.5, 'R3': 7.5, 'k': 6, 'worst_Nmm': 72.3375675692189, 'home': 86.30000000000001, 'lag': 20.1, 'side': 5.984271390617024}
+fine {'R1': 7.9, 'R2': 7.5, 'R3': 7.5, 'k': 7, 'worst_Nmm': 68.93532739690532, 'home': 86.10000000000001, 'lag': 18.6, 'side': 5.997801755483274}
+fine {'R1': 7.9, 'R2': 7.5, 'R3': 7.5, 'k': 8, 'worst_Nmm': 66.15690357753473, 'home': 86.0, 'lag': 17.3, 'side': 6.029848820892899}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.5, 'k': 5, 'worst_Nmm': 69.24522520889568, 'home': 86.5, 'lag': 23.8, 'side': 5.977365891710122}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.5, 'k': 6, 'worst_Nmm': 65.85953714991683, 'home': 86.30000000000001, 'lag': 21.5, 'side': 6.00676221745874}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.5, 'k': 7, 'worst_Nmm': 65.11988408192728, 'home': 86.10000000000001, 'lag': 20.0, 'side': 5.966036763096976}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.5, 'k': 8, 'worst_Nmm': 65.40599273430927, 'home': 86.0, 'lag': 18.7, 'side': 5.999114343375826}
+fine {'R1': 8.2, 'R2': 7.5, 'R3': 7.5, 'k': 5, 'worst_Nmm': 67.03328854088866, 'home': 86.5, 'lag': 26.5, 'side': 5.959912618126444}
+fine {'R1': 8.2, 'R2': 7.5, 'R3': 7.5, 'k': 6, 'worst_Nmm': 67.1102128167205, 'home': 86.30000000000001, 'lag': 24.400000000000002, 'side': 5.98396696198464}
+fine {'R1': 8.2, 'R2': 7.5, 'R3': 7.5, 'k': 7, 'worst_Nmm': 67.31444618960874, 'home': 86.10000000000001, 'lag': 22.8, 'side': 5.990201103554923}
+fine {'R1': 8.2, 'R2': 7.5, 'R3': 7.5, 'k': 8, 'worst_Nmm': 66.5461814280521, 'home': 86.0, 'lag': 21.6, 'side': 5.995621060241935}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.8, 'k': 5, 'worst_Nmm': 65.7002785923994, 'home': 86.5, 'lag': 23.8, 'side': 5.996607936368639}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.8, 'k': 6, 'worst_Nmm': 65.70693274064854, 'home': 86.30000000000001, 'lag': 21.5, 'side': 6.0209121121426845}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.8, 'k': 7, 'worst_Nmm': 65.32526903450494, 'home': 86.10000000000001, 'lag': 20.0, 'side': 5.968177386588637}
+fine {'R1': 8.0, 'R2': 7.5, 'R3': 7.8, 'k': 8, 'worst_Nmm': 65.82734806083204, 'home': 86.0, 'lag': 18.7, 'side': 6.027003073267896}
+lost motion mm [0.738, 0.0, 0.0]
+A present cords (stiff 58 N/mm), no detents, brake pin mu .25 | worst 328.2 N mm, home 85.3 deg, cords [17.55, 17.55, 17.55] N, side 9.3 N, lag 3.0 deg | SG90 clone 1.2 @4.2 V 0.31x; SG90 clone @3.3 V (LiPo direct) 0.25x; SG90 book 1.8 @4.2 V 0.47x; SG92R book 2.5 @4.2 V 0.65x;
+B same with 8 N/mm springs | worst 64.3 N mm, home 86.0 deg, cords [5.24, 3.15, 3.15] N, side 4.7 N, lag 9.0 deg | SG90 clone 1.2 @4.2 V 1.60x; SG90 clone @3.3 V (LiPo direct) 1.26x; SG90 book 1.8 @4.2 V 2.40x; SG92R book 2.5 @4.2 V 3.33x;
+C equal drum, detents 2.0x, springs, low-drag brake pin | worst 97.2 N mm, home 86.0 deg, cords [6.61, 3.78, 3.78] N, side 6.0 N, lag 11.1 deg | SG90 clone 1.2 @4.2 V 1.06x; SG90 clone @3.3 V (LiPo direct) 0.83x; SG90 book 1.8 @4.2 V 1.59x; SG92R book 2.5 @4.2 V 2.21x;
+D staggered drum, detents 2.0x, springs | worst 65.4 N mm, home 86.0 deg, cords [6.6, 3.78, 3.78] N, side 6.0 N, lag 18.7 deg | SG90 clone 1.2 @4.2 V 1.57x; SG90 clone @3.3 V (LiPo direct) 1.24x; SG90 book 1.8 @4.2 V 2.36x; SG92R book 2.5 @4.2 V 3.28x;
+E staggered, detents 1.5x | worst 64.2 N mm, home 86.0 deg, cords [5.79, 3.05, 3.15] N, side 5.2 N, lag 17.6 deg | SG90 clone 1.2 @4.2 V 1.60x; SG90 clone @3.3 V (LiPo direct) 1.26x; SG90 book 1.8 @4.2 V 2.41x; SG92R book 2.5 @4.2 V 3.34x;
+F as D nominal loads | worst 51.8 N mm, home 85.4 deg, cords [5.18, 2.63, 2.63] N, side 5.1 N, lag 17.5 deg | SG90 clone 1.2 @4.2 V 1.99x; SG90 clone @3.3 V (LiPo direct) 1.56x; SG90 book 1.8 @4.2 V 2.98x; SG92R book 2.5 @4.2 V 4.14x;
+G as D with closing 0.5+0.5/rad springs | worst 74.0 N mm, home 86.4 deg, cords [6.75, 3.98, 3.98] N, side 6.0 N, lag 18.8 deg | SG90 clone 1.2 @4.2 V 1.39x; SG90 clone @3.3 V (LiPo direct) 1.09x; SG90 book 1.8 @4.2 V 2.09x; SG92R book 2.5 @4.2 V 2.90x;
+H as D with V4 leg panels | worst 74.0 N mm, home 86.4 deg, cords [6.6, 3.78, 3.78] N, side 5.9 N, lag 18.6 deg | SG90 clone 1.2 @4.2 V 1.39x; SG90 clone @3.3 V (LiPo direct) 1.09x; SG90 book 1.8 @4.2 V 2.09x; SG92R book 2.5 @4.2 V 2.90x;
+D at 10.0 m/s: 66.6 N mm
+D at 12.5 m/s: 66.6 N mm
+D at 15.0 m/s: 66.6 N mm
+fuse check, design D: leg 01 link 8.5-10.5 N, legs 02/03 link 5.0-6.5 N
+staggered leg 1 jammed at 0 | peak 93.5 N mm (clone 4.2 V margin 1.10), other legs end [135.0, 135.0], links broken [True, False, False]
+staggered leg 1 jammed at 45 | peak 96.9 N mm (clone 4.2 V margin 1.06), other legs end [135.0, 135.0], links broken [True, False, False]
+staggered leg 1 jammed at 90 | peak 97.8 N mm (clone 4.2 V margin 1.05), other legs end [135.0, 135.0], links broken [True, False, False]
+staggered leg 1 jammed at 134 | peak 89.0 N mm (clone 4.2 V margin 1.16), other legs end [135.0, 135.0], links broken [False, False, False]
+staggered leg 2 jammed at 0 | peak 62.7 N mm (clone 4.2 V margin 1.64), other legs end [135.0, 135.0], links broken [False, True, False]
+staggered leg 2 jammed at 45 | peak 62.4 N mm (clone 4.2 V margin 1.65), other legs end [135.0, 135.0], links broken [False, True, False]
+staggered leg 2 jammed at 90 | peak 64.1 N mm (clone 4.2 V margin 1.61), other legs end [135.0, 135.0], links broken [False, True, False]
+staggered leg 2 jammed at 134 | peak 88.7 N mm (clone 4.2 V margin 1.16), other legs end [135.0, 135.0], links broken [False, False, False]
+staggered leg 3 jammed at 0 | peak 62.7 N mm (clone 4.2 V margin 1.64), other legs end [135.0, 135.0], links broken [False, False, True]
+staggered leg 3 jammed at 45 | peak 62.4 N mm (clone 4.2 V margin 1.65), other legs end [135.0, 135.0], links broken [False, False, True]
+staggered leg 3 jammed at 90 | peak 64.1 N mm (clone 4.2 V margin 1.61), other legs end [135.0, 135.0], links broken [False, False, True]
+staggered leg 3 jammed at 134 | peak 88.7 N mm (clone 4.2 V margin 1.16), other legs end [135.0, 135.0], links broken [False, False, False]
+equal leg 1 jammed at 0 | peak 88.4 N mm (clone 4.2 V margin 1.17), other legs end [135.0, 135.0], links broken [True, False, False]
+equal leg 1 jammed at 45 | peak 91.3 N mm (clone 4.2 V margin 1.13), other legs end [135.0, 135.0], links broken [True, False, False]
+equal leg 1 jammed at 90 | peak 93.3 N mm (clone 4.2 V margin 1.10), other legs end [135.0, 135.0], links broken [True, False, False]
+equal leg 1 jammed at 134 | peak 85.0 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, False, False]
+equal leg 2 jammed at 0 | peak 103.2 N mm (clone 4.2 V margin 1.00), other legs end [135.0, 135.0], links broken [False, True, False]
+equal leg 2 jammed at 45 | peak 84.8 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, True, False]
+equal leg 2 jammed at 90 | peak 84.8 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, True, False]
+equal leg 2 jammed at 134 | peak 85.0 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, False, False]
+equal leg 3 jammed at 0 | peak 103.2 N mm (clone 4.2 V margin 1.00), other legs end [135.0, 135.0], links broken [False, False, True]
+equal leg 3 jammed at 45 | peak 84.8 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, False, True]
+equal leg 3 jammed at 90 | peak 84.8 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, False, True]
+equal leg 3 jammed at 134 | peak 85.0 N mm (clone 4.2 V margin 1.21), other legs end [135.0, 135.0], links broken [False, False, False]
+drum anchor spring: 0.40 wire, mean dia 2.0 (OD 2.4), 4 active: 7.70 N/mm, shear at 8.5 N 886 MPa, solid 2.4 mm, free 4.0
+side load on output shaft without pilot: 6.0 N x 4.6 mm = 28 N mm bending
+servo acceptance: measured stall >= 131 N mm (1.33 kg cm) on the sagged 4.2 V rail, i.e. about 1.52 kg cm at 4.8 V
+
+WORK SHARE (N mm rad per leg, 15 m/s)
+nominal leg 01 3.18, legs 02/03 2.44 each: shares 39/30/30 %, peak cord force ratio leg01:02 2.0
+adverse leg 01 8.42, legs 02/03 7.68 each: shares 35/32/32 %, peak cord force ratio leg01:02 1.9
