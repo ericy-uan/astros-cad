@@ -1,6 +1,6 @@
 # V6 single-servo leg drive: fixes
 
-30 December 2026. Calculated and checked against exported parts. **Nothing here has been printed or bench tested, and none of these four scripts has been compiled in Onshape yet.**
+30 December 2026. Calculated and checked against exported parts. **All four fixes are now in the V6 CAD, but nothing has been printed or bench tested.** The design notes were written before that, so they still say the scripts are not compiled.
 
 One SG92R servo pulls three cords and opens all three legs.
 
@@ -11,6 +11,14 @@ One SG92R servo pulls three cords and opens all three legs.
 | [cords](cords/design.md) | Short fishing-line link in each cord, which snaps if a leg jams | Must break between 6.0 and 9.5 N |
 | [support](support/design.md) | One screw clamping the drum to the servo, and proper servo mounts | Needs a 1000 g side pull test |
 | [vehicle](vehicle/design.md) | Mass, parts, cost and ten [bench tests](vehicle/bench_tests.md) | About 281 g before ballast. Cost will probably pass £400 |
+
+## Overlap check in Onshape
+
+`AstrosFullCheck.fs` tests all 49 parts against each other with the legs folded, then swings each leg to 15, 45, 90, 120 and 134 degrees against every part that does not move with it.
+
+- The only overlaps are with the drawn folded cords. That cord is drawn in its folded position only, so a swinging leg passes through it. Nothing else clashes.
+- With the dish ring fitted, the folded can is 114.7 mm tall (limit 115) and stays inside 66 mm diameter.
+- Not tested: legs against each other while moving, angles in between, bending, print tolerance, and wires or boards.
 
 ## Still missing
 
