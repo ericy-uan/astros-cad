@@ -1,0 +1,2718 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ad49eba5-72e5-5a47-9142-0c505d4de20b")
+	(paper "A3")
+	(title_block
+		(title "MPU-6050")
+		(date "2026-12-30")
+		(rev "1")
+		(comment 1 "Rebuilt from the board. Circuit not changed.")
+	)
+	(lib_symbols
+		(symbol "Sensor_Motion:MPU-6050"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -11.43 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MPU-6050"
+				(at 7.62 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mems"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*QFN*4x4mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MPU-6050_0_1"
+				(rectangle
+					(start -12.7 13.97)
+					(end 12.7 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MPU-6050_1_1"
+				(pin input clock
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "CLKIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 12.7 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 10.16 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "AUX_DA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output clock
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "AUX_CL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 17.78 270)
+					(length 3.81)
+					(name "VLOGIC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "AD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "REGOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "FSYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "INT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 17.78 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -12.7 -10.16 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 12.7 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 10.16 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -17.78 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(hide yes)
+					(name "RESV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "CPOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "RESV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -12.7 180)
+					(length 2.54)
+					(hide yes)
+					(name "RESV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Rebuilt from the board. Circuit not changed."
+		(exclude_from_sim no)
+		(at 20 24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "cc246361-ded9-5d3b-a5d7-9db28fd23fc3")
+	)
+	(symbol
+		(lib_id "Sensor_Motion:MPU-6050")
+		(at 74.93 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ffaa4f15-5eec-41b7-b38b-157065114861")
+		(property "Reference" "U0"
+			(at 74.93 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MPU-6050"
+			(at 74.93 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Sensor_Motion:InvenSense_QFN-24_4x4mm_P0.5mm"
+			(at 74.93 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+			(at 74.93 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C"
+			(at 74.93 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6fcd6a24-c111-5a88-afaf-c84cc4531e9c")
+		)
+		(pin "2"
+			(uuid "4e73d609-09b4-5f31-b576-bb6554d829af")
+		)
+		(pin "3"
+			(uuid "2a4d91e0-5757-5070-a684-722031d34fbb")
+		)
+		(pin "4"
+			(uuid "a98a4ba4-cd90-5059-8353-067839ae534b")
+		)
+		(pin "5"
+			(uuid "b3d3b756-856e-54d7-8478-3b9251492d7d")
+		)
+		(pin "6"
+			(uuid "9e1cb63d-bdcf-52a6-a063-72fd4dcc7dbf")
+		)
+		(pin "7"
+			(uuid "374656dc-d0d4-54e8-8768-f0e348e3c838")
+		)
+		(pin "8"
+			(uuid "c7e6c9ab-5e40-548a-99dd-74ad6899133d")
+		)
+		(pin "9"
+			(uuid "344675f6-0959-571c-ad55-d83cbeeb8559")
+		)
+		(pin "10"
+			(uuid "e6d268d0-022c-58aa-9fb3-459cc30c18f3")
+		)
+		(pin "11"
+			(uuid "994109d6-5cfb-5bc0-ad84-db3a9fa0b33e")
+		)
+		(pin "12"
+			(uuid "e12dae79-96b2-5f75-8e6d-89059ee6b7a5")
+		)
+		(pin "13"
+			(uuid "e0d66f80-ff2c-584e-97eb-8fc8e9b6846f")
+		)
+		(pin "14"
+			(uuid "7b93d547-cf0d-58dd-82e6-20f428630d50")
+		)
+		(pin "15"
+			(uuid "ebe6a6cd-6835-57bc-a4e8-96a9492fba0c")
+		)
+		(pin "16"
+			(uuid "4fe65ec8-a118-51e4-8451-68595fe4b33b")
+		)
+		(pin "17"
+			(uuid "9ff8602c-9575-5eb9-b122-d8eda81a0718")
+		)
+		(pin "18"
+			(uuid "a9a6c20b-ac66-5011-86b6-8dfae3016844")
+		)
+		(pin "19"
+			(uuid "93aa9884-9e9c-5fa7-923b-e7e9d3433fae")
+		)
+		(pin "20"
+			(uuid "615776c4-440e-5193-89c9-0965d9dd8c65")
+		)
+		(pin "21"
+			(uuid "ad1ac472-5ca5-53e0-922e-f85c35f0a3de")
+		)
+		(pin "22"
+			(uuid "61112697-0c25-5163-96e7-e71258465a90")
+		)
+		(pin "23"
+			(uuid "6937a6cf-9c18-51a3-b0fc-7365141e55f7")
+		)
+		(pin "24"
+			(uuid "6a4e880c-7429-5af2-b904-522b5100737f")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "U0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 102.87)
+			(xy 54.61 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f498fb89-9f18-5cb9-a37c-2ab7afeb51de")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 54.61 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "166afc4e-4b5b-5ad9-85fd-bc35cc544f0b")
+	)
+	(no_connect
+		(at 62.23 82.55)
+		(uuid "fad6646e-bb11-5354-8d55-9ab09f1529d7")
+	)
+	(no_connect
+		(at 62.23 85.09)
+		(uuid "ff5fd727-a66b-5afb-a8f4-28bdcb39a9b1")
+	)
+	(no_connect
+		(at 62.23 95.25)
+		(uuid "c8267c93-2e90-5a81-bec2-6fcd7af7cc0e")
+	)
+	(no_connect
+		(at 62.23 97.79)
+		(uuid "4e41106e-c0cf-5f24-815f-14a2e0ae1ea0")
+	)
+	(no_connect
+		(at 92.71 92.71)
+		(uuid "d7f451ac-5138-5046-b1f3-08c0a656d523")
+	)
+	(no_connect
+		(at 92.71 95.25)
+		(uuid "492700f1-f636-5c6c-889c-4e419e416591")
+	)
+	(wire
+		(pts
+			(xy 72.39 77.47)
+			(xy 72.39 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "020175ff-32f1-5252-ab1a-fb6351dc6503")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 72.39 74.93 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52de557f-f31e-5bda-94cb-dbe2f202363e")
+	)
+	(wire
+		(pts
+			(xy 57.15 92.71)
+			(xy 54.61 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21fe3019-6cb7-5ee5-b5e8-d01929451b28")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 54.61 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48c8ef3b-5344-5597-a9f2-3c31b62d466e")
+	)
+	(wire
+		(pts
+			(xy 92.71 102.87)
+			(xy 95.25 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c15d3a20-a801-5b58-ba31-14d66f5027f2")
+	)
+	(label "REGOUT"
+		(at 95.25 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "40258e3f-0f8b-554e-8b5d-948530cdd037")
+	)
+	(wire
+		(pts
+			(xy 57.15 100.33)
+			(xy 54.61 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7accf643-c980-5161-95df-03d84936603c")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 54.61 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc509f05-09f6-51e2-b224-934504dcf526")
+	)
+	(no_connect
+		(at 92.71 87.63)
+		(uuid "963a4d62-d6ed-5938-9e07-20fc908560cf")
+	)
+	(wire
+		(pts
+			(xy 77.47 77.47)
+			(xy 77.47 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb7e8ac-a5ac-5d61-8bc1-2a44e531f8ea")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 77.47 74.93 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "72f7bbb1-4440-501d-8020-2680a4999e4f")
+	)
+	(no_connect
+		(at 62.23 105.41)
+		(uuid "d5bf5bee-ef2a-5cec-ad90-4e36ac3382f4")
+	)
+	(no_connect
+		(at 87.63 82.55)
+		(uuid "65d3214e-c2e8-5c83-9c56-2a28541f866e")
+	)
+	(no_connect
+		(at 87.63 85.09)
+		(uuid "15f254d0-a0ab-549d-beb4-f232934a6cb0")
+	)
+	(no_connect
+		(at 87.63 90.17)
+		(uuid "c3cf906a-27aa-51ed-92dc-5b89b06c84ab")
+	)
+	(wire
+		(pts
+			(xy 74.93 113.03)
+			(xy 74.93 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31e0fd93-dc40-5eda-a66f-4193a9e07f15")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 115.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "3b103740-d325-5d2f-b9ab-cb2df5dce28b")
+		(property "Reference" "#PWRMOT001"
+			(at 74.93 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b2ba25b3-f151-5918-923c-048973435647")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 87.63 105.41)
+		(uuid "4e2861c7-cfe8-5fbf-bee6-9001b75572ae")
+	)
+	(wire
+		(pts
+			(xy 92.71 100.33)
+			(xy 95.25 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cec174e3-58ab-560d-944d-efc9ab165691")
+	)
+	(label "CPOUT"
+		(at 95.25 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b8f1291-576c-5617-abf0-9f8e6b6759e9")
+	)
+	(no_connect
+		(at 87.63 97.79)
+		(uuid "69b8a320-fb55-5fa2-b0f1-9754f0ce1da4")
+	)
+	(no_connect
+		(at 87.63 107.95)
+		(uuid "ac69c21a-2718-5367-a802-22b147f4f185")
+	)
+	(wire
+		(pts
+			(xy 57.15 90.17)
+			(xy 54.61 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e815adc6-ada9-5323-a90f-16bd4f50281c")
+	)
+	(hierarchical_label "SCL"
+		(shape bidirectional)
+		(at 54.61 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "106c815b-8d82-58ed-9bf6-c00155804c0d")
+	)
+	(wire
+		(pts
+			(xy 57.15 87.63)
+			(xy 54.61 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f696d71c-d5b4-555a-a83a-2f798f68e147")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 54.61 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33c5675e-9dc1-56c9-af4a-6491b945ecd0")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5139be7-9417-45aa-a1c6-45f36fd498f0")
+		(property "Reference" "CPOUTCAP1"
+			(at 49.53 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF, 50V"
+			(at 49.53 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 44.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 44.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c66e29b4-73bd-5a8a-929b-e917a3082804")
+		)
+		(pin "2"
+			(uuid "f7a20371-8376-59e7-a5aa-84435d394d44")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "CPOUTCAP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 44.45 171.45)
+			(xy 44.45 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8efa8cb-c581-596c-b34c-8340ac1c09f0")
+	)
+	(label "CPOUT"
+		(at 44.45 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4d5cd970-d63d-5207-a7cd-ab38534392fc")
+	)
+	(wire
+		(pts
+			(xy 44.45 179.07)
+			(xy 44.45 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9baba595-b1a4-5179-8bab-9f98ff726225")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "558746ad-2e37-5fe1-8790-5b1350c00065")
+		(property "Reference" "#PWRMOT002"
+			(at 44.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "de3ea333-3962-562d-8d74-5e95975efada")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 95.25 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5139be7-9417-45aa-a1c6-45f36fd498f1")
+		(property "Reference" "CPOUTCAP2"
+			(at 100.33 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF, 50V"
+			(at 100.33 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 95.25 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 95.25 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 95.25 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d733bf7c-8a5c-5513-a44b-09cde99d660c")
+		)
+		(pin "2"
+			(uuid "374ed98b-59d6-5c45-91d2-9e6004e46249")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "CPOUTCAP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 95.25 171.45)
+			(xy 95.25 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36190f84-2981-5334-9456-b63854c151e6")
+	)
+	(label "CPOUT"
+		(at 95.25 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41bcc149-ef9d-5e17-b2ff-dc5f22947090")
+	)
+	(wire
+		(pts
+			(xy 95.25 179.07)
+			(xy 95.25 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a54935f-6912-5109-9d0e-93f3a4b0e420")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 95.25 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b957589a-fe4e-50b9-b629-07a2184fa52a")
+		(property "Reference" "#PWRMOT003"
+			(at 95.25 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "456bd34f-0533-50b1-a42e-7e27700853e8")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 146.05 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39198a62-da62-471c-a7b3-a6e7c77b76c6")
+		(property "Reference" "REGOUTCAP1"
+			(at 151.13 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF, 2V"
+			(at 151.13 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 146.05 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 146.05 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 146.05 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db1f2503-59f7-548b-bbed-02d3f16abfb0")
+		)
+		(pin "2"
+			(uuid "ba2b0d38-2b30-5ca2-82fb-fa472d3da648")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "REGOUTCAP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 146.05 171.45)
+			(xy 146.05 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8d4ce47-17c7-5398-8148-8c7565e5e721")
+	)
+	(label "REGOUT"
+		(at 146.05 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80af0bfc-d200-5cc0-9888-16194fa9254d")
+	)
+	(wire
+		(pts
+			(xy 146.05 179.07)
+			(xy 146.05 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc20267f-a127-521d-86cb-b32b3449f4b3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 146.05 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "4342cf87-172e-576e-8466-0405d57ea32b")
+		(property "Reference" "#PWRMOT004"
+			(at 146.05 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.05 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 146.05 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c29ca4af-1c59-5244-a26f-57d1dec7ee88")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 196.85 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39198a62-da62-471c-a7b3-a6e7c77b76c7")
+		(property "Reference" "REGOUTCAP2"
+			(at 201.93 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF, 2V"
+			(at 201.93 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 196.85 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 196.85 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 196.85 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d8f971e7-579e-589b-84a6-b55d7a595b5c")
+		)
+		(pin "2"
+			(uuid "8c49ce68-2195-5f23-9508-dfcbee2590f4")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "REGOUTCAP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 196.85 171.45)
+			(xy 196.85 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fdb678c-323c-5477-b8bf-dcf49ee7276a")
+	)
+	(label "REGOUT"
+		(at 196.85 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5e8b3b1-8c78-5ac4-96e0-3a93b704d345")
+	)
+	(wire
+		(pts
+			(xy 196.85 179.07)
+			(xy 196.85 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c84efead-70a5-56da-bcc7-7178605ef776")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ff64afd8-8a5b-5ef9-8caa-5c256c25adad")
+		(property "Reference" "#PWRMOT005"
+			(at 196.85 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 196.85 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30feed7b-c539-5531-8995-c74f80ed9c22")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 247.65 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "54e3bc7e-e18a-48d6-bbd3-6bdde8437516")
+		(property "Reference" "VDDCAP1"
+			(at 252.73 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF, 4V"
+			(at 252.73 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 247.65 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 247.65 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 247.65 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5af3bbf9-42af-5351-99f9-1e77d4e2c943")
+		)
+		(pin "2"
+			(uuid "0c9bb784-2928-53cc-b9c7-b1e41a309994")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "VDDCAP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 171.45)
+			(xy 247.65 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efa9f4bd-5eef-5244-be98-2205a2cb8542")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 247.65 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df4a1b69-13b4-5931-b23b-f5e427ceacca")
+	)
+	(wire
+		(pts
+			(xy 247.65 179.07)
+			(xy 247.65 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87a8093c-ec59-5625-97e2-cca891efd587")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "259cd8af-4da0-54e0-b2d3-549415833bbb")
+		(property "Reference" "#PWRMOT006"
+			(at 247.65 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 247.65 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 247.65 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16dbface-6170-5381-9738-7ed6acee9100")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 298.45 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "54e3bc7e-e18a-48d6-bbd3-6bdde8437517")
+		(property "Reference" "VDDCAP2"
+			(at 303.53 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF, 4V"
+			(at 303.53 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 298.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 298.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 298.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "376810ba-4b36-5f59-a3b6-13768faed5e0")
+		)
+		(pin "2"
+			(uuid "25cc2d75-9d64-5474-b89a-d6f39fca3aeb")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "VDDCAP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 298.45 171.45)
+			(xy 298.45 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c829376-607f-5ff6-9ade-f982e0d8897b")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 298.45 168.91 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "141826e6-c6fe-5ef8-ae0b-d7751634f194")
+	)
+	(wire
+		(pts
+			(xy 298.45 179.07)
+			(xy 298.45 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2145e63-cbf9-5dde-9a73-d4d313c1c5ba")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 298.45 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec53c42d-5adc-5f66-a3ce-9ea73c7da19d")
+		(property "Reference" "#PWRMOT007"
+			(at 298.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 298.45 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 298.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 298.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dd086fa6-92fe-5400-b76a-7dcbc5a4234a")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39dfe5ad-d1de-4711-9b14-048dbaffbf42")
+		(property "Reference" "VLOGICCAP1"
+			(at 49.53 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF, 4V"
+			(at 49.53 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 44.45 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 44.45 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "49369c8a-9ce8-5d26-ad1f-de1dee2952f8")
+		)
+		(pin "2"
+			(uuid "b4d96b9c-ca8b-5695-ba0b-04845cd0d708")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "VLOGICCAP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 44.45 212.09)
+			(xy 44.45 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "543f36ce-8ab6-5b03-af98-3911a53883de")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 44.45 209.55 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd4d0516-2fff-5c32-8695-573417bf46f1")
+	)
+	(wire
+		(pts
+			(xy 44.45 219.71)
+			(xy 44.45 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a6cf1f-a5d4-53dd-87ca-f9a495440294")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e9234004-43c6-5ca9-8eb0-f92093d5207e")
+		(property "Reference" "#PWRMOT008"
+			(at 44.45 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7150da4b-738a-5bf1-8b96-45792a90d954")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 95.25 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39dfe5ad-d1de-4711-9b14-048dbaffbf43")
+		(property "Reference" "VLOGICCAP2"
+			(at 100.33 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF, 4V"
+			(at 100.33 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 95.25 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 95.25 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 95.25 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f80e0670-a9a5-5a69-b2d0-753aabf51184")
+		)
+		(pin "2"
+			(uuid "22c901b4-6017-568d-aaf6-8ab976dc62db")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "VLOGICCAP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 95.25 212.09)
+			(xy 95.25 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f10df5f-29c8-58e4-a30e-72c94cc51866")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 95.25 209.55 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e3d298e-7bd5-50b9-8caa-df279f6cdafd")
+	)
+	(wire
+		(pts
+			(xy 95.25 219.71)
+			(xy 95.25 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4924529a-ea7a-5750-a78b-1b887a873223")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 95.25 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8698ff3-d769-559d-8f20-17bc480d5024")
+		(property "Reference" "#PWRMOT009"
+			(at 95.25 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 222.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25f99ff0-9fc1-5bc9-b940-3f6c74ddd20e")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b2a3fb3f-fb7a-5c57-a864-57b8ac164138")
+		(property "Reference" "#PWRMOT010"
+			(at 330.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 330.2 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 330.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f91fa3e9-c476-5384-ae97-9b4a5b4cdc8a")
+		)
+		(instances
+			(project "CanSat Project"
+				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/231ae163-fd93-465a-8a05-ac48707d5b3a"
+					(reference "#PWRMOT010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 330.2 60.96)
+			(xy 330.2 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2756f542-8bb1-5e03-bfdc-2eb9f13f136d")
+	)
+	(wire
+		(pts
+			(xy 330.2 60.96)
+			(xy 340.36 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0987aee6-c7bc-570c-9879-f0c7122e4dbf")
+	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 340.36 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "819253fa-74da-5edb-80af-770094fb63ba")
+	)
+	(embedded_fonts no)
+)
