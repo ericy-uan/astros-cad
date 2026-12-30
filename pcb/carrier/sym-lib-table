@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "astros")(type "KiCad")(uri "${KIPRJMOD}/astros.kicad_sym")(options "")(descr "Astros boards and wire pads"))
+)
