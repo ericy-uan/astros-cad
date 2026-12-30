@@ -1,0 +1,51 @@
+1 GEOMETRY  drum 7.40, hub 4.60 (0.2 braid): cord travel 10.84 mm, taut servo angle 83.9 deg; 93 deg winds 12.01 mm, 94.5 deg winds 12.21 mm
+  cord force needed over the last 10 deg at 15 m/s, lock pin drag included: nominal 0.43 N, adverse 1.37 N, worn 1.80 N
+  cord force that opens the catch (all of these are NORMAL openings, the link must survive them):
+    band low                      0.410 N at Z40: nominal 3.25, adverse 4.31, worn 5.00 N | adverse servo peak 96 N mm (clone 1.08x, book SG90 1.62x, SG92R 2.24x) | margin of a 6.0 N link 1.39 adverse, 1.20 worn
+    band high                     0.450 N at Z40: nominal 3.54, adverse 4.62, worn 5.35 N | adverse servo peak 103 N mm (clone 1.00x, book SG90 1.51x, SG92R 2.09x) | margin of a 6.0 N link 1.30 adverse, 1.12 worn
+    band high, then 0.15 closer   0.509 N at Z40: nominal 3.96, adverse 5.09, worn 5.86 N | adverse servo peak 113 N mm (clone 0.91x, book SG90 1.37x, SG92R 1.90x) | margin of a 6.0 N link 1.18 adverse, 1.02 worn
+    never tuned, strongest        0.629 N at Z40: nominal 4.82, adverse 6.04, worn 6.90 N | adverse servo peak 134 N mm (clone 0.77x, book SG90 1.15x, SG92R 1.60x) | margin of a 6.0 N link 0.99 adverse, 0.87 worn
+
+2 LINK  one strand, a loop at each end, 8.5 hook to hook; about 3.6 single strand between knots, the doubled loops add 1.8 of stretch length
+  2.5 / 50 / 97.5 percent points
+  OLD: fluorocarbon 0.10, 0.91 kg, 9 long knots 0.60-0.85: break N 5.1 / 6.0 / 7.4 | stiffness N/mm 4.7 / 6.3 / 8.8 | below 6.0: 49 %, above 9.5: 0 %, below 5.09 N (band high + drift): 2.1 %
+  NEW: fluorocarbon 0.12, 2.5 lb, 1.13 kg knots 0.60-0.85: break N 6.4 / 7.5 / 9.2 | stiffness N/mm 6.4 / 8.6 / 12.1 | below 6.0: 0 %, above 9.5: 1 %, below 5.09 N (band high + drift): 0.0 %
+  NEW, poor knot                       knots 0.50-0.60: break N 5.2 / 5.9 / 6.7 | stiffness N/mm 6.4 / 8.6 / 12.1 | below 6.0: 61 %, above 9.5: 0 %, below 5.09 N (band high + drift): 1.1 %
+  one size up: 0.14, 3 lb, 1.36 kg     knots 0.60-0.85: break N 7.6 / 9.0 / 11.1 | stiffness N/mm 7.7 / 10.4 / 14.5 | below 6.0: 0 %, above 9.5: 32 %, below 5.09 N (band high + drift): 0.0 %
+  one size up, poor knot               knots 0.50-0.60: break N 6.3 / 7.1 / 8.1 | stiffness N/mm 7.7 / 10.3 / 14.5 | below 6.0: 0 %, above 9.5: 0 %, below 5.09 N (band high + drift): 0.0 %
+  proof load 4.90 N: 1.06 x the adverse force at the top of the catch band, 0.96 x after 0.15 drift, 82 % of the weakest accepted link
+  room for the lower braid loop to move before the hole edge 2.03; worst accepted link (9.5 N, 6 N/mm) moves 1.17 from the set pull
+  nylon check, patent US4459337 example A, 0.33 line [S]: stretch stiffness up to 1/3 of break load 1922 MPa at 50 % RH, 1779 after 2 h in water (-7 %); initial modulus 1421 to 705; strength -17 %
+
+3 NORMAL OPENING, cords set with 250 g at 93 deg, flown to 94.5 deg, catch 0.45 N, adverse
+  link k | slack stowed | peak cord N | peak torque N mm | end torque | all home at | end cord N
+   6.0   | 0.83 mm | 4.59 | 101.9 | 60.1 | 92.4 deg | 2.71
+   8.5   | 0.92 mm | 4.58 | 101.7 | 67.4 | 92.5 deg | 3.03
+  14.0   | 1.00 mm | 4.61 | 102.3 | 80.6 | 92.7 deg | 3.63
+  one cord 0.08 long: peak cord 4.61, peak torque 96.7, home at 93.1 deg
+  one cord 0.08 short: peak cord 4.55, end cord 3.58 N
+
+4 SETTING ERROR, sampled. Per cord after the weights come off
+  pull at 93 deg: 0.98 / 1.52 / 2.03 N (2.5/50/97.5 %); under the adverse need 1.37 N: 32 % <- why flight goes 1.5 deg further (0.19 mm more cord)
+  pull at 94.5 deg: 2.33 / 2.86 / 3.51 N; under 1.37 N: 0.0 %; largest 3.82 N against 4.62 N at catch release
+  cord that can still be lost or be too long before a leg stops short, adverse: 0.14 / 0.21 / 0.29 mm
+  length spread longest to shortest: median 0.051, 95 % 0.104 mm, over 0.08 in 18 % of builds
+  servo angle at which a leg first touches its stop on the bench: 90.89 / 91.61 / 92.29 deg; spread between legs 0.06 / 0.34 / 0.75 deg; all three by 93.0 in 100.0 %, spread over 1.0 deg in 0.1 %
+  servo holds 64 N mm at the end of travel (typical)
+  slack when stowed: 0.85 / 0.96 / 1.05 mm; with hub +/-0.2 and drum +/-0.1 print error the middle value moves 0.32 to 1.59
+
+5 ONE LEG JAMMED, adverse, catch 0.45 N, command 94.5 deg
+  link  6.0 N/mm, breaks 6.0 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 broke, 125 broke, 130 held | peak torque 101 | side pull on the shaft up to 5.0 N
+  link  6.0 N/mm, breaks 9.5 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 held, 125 held, 130 held | peak torque 105 | side pull on the shaft up to 8.4 N
+  link  8.5 N/mm, breaks 6.0 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 broke, 125 broke, 130 held | peak torque 101 | side pull on the shaft up to 4.8 N
+  link  8.5 N/mm, breaks 9.5 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 broke, 125 held, 130 held | peak torque 108 | side pull on the shaft up to 8.5 N
+  link 14.0 N/mm, breaks 6.0 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 broke, 125 broke, 130 broke | peak torque 101 | side pull on the shaft up to 4.9 N
+  link 14.0 N/mm, breaks 9.5 N: 0 broke, 45 broke, 90 broke, 110 broke, 120 broke, 125 broke, 130 held | peak torque 110 | side pull on the shaft up to 8.5 N
+
+6 LOOSE END  hub 45 deg point to link hook 10.8 mm; drum winds at most 12.2. Jam at 0: braid end stops 1.4 mm round the hub, 9.4 mm short of the hub bottom
+
+7 ARM STRENGTH  plain 6 x 5 at Z15 = 1.00. Foot load at Z46, bending in the swing plane
+  Z15.0 section 0.87 of plain, stress 1.15
+  Z18.8 section 0.83 of plain, stress 1.05
+  Z25.0 section 0.84 of plain, stress 0.81
+  Z33.9 section 0.79 of plain, stress 0.50
