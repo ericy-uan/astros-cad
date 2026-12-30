@@ -18,9 +18,12 @@ const WIDE_X = 23.5;        // open side, above the catch brackets
 const NARROW_X = 20;        // open side, below them
 const STEP_Z = 46;          // the spine is wider above this height
 const FOOT_Z = 21;          // bottom of the two plates
-const HOLD_L = -15.75;      // X of the two screws that hold the spine to the plate
-const HOLD_R = 13.75;
+const HOLD_L = -16;         // X of the two screws that hold the spine to the plate
+const HOLD_R = 15.95;
 const LID_AT = [[9, -21], [-9, 21]];
+const AERIAL = [-11, -19];  // radio antenna, up through the plate and lid
+const BAR_LOW = 40;         // bottom of the steel strip, just above the servo
+const BAR_SCREWS = [-5, 11];
 
 const PLATE_TOP = { (millimeter) : [90, 103.8, 103.9] } as LengthBoundSpec;
 const PLATE_T = { (millimeter) : [4, 6, 8] } as LengthBoundSpec;
@@ -32,7 +35,9 @@ const BAT_W = { (millimeter) : [20, 35, 36] } as LengthBoundSpec;
 const BAT_T = { (millimeter) : [3, 5, 5.6] } as LengthBoundSpec;
 const BAT_L = { (millimeter) : [30, 62, 64] } as LengthBoundSpec;
 const BAT_Z = { (millimeter) : [30, 34, 60] } as LengthBoundSpec;
-const BAR_L = { (millimeter) : [31, 31, 70] } as LengthBoundSpec;
+const STRIP_H = { (millimeter) : [14, 25, 50] } as LengthBoundSpec;
+const STRIP_T = { (millimeter) : [3, 5, 6.5] } as LengthBoundSpec;
+const AERIAL_D = { (millimeter) : [2, 7.3, 8] } as LengthBoundSpec;
 const SW_L = { (millimeter) : [8, 13.7, 16] } as LengthBoundSpec;
 const SW_W = { (millimeter) : [5, 8.7, 11] } as LengthBoundSpec;
 const SW_FACE = { (millimeter) : [22, 24.2, 27] } as LengthBoundSpec;
@@ -184,14 +189,15 @@ function buildPlate(context is Context, id is Id, d is map) returns Query
     const lineB = rodMm(context, id + "lineB", vector(d.span / 2, 0, low - 1), vector(d.span / 2, 0, d.top + 1), d.lineD / 2);
     cutFrom(context, id + "lineCut", plate, [lineA, lineB]);
     softEdges(context, id + "lineSoft", id + "lineCut", 1, "the parachute line holes");
+
+    // Collar that holds the radio antenna in the wire opening.
+    const mast = vector(AERIAL[0], AERIAL[1], 0);
+    const collar = rodMm(context, id + "collar", mast + vector(0, 0, low), mast + vector(0, 0, d.top), d.aerialD / 2 + 1.65);
+    const arm = blockMm(context, id + "collarArm", vector(AERIAL[0] - 2.5, AERIAL[1] + d.aerialD / 2 + 0.6, low), vector(AERIAL[0] + 2.5, -13, d.top));
+    uniteAll(context, id + "collarJoin", [plate, collar, arm]);
+    cutFrom(context, id + "collarBore", plate, [rodMm(context, id + "bore", mast + vector(0, 0, low - 1), mast + vector(0, 0, d.top + 1), d.aerialD / 2)]);
     nameBody(context, plate, "Core | Parachute plate", color(0.86, 0.30, 0.24));
     return plate;
-}
-function slotTools(context is Context, id is Id, z0, z1, r) returns array
-{
-    return [blockMm(context, id + "mid", vector(-r, A_OUT - 1, z0), vector(r, A_IN + 1, z1)),
-            rodMm(context, id + "low", vector(0, A_OUT - 1, z0), vector(0, A_IN + 1, z0), r),
-            rodMm(context, id + "high", vector(0, A_OUT - 1, z1), vector(0, A_IN + 1, z1), r)];
 }
 function buildSpine(context is Context, id is Id, d is map) returns Query
 {
@@ -206,8 +212,8 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
             [[SPINE_X, B_IN, FOOT_Z], [NARROW_X, B_OUT, STEP_Z + 0.5]],         // battery plate
             [[SPINE_X, B_IN, STEP_Z], [WIDE_X, B_OUT, high]],
             [[SPINE_X, -7, 40], [SPINE_X + 3, 7, high]],                        // web, above the servo
-            [[SPINE_X + 1, -7, high - 8.8], [-11.5, 7, high]],                  // two screw blocks
-            [[9.5, -7, high - 8.8], [18, 7, high]],
+            [[SPINE_X, -7, high - 8.8], [-12, 7, high]],                        // two screw blocks
+            [[11.7, -7, high - 8.8], [20.2, 7, high]],
             [[-10, -11.4, 13], [10, -8.9, 23.8]],                               // two lips over the servo cradle
             [[-10, 8.9, 13], [10, 11.4, 26]],
             [[-8, B_OUT - 0.5, d.batZ - 2], [18, 15.2, d.batZ]],                // battery shelf
@@ -215,12 +221,28 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
             [[right - 2.4, d.pocketY, lipLow], [right + 1.6, d.pocketY + 1.5, lipHigh]],
             [[left - 1.6, B_OUT - 0.5, lipLow], [left, d.pocketY + 1.5, lipHigh]],
             [[left - 1.6, d.pocketY, lipLow], [left + 2.4, d.pocketY + 1.5, lipHigh]],
+            [[left - 1.6, d.pocketY, lipLow], [right + 1.6, d.pocketY + 1.5, lipHigh]], // sensor panel in front of the battery
+            [[-12, A_OUT - 1, 32.5], [-6, A_IN - 1, 38.5]],                     // 1 mm pads that hold the flight PCB off the plate
+            [[17, A_OUT - 1, 32.5], [24, A_IN - 1, 38.5]],
+            [[1.5, A_OUT - 1, 91], [7.5, A_IN - 1, 97]],
+            [[-19, A_OUT - 1, 90], [-13, A_IN - 1, 96]],
+            [[-19, A_OUT - 1, 58], [-13, A_IN - 1, 64]],
+            [[-9.5, B_IN - 1, 89], [-5, B_OUT - 0.5, 95.5]],                    // 1 mm pads for the data logger
+            [[5, B_IN - 1, 89], [9.5, B_OUT - 0.5, 95.5]],
+            [[-7, B_IN - 1, 45.5], [7, B_OUT - 0.5, 49]],
+            [[SPINE_X - 0.3, -9.5, 30], [-17.1, -4.6, 35.6]],                   // feet for the 5 V board
+            [[SPINE_X - 0.3, 4.6, 30], [-17.1, 9, 35.6]],
+            [[SPINE_X - 0.3, -9.5, 53.5], [-17.1, -4.6, 59.5]],
+            [[SPINE_X - 0.3, 4.6, 53.5], [-17.1, 9, 59.5]],
             [[-d.faceX, -8, d.swZ - 12], [SPINE_X + 0.5, 8, d.swZ + 12]]];      // switch box
     var parts = [];
     for (var i = 0; i < size(boxes); i += 1)
     {
         parts = append(parts, blockMm(context, id + ("box" ~ i), boxes[i][0] as Vector, boxes[i][1] as Vector));
     }
+    // Two pegs hold the data logger. Melt their tips over once it is on.
+    parts = append(parts, rodMm(context, id + "pegL", vector(-9.04, 7, 93.26), vector(-9.04, 3.4, 93.26), 1.15));
+    parts = append(parts, rodMm(context, id + "pegR", vector(8.74, 7, 93.26), vector(8.74, 3.4, 93.26), 1.15));
     const spine = parts[0];
     uniteAll(context, id + "join", parts);
 
@@ -230,13 +252,30 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
             blockMm(context, id + "leadGap", vector(-9, B_IN - 0.5, high - 8), vector(9, B_OUT + 1, high + 1)),
             rodMm(context, id + "insertL", vector(HOLD_L, 0, high - 7.5), vector(HOLD_L, 0, high + 1), d.insertD / 2),
             rodMm(context, id + "insertR", vector(HOLD_R, 0, high - 7.5), vector(HOLD_R, 0, high + 1), d.insertD / 2)];
-    tools = concatenateArrays([tools, slotTools(context, id + "slotA", 43, 60, 1.7), slotTools(context, id + "slotB", 66, 87, 1.7)]);
-    // Cable tie slots for the circuit boards.
-    for (var i = 0; i < 3; i += 1)
+    for (var i = 0; i < 2; i += 1)
     {
-        const z = 50 + 16 * i;
-        tools = append(tools, blockMm(context, id + ("tieL" ~ i), vector(-15.5, A_OUT - 1, z), vector(-13.5, A_IN + 1, z + 5)));
-        tools = append(tools, blockMm(context, id + ("tieR" ~ i), vector(17, A_OUT - 1, z), vector(19, A_IN + 1, z + 5)));
+        tools = concatenateArrays([tools, sinkTools(context, id + ("barSink" ~ i), vector(BAR_SCREWS[i], A_OUT, BAR_LOW + 8), vector(0, 1, 0), 4)]);
+    }
+    // Ways through for wires.
+    const ways = [
+            [[18.5, A_OUT - 2, 47], [25, A_IN + 1, 62]],                    // flight PCB to the sensors
+            [[-17, A_OUT - 2, 41], [-12.3, A_IN + 1, 44]],                  // battery and switch wires to the flight PCB
+            [[SPINE_X - 1, A_OUT - 2, 35.9], [-16.5, A_IN + 1, 39]],        // servo lead
+            [[-17.7, B_IN - 1, 84.4], [-14.9, B_OUT + 0.3, 87.6]],          // battery wires into the channel
+            [[right + 0.05, 12, 54], [26, 17.5, 63]],                       // sensor wires past the battery
+            [[20.4, d.pocketY - 0.3, 54], [26, 17.5, 63]]];
+    for (var i = 0; i < size(ways); i += 1)
+    {
+        tools = append(tools, blockMm(context, id + ("way" ~ i), ways[i][0] as Vector, ways[i][1] as Vector));
+    }
+    // Pilot holes for M2.5 screws: flight PCB, 5 V board, motion sensor.
+    const pilots = [
+            [[-9, -11, 35.5], [-9, -7, 35.5]], [[21.8, -11, 35.5], [21.8, -7, 35.5]], [[4.44, -11, 94.16], [4.44, -6, 94.16]],
+            [[-21, -7, 32.54], [-16, -7, 32.54]], [[-21, 7, 32.54], [-16, 7, 32.54]], [[-21, -7, 56.67], [-14, -7, 56.67]], [[-21, 7, 56.67], [-14, 7, 56.67]],
+            [[-8.96, -6, 81.24], [-8.96, -9, 81.24]], [[11.36, -6, 81.24], [11.36, -9, 81.24]]];
+    for (var i = 0; i < size(pilots); i += 1)
+    {
+        tools = append(tools, rodMm(context, id + ("pilot" ~ i), pilots[i][0] as Vector, pilots[i][1] as Vector, 1.05));
     }
     cutFrom(context, id + "trim", spine, tools);
     nameBody(context, spine, "Core | Spine", color(0.21, 0.53, 0.57));
@@ -262,6 +301,8 @@ function changeLid(context is Context, id is Id, d is map)
     uniteAll(context, id + "slotJoin", slot);
     cutFrom(context, id + "slotCut", mustFind(context, vector(15, 0, 109.5), "Lid after drilling"), [slot[0]]);
     softEdges(context, id + "slotSoft", id + "slotCut", 1, "the lid slot");
+    cutFrom(context, id + "mastCut", mustFind(context, vector(15, 0, 109.5), "Lid after the slot"),
+            [rodMm(context, id + "mast", vector(AERIAL[0], AERIAL[1], 103), vector(AERIAL[0], AERIAL[1], 113), d.aerialD / 2 + 0.6)]);
 }
 function changeShell(context is Context, id is Id, d is map, makeWindow is boolean)
 {
@@ -313,6 +354,8 @@ export const astrosCore = defineFeature(function(context is Context, id is Id, d
             isLength(definition.lineSpan, LINE_SPAN);
             annotation { "Name" : "Hole for M3 brass inserts" }
             isLength(definition.insertHole, INSERT_D);
+            annotation { "Name" : "Antenna collar hole" }
+            isLength(definition.aerialHole, AERIAL_D);
         }
         annotation { "Group Name" : "Battery and ballast", "Collapsed By Default" : false }
         {
@@ -324,8 +367,10 @@ export const astrosCore = defineFeature(function(context is Context, id is Id, d
             isLength(definition.batteryLong, BAT_L);
             annotation { "Name" : "Battery shelf Z" }
             isLength(definition.batteryZ, BAT_Z);
-            annotation { "Name" : "Steel strip length" }
-            isLength(definition.barLong, BAR_L);
+            annotation { "Name" : "Steel strip height" }
+            isLength(definition.stripHigh, STRIP_H);
+            annotation { "Name" : "Steel strip thickness" }
+            isLength(definition.stripThick, STRIP_T);
         }
         annotation { "Group Name" : "Master switch (measure yours)", "Collapsed By Default" : false }
         {
@@ -349,7 +394,7 @@ export const astrosCore = defineFeature(function(context is Context, id is Id, d
         const d = { "top" : definition.plateTop / millimeter, "thick" : definition.plateThick / millimeter, "plateR" : BORE - definition.plateGap / millimeter,
                 "lineD" : definition.lineHole / millimeter, "span" : definition.lineSpan / millimeter, "insertD" : definition.insertHole / millimeter,
                 "batW" : definition.batteryWidth / millimeter, "batT" : definition.batteryThick / millimeter, "batL" : definition.batteryLong / millimeter,
-                "batZ" : definition.batteryZ / millimeter, "batX" : 4, "pocketY" : 15.4, "bar" : definition.barLong / millimeter,
+                "batZ" : definition.batteryZ / millimeter, "batX" : 4, "pocketY" : 15.4, "bar" : definition.stripHigh / millimeter, "barT" : definition.stripThick / millimeter, "aerialD" : definition.aerialHole / millimeter,
                 "swL" : definition.switchLong / millimeter, "swW" : definition.switchWide / millimeter, "swOut" : definition.switchOut / millimeter,
                 "faceX" : definition.switchFace / millimeter, "swZ" : definition.switchZ / millimeter,
                 "winH" : definition.windowHigh / millimeter, "winW" : definition.windowWide / millimeter };
@@ -392,24 +437,18 @@ export const astrosCore = defineFeature(function(context is Context, id is Id, d
             nameBody(context, cell, "Battery 1200 mAh (bought)", color(0.80, 0.80, 0.84));
             battery = [cell];
 
-            // A short strip moves up so that its lower screw still clears the servo.
-            const z0 = max(24.5, 63 - d.bar);
-            const bar = blockMm(context, id + "bar", vector(-12.5, A_OUT - 5, z0), vector(12.5, A_OUT, z0 + d.bar));
+            // The strip sits inside the spine. Its screws come from outside, flush under the flight PCB.
+            if (d.bar > 25.2)
+            {
+                warnings = append(warnings, "The steel strip reaches the motion sensor. Make it thicker instead of taller.");
+            }
+            const bar = blockMm(context, id + "bar", vector(-12, A_IN, BAR_LOW), vector(18, A_IN + d.barT, BAR_LOW + d.bar));
             var drills = [];
             for (var i = 0; i < 2; i += 1)
             {
-                const z = z0 + d.bar - (i == 0 ? 8 : 20);
-                if (!((z >= 43 && z <= 60) || (z >= 66 && z <= 87)))
-                {
-                    warnings = append(warnings, "A ballast screw at Z" ~ show(z, 1) ~ " misses the slots. Drill the strip somewhere else.");
-                }
-                drills = append(drills, rodMm(context, id + ("barDrill" ~ i), vector(0, A_OUT - 6, z), vector(0, A_OUT + 1, z), 1.6));
-                const bolt = rodMm(context, id + ("barBolt" ~ i), vector(0, A_OUT - 5.5, z), vector(0, A_OUT + 11, z), 1.5);
-                const head = rodMm(context, id + ("barHead" ~ i), vector(0, A_OUT - 8, z), vector(0, A_OUT - 5, z), 2.75);
-                const nut = rodMm(context, id + ("barNut" ~ i), vector(0, A_IN, z), vector(0, A_IN + 4, z), 3.2);
-                uniteAll(context, id + ("barJoin" ~ i), [bolt, head, nut]);
-                nameBody(context, bolt, "M3 x 16 and lock nut | ballast " ~ (i + 1), steel);
-                riding = append(riding, bolt);
+                const at = vector(BAR_SCREWS[i], 0, BAR_LOW + 8);
+                drills = append(drills, rodMm(context, id + ("barDrill" ~ i), at + vector(0, A_IN - 1, 0), at + vector(0, A_IN + 8, 0), 1.6));
+                riding = append(riding, screwMm(context, id + ("barScrew" ~ i), at + vector(0, A_OUT + 0.05, 0), vector(0, 1, 0), 7.8, "M3 x 8 countersunk | ballast " ~ (i + 1)));
             }
             cutFrom(context, id + "barCut", bar, drills);
             nameBody(context, bar, "Steel ballast strip, cut after weighing", steel);
