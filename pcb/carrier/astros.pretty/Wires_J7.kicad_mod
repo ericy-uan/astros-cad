@@ -1,0 +1,55 @@
+(footprint "Wires_J7"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wire pads: 5v board")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "0cdcce4b-5662-520a-984a-b8162e2b24dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wires_J7"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(uuid "21cac161-b24d-5d23-98bc-74b1611363af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_bom)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "50650aa8-9224-51e1-ace3-c7b0d6d4b17b")
+	)
+	(pad "2" thru_hole circle
+		(at 2.4 -3.6)
+		(size 1.4 1.4)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "29c01baf-6968-5ede-8d4a-e4bec4f76425")
+	)
+	(pad "3" thru_hole circle
+		(at 2.4 0)
+		(size 1.4 1.4)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0087253-bd7e-585b-9cce-bdf68000a624")
+	)
+	(embedded_fonts no)
+)

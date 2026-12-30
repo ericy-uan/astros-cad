@@ -1,0 +1,38 @@
+(footprint "Hole_M2.5_1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "M2.5 screw")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b092b2ac-b13d-573a-867e-05b01f71b854")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Hole_M2.5_1"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(uuid "0dd6f2b7-4fac-5ec5-8a0d-9f753504a9f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 2.7 2.7)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "eea26e7a-93d4-5ffe-af9e-7c6099ca46f0")
+	)
+	(embedded_fonts no)
+)

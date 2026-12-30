@@ -1,0 +1,47 @@
+(footprint "Wires_J6"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wire pads: switch")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6f2f1a82-64a4-5e2c-9fe0-290b41a302ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wires_J6"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(uuid "b3f7f2fc-6bd4-5f2d-b36e-9aa9bf7335b2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_bom)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "35bde72e-3f7e-5d1f-9da1-e3b3e46a4714")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2)
+		(size 1.4 1.4)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1550cdb1-c611-51d5-9b4f-f091a2ec7a89")
+	)
+	(embedded_fonts no)
+)

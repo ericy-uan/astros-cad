@@ -1,0 +1,131 @@
+(footprint "Cap_470uF_lying"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "8 x 11.5 mm radial capacitor, 3.5 mm leads, lying flat")
+	(property "Reference" "REF**"
+		(at 6 4 0)
+		(layer "F.Fab")
+		(uuid "b898160e-e61e-5875-9003-8b9599c5f608")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Cap_470uF_lying"
+		(at 6 5.6 0)
+		(layer "F.Fab")
+		(uuid "9a482c43-204b-527c-aa5c-f5be24cf4eb4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start 0 0)
+		(end 14 8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "82c67161-4761-5a2d-8b71-eb1c5de68953")
+	)
+	(fp_rect
+		(start 0 0)
+		(end 14 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "76cadfc9-5d45-592c-a2dd-9f649c68ee46")
+	)
+	(fp_line
+		(start 0.1 0.1)
+		(end 11.5 0.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "174693f4-654d-56ea-82e5-2856e1948ed2")
+	)
+	(fp_line
+		(start 0.1 7.9)
+		(end 11.5 7.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56b8d44e-23c8-57ae-aecf-18442d446562")
+	)
+	(fp_line
+		(start 0.1 0.1)
+		(end 0.1 7.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a83d8c44-219b-5833-9965-27497891c636")
+	)
+	(fp_line
+		(start 11.5 0.1)
+		(end 11.5 1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "95c157eb-a860-5d9e-96f7-b809390c43c6")
+	)
+	(fp_text user "470uF"
+		(at 5.8 4 0)
+		(layer "F.SilkS")
+		(uuid "39534d0d-e067-5c4b-a8f5-2ba850a30478")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 10.4 1.4 0)
+		(layer "F.SilkS")
+		(uuid "f5931582-ba5f-579a-a6a2-1b2ee18ace6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 13.1 2.25)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "81bd57fe-a545-5dac-8332-eca3e525061f")
+	)
+	(pad "2" thru_hole circle
+		(at 13.1 5.75)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9031fe47-aa88-542d-b390-75cd7e6eddfd")
+	)
+	(embedded_fonts no)
+)

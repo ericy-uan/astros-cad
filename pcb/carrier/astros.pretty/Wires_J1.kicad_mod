@@ -1,0 +1,99 @@
+(footprint "Wires_J1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wire pads: motion")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c277c5e7-5a51-5851-be9a-454bec45cfa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Wires_J1"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(uuid "e5d6a0a9-c785-5a77-a9a1-d77e1b0c07b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_bom)
+	(fp_text user "GND 3V3"
+		(at -1.05 0 0)
+		(layer "B.SilkS")
+		(uuid "b4e3c9cc-3499-5197-9a33-0e62c7cddb6a")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+			(justify left mirror)
+		)
+	)
+	(fp_text user "SCL SDA"
+		(at -1.05 2 0)
+		(layer "B.SilkS")
+		(uuid "26b1ebdf-4be6-5cb4-ace3-906cb1c578f0")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+			(justify left mirror)
+		)
+	)
+	(fp_text user "MOTION"
+		(at -7.45 1 0)
+		(layer "B.SilkS")
+		(uuid "8e643a95-9b10-5e02-a552-450b3511e756")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+			(justify left mirror)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.3 1.3)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d86cea6d-9b7e-557c-921f-5f6f8c34ece8")
+	)
+	(pad "2" thru_hole circle
+		(at 1.85 0)
+		(size 1.3 1.3)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10376249-1ed4-5ab5-99de-407a9dfa1ab9")
+	)
+	(pad "3" thru_hole circle
+		(at 0 2)
+		(size 1.3 1.3)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3a6d8fbd-685a-54d5-b052-0887c0c123e2")
+	)
+	(pad "4" thru_hole circle
+		(at 1.85 2)
+		(size 1.3 1.3)
+		(drill 0.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cd2e5757-133a-5be7-a280-4fb080e12b72")
+	)
+	(embedded_fonts no)
+)
