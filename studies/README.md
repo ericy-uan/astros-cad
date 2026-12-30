@@ -1,5 +1,7 @@
 # Astros simulation archive — 26 December 2026
 
+**Newer studies, 30 December 2026:** [V6 base shapes](v6-base-shapes/README.md) · [V6 leg drive fixes](v6-drive-fixes/README.md) · [V6 leg drive review](v6-servo-drive/README.md) · [V5 fold-out ring, not passed](v5-ring/README.md) · [V5 SG90 routing](sg90-recovery) · [Main integration measurements](v6-main/checkpoints/README.md)
+
 Start here: [browser overview](overview.html) (or read this Markdown index). The archive consolidates completed results and code from the recent Astros landing-gear task. [Original preliminary study](https://github.com/ericy-uan/astros-cad/tree/63261d7406e287869b6bf174dba2d2ab4a7b547d/studies). The V4 update uses measured changes in the Onshape export volumes and includes new assembly checks. The underlying native geometry remains in Onshape.
 
 ## Results at a glance
