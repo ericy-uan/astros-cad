@@ -187,14 +187,27 @@ export const astrosBoards = defineFeature(function(context is Context, id is Id,
         var made = [];
         var warnings = [];
 
-        // 1. Flight PCB. The wide part carries the boards, the tab below carries power parts and plugs.
+        // 1. Flight PCB, from the KiCad carrier board. CAD X = KiCad X - 24.2, CAD Z = 97.2 - KiCad Y.
         const wide = blockMm(context, id + "pcbWide", vector(-24.2, face, 44.6), vector(25, PCB_BACK, 97.2));
         const tab = blockMm(context, id + "pcbTab", vector(-11, face, 33), vector(24.5, PCB_BACK, 45));
         const cap = rodMm(context, id + "cap", vector(-6, face - 4.02, 40.3), vector(5.5, face - 4.02, 40.3), 4);
-        const capBase = blockMm(context, id + "capBase", vector(-5.5, face - 3, 37.5), vector(5, face + 0.2, 43));
-        const plug = blockMm(context, id + "servoPlug", vector(-6.3, face - 2.6, 33.2), vector(1.3, face + 0.2, 35.7));
-        const fet = blockMm(context, id + "fet", vector(20.2, face - 1.2, 40), vector(23.2, face + 0.2, 43));
-        uniteAll(context, id + "pcbJoin", [wide, tab, cap, capBase, plug, fet]);
+        const capBase = blockMm(context, id + "capBase", vector(-5.5, face - 3, 37.5), vector(7.9, face + 0.2, 43));
+        var pcbParts = [wide, tab, cap, capBase];
+        // Small parts [X, Z, half width, half height, how far they stand up]: Q1, Q2, R1, R2, R3, C2.
+        const small = [[21.1, 41.8, 1.5, 1.5, 1.2], [14.5, 41.8, 1.5, 1.5, 1.2], [18, 41.8, 1, 1.6, 0.7], [11.4, 41.8, 1, 1.6, 0.7], [9.2, 34.8, 1.6, 1, 0.7], [4.2, 34.7, 1.6, 1, 0.9]];
+        for (var i = 0; i < size(small); i += 1)
+        {
+            const p = small[i];
+            pcbParts = append(pcbParts, blockMm(context, id + ("small" ~ i), vector(p[0] - p[2], face - p[4], p[1] - p[3]), vector(p[0] + p[2], face + 0.2, p[1] + p[3])));
+        }
+        // Solder joints, trimmed to 2 mm behind the PCB: Feather, radio, CO2 sensor, servo wires, capacitor.
+        const rows = [[[2.3, 61.6], [4, 91.2]], [[22.65, 51.4], [24.35, 91.2]], [[-22.5, 69.6], [-0.4, 71.3]], [[-22.5, 95], [-10.6, 96.7]], [[-17.2, 64.3], [-5.3, 66]], [[-5.8, 33.9], [0.8, 35.5]], [[6.3, 37.7], [7.9, 42.9]]];
+        for (var i = 0; i < size(rows); i += 1)
+        {
+            const q = rows[i];
+            pcbParts = append(pcbParts, blockMm(context, id + ("row" ~ i), vector(q[0][0], PCB_BACK - 0.2, q[0][1]), vector(q[1][0], PCB_BACK + 2, q[1][1])));
+        }
+        uniteAll(context, id + "pcbJoin", pcbParts);
         const pcbHoles = [rodMm(context, id + "h1", vector(-9, face - 1, 35.5), vector(-9, PCB_BACK + 0.2, 35.5), 1.35),
                 rodMm(context, id + "h2", vector(21.8, face - 1, 35.5), vector(21.8, PCB_BACK + 0.2, 35.5), 1.35),
                 rodMm(context, id + "h3", vector(4.44, face - 1, 94.16), vector(4.44, PCB_BACK + 0.2, 94.16), 1.35)];
@@ -292,19 +305,21 @@ export const astrosBoards = defineFeature(function(context is Context, id is Id,
             const red = color(0.80, 0.12, 0.12);
             const grey = color(0.45, 0.47, 0.52);
             const yellow = color(0.93, 0.75, 0.15);
-            made = append(made, wire(context, id + "wLog", [[20.8, -10.4, 49.4], [21, 1, 49.4], [13.2, 2.6, 52]], 1.6, "Wires | PCB to data logger, 8", grey));
-            made = append(made, wire(context, id + "wImu", [[19.5, -10.2, 53.4], [19.5, -3.5, 55], [19.5, -3.5, 66], [15.2, -3.3, 72]], 0.9, "Wires | PCB to motion sensor, 4", yellow));
-            made = append(made, wire(context, id + "wBme", [[22.4, -10.4, 60.4], [22.4, -6, 60.4], [25.2, 0, 60.4], [25.2, 9, 60.4], [24, 15.2, 60.4], [21.6, 18.4, 60.4], [16, 20.4, 66], [13.5, 20.5, 71.3]], 0.9, "Wires | PCB to BME280, 4", yellow));
-            made = append(made, wire(context, id + "wGas", [[22.4, -10.4, 56.4], [22.4, -6, 56.4], [25.2, 0, 56.4], [25.2, 9, 56.4], [24, 15.2, 56.4], [21.6, 18.4, 56.4], [11.5, 20.5, 57]], 0.9, "Wires | PCB to SGP30, 4", yellow));
+            made = append(made, wire(context, id + "wLog", [[20.1, -10.2, 51.2], [20.8, 1, 51.2], [13.2, 2.6, 52]], 1.6, "Wires | PCB to data logger, 8", grey));
+            made = append(made, wire(context, id + "wImu", [[20.1, -10.2, 65.2], [20.1, -3.5, 66.5], [19.5, -3.5, 68], [15.2, -3.3, 72]], 0.9, "Wires | PCB to motion sensor, 4", yellow));
+            made = append(made, wire(context, id + "wBme", [[20.1, -10.2, 61.2], [20.1, -6.5, 61.2], [22.4, -3.5, 60.6], [25.2, 0, 60.4], [25.2, 9, 60.4], [24, 15.2, 60.4], [21.6, 18.4, 60.4], [16, 20.4, 66], [13.5, 20.5, 71.3]], 0.9, "Wires | PCB to BME280, 4", yellow));
+            made = append(made, wire(context, id + "wGas", [[20.1, -10.2, 57.2], [20.1, -6.5, 57.2], [22.4, -3.5, 56.6], [25.2, 0, 56.4], [25.2, 9, 56.4], [24, 15.2, 56.4], [21.6, 18.4, 56.4], [11.5, 20.5, 57]], 0.9, "Wires | PCB to SGP30, 4", yellow));
             made = append(made, wire(context, id + "wGps", [[8, 20, 75], [-2, 20, 75]], 0.9, "Wires | BME280 to GPS, 4", yellow));
-            made = append(made, wire(context, id + "wSwitch", [[-13.3, 0, 64.2], [-13.3, 0, 42.5], [-13.3, -10.7, 42.5]], 0.85, "Wires | switch to PCB, 2", red));
-            made = append(made, wire(context, id + "wPower", [[-23, -11, 39.5], [-19.5, -12.2, 40.6], [-12.4, -14, 40.8]], 1.2, "Wires | PCB to 5 V board, 4", red));
+            made = append(made, wire(context, id + "wSwitch", [[-13.3, 0, 64.2], [-13.3, 0, 42.2], [-13.3, -9.3, 42.2], [-9.8, -9.3, 41.5]], 0.85, "Wires | switch to PCB, 2", red));
+            made = append(made, wire(context, id + "wPower", [[-23, -11, 39.5], [-19.5, -12.2, 40.4], [-12.4, -13.4, 40.4], [-8.8, -13.4, 40.4]], 1.1, "Wires | PCB to 5 V board, 3", red));
             made = append(made, wire(context, id + "wCoax", [[-2.6, s - 3.6, 95.6], [-6, -18, 95], [-10.5, -19, 95.6]], 0.6, "Antenna lead, thin coax", color(0.2, 0.2, 0.2)));
-            pack = wire(context, id + "wBattery", [[-3, 12.5, 100], [-5, 12.5, 97], [-16.6, 12.5, 96.9], [-16.6, 12.5, 86], [-16, 5.45, 86], [-16, 5.45, 42.5], [-16, -10.7, 42.5]], 0.8, "Wires | battery to PCB, 2", red);
+            pack = wire(context, id + "wBattery", [[-3, 12.5, 100], [-5, 12.5, 97], [-16.6, 12.5, 96.9], [-16.6, 12.5, 86], [-16, 5.45, 86], [-16, 5.45, 44.2], [-16, -9.3, 44.2], [-9.8, -9.3, 44.2]], 0.8, "Wires | battery to PCB, 2", red);
             const joint = blockMm(context, id + "plugPair", vector(-3, 10, 97.6), vector(12, 15, 103));
             uniteAll(context, id + "packJoin", [pack, joint]);
             made = append(made, pack);
-            const servo = wire(context, id + "wServo", [[-18.4, 0, 37.3], [-18.4, -10.8, 37.3], [-12.8, -13.6, 31.2], [-2.5, -13.6, 31.2]], 1.2, "Wires | servo lead, 3", color(0.85, 0.45, 0.10));
+            // The servo's own plug joins a short lead that is soldered to the PCB.
+            const servo = wire(context, id + "wServo", [[-18.4, 0, 37.3], [-18.4, -10.8, 37.3], [-13.4, -13.9, 28.5], [16, -13.9, 28.5], [16, -14.4, 34.6], [1, -14.4, 34.6], [-2.5, -13.4, 34.6]], 1.2, "Wires | servo lead and plug, 3", color(0.85, 0.45, 0.10));
+            uniteAll(context, id + "servoJoin", [servo, blockMm(context, id + "servoPlug", vector(-12, -15.2, 24.6), vector(14, -12.6, 32.3))]);
             loose = append(loose, servo);
         }
 
