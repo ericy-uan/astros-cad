@@ -1,6 +1,6 @@
 # V6 core: parachute plate, spine, lid and switch
 
-30 December 2026. **In the V6 CAD and checked for clashes there. Not printed, not tested.** Script: `AstrosCore.fs`. Sums: `core_sizing.py`. Lengths in mm.
+31 December 2026. **In the V6 CAD and checked for clashes there. Not printed, not tested.** Script: `AstrosCore.fs`. Sums: `core_sizing.py`. Lengths in mm.
 
 ## How it works
 
@@ -23,7 +23,7 @@ The circuit boards have their own page: [boards](../boards/design.md).
 ## Checked in Onshape
 
 - The finished core lifts out of the can with no clashes (18 heights tested). The battery slides out with none (9 heights).
-- As a control, the core pushed 6 mm sideways gave 130 clashes, so the check does notice them.
+- As a control, the core pushed 6 mm sideways gave 135 clashes, so the check does notice them.
 - Full overlap check with all 95 parts, boards and wires included: no new clashes, folded or with the legs swinging.
 - Nothing goes outside 66 mm diameter. Height is still 114.7 (limit 115), not counting the antenna.
 
@@ -39,7 +39,8 @@ Worst case: only two of the four wall screws carry the load. PETG strength of 40
 | Each wall screw | 25 N | 32 N |
 
 - Spine at 20 g sideways: up to 45 N pulling on each spine insert. Pull test one insert to 90 N.
-- Mass: plate 17.0 g and spine 32.4 g, against 52 g allowed before. With the 30 x 25 x 5 steel strip the can comes to about 328 g. This could be 20 g out, so **weigh the can before cutting the strip**. No more than about 38 g of steel fits.
+- Mass: plate 17.0 g and spine 31.7 g, against 52 g allowed before. With the 30 x 25 x 5 steel strip the can comes to about 327 g. This could be 20 g out, so **weigh the can before cutting the strip**. No more than about 38 g of steel fits.
+- The 3 thick plate behind the PCB has pockets 1.5 deep for the solder joints. Their effect on its strength was not worked out. If you change the PCB, check that they still line up.
 - The strip has two M3 threaded holes. Its screws go in from outside and sit flush under the flight PCB.
 
 ## Buy

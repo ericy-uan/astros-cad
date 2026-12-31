@@ -3,16 +3,16 @@ MASS (calculated, nothing weighed)
   Take off old core and plates                           -52.0 g
   Take off old lid fixing allowance, keep 2 g glue        -4.0 g
   Parachute plate                                        +17.0 g
-  Spine                                                  +32.4 g
+  Spine                                                  +31.7 g
   8 countersunk M3 screws, ASSUMED 0.6 g each             +4.8 g
   8 brass inserts, ASSUMED 0.5 g each                     +4.0 g
   Dish ring                                               +7.2 g
   Qwiic hub not needed with a flight PCB                  -3.0 g
   9 small M2.5 screws, ASSUMED 0.3 g each                 +2.7 g
   Catch, lock and servo mount parts, ASSUMED              +6.0 g
-  Total before ballast                                   296.2 g
-  Strip for 325 g, with 2 g of screws: 27 mm. Drawn: 30 mm. Most that fits: 38 g
-  Total with a 30 mm strip: 328 g (rule 300 to 350)
+  Total before ballast                                   295.4 g
+  Strip for 325 g, with 2 g of screws: 28 mm. Drawn: 30 mm. Most that fits: 38 g
+  Total with a 30 mm strip: 327 g (rule 300 to 350)
   Every estimate could be off by about 20 g, so weigh the can before cutting the strip
 
 PARACHUTE PLATE. Worst case: only two opposite wall screws carry
@@ -28,14 +28,14 @@ PARACHUTE PLATE. Worst case: only two opposite wall screws carry
  Pull 64 N (whole can stopped at 20 g)
   at the line holes                               4.5 MPa, 13.4 at a hole edge,  3.0 times spare
   at the spine screw, X-16                        5.9 MPa, 17.7 at a hole edge,  2.3 times spare
-  beside the battery hatch, Y12                   7.1 MPa, 21.3 at a hole edge,  1.9 times spare
-  end of the battery hatch, Y16                   6.8 MPa, 20.5 at a hole edge,  2.0 times spare
+  beside the battery hatch, Y12                   7.1 MPa, 21.2 at a hole edge,  1.9 times spare
+  end of the battery hatch, Y16                   6.8 MPa, 20.4 at a hole edge,  2.0 times spare
   Each wall screw 32 N if two carry, 16 N if four
-  Screw pressing on the can wall 6.0 MPa (3 x 1.8)
+  Screw pressing on the can wall 5.9 MPa (3 x 1.8)
   Tearing up to the can rim 1.3 MPa in shear (8.6 of wall above the screw)
   Line pressing on the plate 5.1 MPa
 
-SPINE at 20 g. It carries about 162 g (boards ASSUMED 65 g), so 32 N
+SPINE at 20 g. It carries about 161 g (boards ASSUMED 65 g), so 32 N
   Along the can: 16 N on each of two inserts
   Sideways in Y: 16 N on one bottom lip, 6.1 MPa against 30 between layers
   Sideways in X: no bottom stop, so the two top screws hold it: 45 N on each insert

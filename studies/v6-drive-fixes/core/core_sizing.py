@@ -12,7 +12,7 @@ def say(s=''): print(s); out.append(s)
 
 # ---------------------------------------------------------------- mass
 say('MASS (calculated, nothing weighed)')
-plate, spine = 13839*1.27e-3*.97, 26328*1.27e-3*.97      # volumes from Onshape, 0.97 = print fill
+plate, spine = 13839*1.27e-3*.97, 25699*1.27e-3*.97      # volumes from Onshape, 0.97 = print fill
 rows = [('Old V6 total, no ballast (mass_v6.py)', 281.0), ('Take off old core and plates', -52.0), ('Take off old lid fixing allowance, keep 2 g glue', -4.0),
         ('Parachute plate', plate), ('Spine', spine), ('8 countersunk M3 screws, ASSUMED 0.6 g each', 4.8), ('8 brass inserts, ASSUMED 0.5 g each', 4.0),
         ('Dish ring', 7.2), ('Qwiic hub not needed with a flight PCB', -3.0), ('9 small M2.5 screws, ASSUMED 0.3 g each', 2.7), ('Catch, lock and servo mount parts, ASSUMED', 6.0)]

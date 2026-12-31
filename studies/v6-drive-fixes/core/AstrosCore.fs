@@ -222,10 +222,10 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
             [[left - 1.6, B_OUT - 0.5, lipLow], [left, d.pocketY + 1.5, lipHigh]],
             [[left - 1.6, d.pocketY, lipLow], [left + 2.4, d.pocketY + 1.5, lipHigh]],
             [[left - 1.6, d.pocketY, lipLow], [right + 1.6, d.pocketY + 1.5, lipHigh]], // sensor panel in front of the battery
-            [[-12, A_OUT - 1, 32.5], [-6, A_IN - 1, 38.5]],                     // 1 mm pads that hold the flight PCB off the plate
+            [[-12, A_OUT - 1, 32.5], [-6, A_IN - 1, 37.5]],                     // 1 mm pads that hold the flight PCB off the plate
             [[17, A_OUT - 1, 32.5], [24, A_IN - 1, 38.5]],
-            [[1.5, A_OUT - 1, 91], [7.5, A_IN - 1, 97]],
-            [[-19, A_OUT - 1, 90], [-13, A_IN - 1, 96]],
+            [[1.5, A_OUT - 1, 92], [7.5, A_IN - 1, 97]],
+            [[-19, A_OUT - 1, 86], [-13, A_IN - 1, 92]],
             [[-19, A_OUT - 1, 58], [-13, A_IN - 1, 64]],
             [[-9.5, B_IN - 1, 89], [-5, B_OUT - 0.5, 95.5]],                    // 1 mm pads for the data logger
             [[5, B_IN - 1, 89], [9.5, B_OUT - 0.5, 95.5]],
@@ -258,8 +258,8 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
     }
     // Ways through for wires.
     const ways = [
-            [[18.5, A_OUT - 2, 47], [25, A_IN + 1, 62]],                    // flight PCB to the sensors
-            [[-17, A_OUT - 2, 41], [-12.3, A_IN + 1, 44]],                  // battery and switch wires to the flight PCB
+            [[18.5, A_OUT - 2, 47], [25, A_IN + 1, 68]],                    // flight PCB to the sensors
+            [[-17, A_OUT - 2, 41], [-12.3, A_IN + 1, 45.2]],                // battery and switch wires to the flight PCB
             [[SPINE_X - 1, A_OUT - 2, 35.9], [-16.5, A_IN + 1, 39]],        // servo lead
             [[-17.7, B_IN - 1, 84.4], [-14.9, B_OUT + 0.3, 87.6]],          // battery wires into the channel
             [[right + 0.05, 12, 54], [26, 17.5, 63]],                       // sensor wires past the battery
@@ -267,6 +267,17 @@ function buildSpine(context is Context, id is Id, d is map) returns Query
     for (var i = 0; i < size(ways); i += 1)
     {
         tools = append(tools, blockMm(context, id + ("way" ~ i), ways[i][0] as Vector, ways[i][1] as Vector));
+    }
+    // Pockets, 1.5 deep, behind the solder joints of the flight PCB. Each is [X, Z] to [X, Z].
+    const pockets = [
+            [[1.6, 61], [4.7, 91.9]], [[21.9, 67.9], [24, 92]],             // Feather
+            [[-21, 69], [0.3, 71.9]], [[-21, 94.4], [-9.9, 98]],            // radio
+            [[-17.8, 64], [-4.6, 66.6]],                                    // CO2 sensor
+            [[-12.5, 37.5], [-6.3, 45.2]], [[-6, 33.5], [1.2, 36]], [[6, 37.3], [8.2, 43.3]]]; // power wires, servo, capacitor
+    for (var i = 0; i < size(pockets); i += 1)
+    {
+        const q = pockets[i];
+        tools = append(tools, blockMm(context, id + ("pocket" ~ i), vector(q[0][0], A_OUT - 0.05, q[0][1]), vector(q[1][0], A_OUT + 1.5, q[1][1])));
     }
     // Pilot holes for M2.5 screws: flight PCB, 5 V board, motion sensor.
     const pilots = [
