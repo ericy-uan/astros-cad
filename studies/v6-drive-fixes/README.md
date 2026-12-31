@@ -1,6 +1,6 @@
 # V6 single-servo leg drive: fixes
 
-30 December 2026. Calculated and checked against exported parts. **All four fixes, the core and the circuit boards are now in the V6 CAD, but nothing has been printed or bench tested.** The notes for the first four were written before that, so they still say the scripts are not compiled.
+31 December 2026. Calculated and checked against exported parts. **All four fixes, the core and the circuit boards are now in the V6 CAD, but nothing has been printed or bench tested.** The notes for the first four were written before that, so they still say the scripts are not compiled.
 
 One SG92R servo pulls three cords and opens all three legs.
 
@@ -11,8 +11,8 @@ One SG92R servo pulls three cords and opens all three legs.
 | [cords](cords/design.md) | Short fishing-line link in each cord, which snaps if a leg jams | Must break between 6.0 and 9.5 N |
 | [support](support/design.md) | One screw clamping the drum to the servo, and proper servo mounts | Needs a 1000 g side pull test |
 | [core](core/design.md) | Parachute plate, spine, lid screws and switch opening | About 2 times spare at 50 N by hand sums. Not pull tested |
-| [boards](boards/design.md) | Flight PCB shape, board positions, wire routes, antenna and air holes | The PCB is a shape only. No circuit has been drawn |
-| [vehicle](vehicle/design.md) | Mass, parts, cost and ten [bench tests](vehicle/bench_tests.md) | About 296 g before ballast with the core and boards in. Cost will probably pass £400 |
+| [boards](boards/design.md) | The real [carrier PCB](../../pcb/carrier/README.md), board positions, wire routes, antenna and air holes | PCB passes KiCad's checks but has not been made. Some board heights are guesses |
+| [vehicle](vehicle/design.md) | Mass, parts, cost and ten [bench tests](vehicle/bench_tests.md) | About 295 g before ballast with the core and boards in. Cost will probably pass £400 |
 
 ## Overlap check in Onshape
 
@@ -25,6 +25,6 @@ One SG92R servo pulls three cords and opens all three legs.
 
 ## Still missing
 
-The PCB circuit itself (KiCad), and radio and GPS tests with the steel strip and battery fitted. The master switch and some board heights are guesses until they are measured. A hard landing on one leg will probably break it.
+A made and tested PCB, and radio and GPS tests with the steel strip and battery fitted. The master switch and some board heights are guesses until they are measured. A hard landing on one leg will probably break it.
 
 The scripts named `check_fit*.py` need the exported parts and the `review` folder of [v6-servo-drive](../v6-servo-drive). Replace `PROJECT` with your own path.
