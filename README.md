@@ -7,9 +7,11 @@
 | Study, 29 to 30 December 2026 | Result |
 |---|---|
 | [V6 base shapes](studies/v6-base-shapes/README.md) | Three buildable rings add about 4 to 6% drag. They cannot be told apart |
-| [V6 leg drive fixes](studies/v6-drive-fixes/README.md) | Four fixes plus the parachute plate, spine, lid, switch opening, flight PCB shape and boards, now in the V6 CAD with no unwanted clashes found. Not built or tested |
+| [V6 leg drive fixes](studies/v6-drive-fixes/README.md) | Four fixes plus the parachute plate, spine, lid, switch opening, carrier PCB and boards, now in the V6 CAD with no unwanted clashes found. Not built or tested |
 | [V6 leg drive review](studies/v6-servo-drive/README.md) | First version was not ready to print |
 | [V5 fold-out ring](studies/v5-ring/README.md) | **Did not pass.** Too big when folded, and opening is unproven |
+
+**Circuit boards:** [KiCad files](pcb/README.md), with the V6 carrier board, the ESP32 board and what still needs fixing on it.
 
 V7 was meant to combine both brakes. It is on hold because the V5 ring did not pass.
 
